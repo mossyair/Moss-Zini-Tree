@@ -51,9 +51,107 @@ function home() {
 const cardRecord = k => `<a class="card" href="#/record/${k}"><div class="thumb">${S[k].images?.length ? `<img src="media/${esc(S[k].images[0])}.jpg" alt="${esc(S[k].title)}" loading="lazy">` : '<span class="muted">Text record</span>'}</div><small>${esc(S[k].when)}</small><h3>${esc(S[k].title)}</h3></a>`;
 const cardStory = s => `<a class="card" href="#/story/${s.id}">${s.image ? `<div class="thumb"><img src="media/${esc(s.image)}.jpg" alt="" loading="lazy"></div>` : ''}<span class="kicker">${esc(s.tag)}</span><h3>${esc(s.title)}</h3></a>`;
 
-function treeView(root) {
-  root = P[root] ? root : SITE.roots[0][0];
+/* ---------- ancestor fan ---------- */
+const FAN_COLORS = ['#d9c4a4', '#afcdb2', '#acccdc', '#e4b0a2'];
+const polar = (r, a) => { a = a * Math.PI / 180; return [+(r * Math.sin(a)).toFixed(1), +(-r * Math.cos(a)).toFixed(1)]; };
+const ring = (r, R, a, b) => `M${polar(r, a)} L${polar(R, a)} A${R} ${R} 0 0 1 ${polar(R, b)} L${polar(r, b)} A${r} ${r} 0 0 0 ${polar(r, a)}Z`;
+const tint = (c, p) => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - p) + p * 251).toString(16).padStart(2, '0')).join('');
+const parseCentre = c => (c || '').split('+').filter(k => P[k]).slice(0, 2);
+const centreLabel = c => parseCentre(c).map(k => P[k].name).join(' & ');
+function defaultCentre() {
+  if (SITE.centre && parseCentre(SITE.centre).length) return SITE.centre;
+  const anc = (i, d = 0) => !i || !P[i] || d > 8 ? 0 : 1 + P[i].parents.reduce((s, j) => s + anc(j, d + 1), 0);
+  let best = ids()[0], n = -1;
+  for (const i of ids()) for (const j of P[i].partners) if (P[j] && anc(i) + anc(j) > n) { n = anc(i) + anc(j); best = i + '+' + j; }
+  return best;
+}
+/* centre: "id" (ring 1 = parents) or "a+b" (ring 1 = the couple). link: 'tree' re-centres, 'person' opens the profile. */
+function fanSVG(centre, depth, link = 'tree', g = depth) {
+  const roots = parseCentre(centre), couple = roots.length === 2;
+  const rad = [107, 222, 340, 460, 580, 700, 820, 940], L = -112, Rt = 112, cells = [];
+  function cell(i, d, a, b, slot) {
+    if (d >= depth) return;
+    const br = d === 1 ? slot * 2 : d === 2 ? slot : slot;
+    if (!i || !P[i]) { if (d <= 4) cells.push({ d, a, b, br }); return; }
+    cells.push({ i, d, a, b, br });
+    const m = (a + b) / 2;
+    [0, 1].forEach(k => cell(P[i].parents[k] || '', d + 1, k ? m : a, k ? b : m, d === 1 ? slot * 2 + k : slot));
+  }
+  if (couple) roots.forEach((i, k) => cell(i, 1, k ? 0 : L, k ? Rt : 0, k));
+  else [0, 1].forEach(k => cell(P[roots[0]].parents[k] || '', 1, k ? 0 : L, k ? Rt : 0, k));
+  const Rmax = rad[Math.max(1, ...cells.map(c => c.d))], maxR = Rmax + 22, ymax = Rmax * .39;
+  let out = `<svg class="fan" xmlns="http://www.w3.org/2000/svg" viewBox="${-maxR} ${-maxR} ${maxR * 2} ${maxR + ymax + 15}" role="img" aria-label="Ancestor fan for ${esc(centreLabel(centre))}">`;
+  const href = i => link === 'tree' ? `#/tree/${i}?g=${g}` : `#/person/${i}`;
+  for (const { i, d, a, b, br } of cells) {
+    const r = rad[d - 1], R = rad[d], mid = (a + b) / 2, [x, y] = polar((r + R) / 2, mid);
+    const wide = (R + r) * Math.PI * (b - a) / 360;
+    let spin = d < 3 ? 0 : mid < 0 ? 90 + mid : mid - 90;
+    if (d === 3 && Math.abs(mid) < 40) spin = mid;
+    if (!i) { out += `<path class="slot" d="${ring(r + 3, R - 3, a + .35, b - .35)}"/>`; continue; }
+    const p = P[i], fill = tint(FAN_COLORS[br % 4], [0, .01, .03, .26, .43, .56, .62, .68][d]);
+    const n = p.name.split(' '), lines = n.length > 1 ? [n.slice(0, -1).join(' '), n.at(-1) + (p.tentative ? ' ?' : '')] : [n[0] + (p.tentative ? ' ?' : '')];
+    let fs = [0, 30, 26, 23, 21, 19, 17, 13][d];
+    const cap = Math.min(d === 3 && Math.abs(mid) < 40 ? wide - 10 : 106, d < 3 ? 120 : 106);
+    fs = Math.min(fs, cap / Math.max(...lines.map(t => [...t].reduce((s, ch) => s + ('liIrtj '.includes(ch) ? .31 : 'MW'.includes(ch) ? .95 : .54), 0))));
+    const short = wide < 64 || d > 5; if (short) fs = Math.min(fs, wide * .36);
+    const detail = short ? '' : (p.dates || '');
+    out += `<a href="${href(i)}" class="cell${p.tentative ? ' tentative' : ''}" aria-label="${esc(p.name + ' ' + (p.dates || ''))}"><title>${esc(p.name + (p.dates ? ', ' + p.dates : '') + (p.tentative ? ' (needs checking)' : ''))}</title><path fill="${fill}" d="${ring(r, R, a, b)}"/><g transform="translate(${x},${y}) rotate(${spin.toFixed(1)})">`;
+    const y0 = fs * .32 - (lines.length - 1) * fs * .5 - (detail ? 10 : 0);
+    lines.forEach((l, j) => out += `<text style="font-size:${fs.toFixed(1)}px" y="${(y0 + fs * j).toFixed(1)}">${esc(l)}</text>`);
+    if (detail) out += `<text class="sans" style="font-size:${Math.min(14, 156 / detail.length).toFixed(1)}px" y="${(y0 + fs * (lines.length - 1) + 21).toFixed(1)}">${esc(detail)}</text>`;
+    out += '</g></a>';
+  }
+  const words = couple ? roots.map(k => P[k].name.split(' ')[0]) : P[roots[0]].name.split(' ');
+  const l1 = couple ? words[0] + ' &' : words.slice(0, -1).join(' ') || words[0], l2 = couple ? words[1] : words.length > 1 ? words.at(-1) : '';
+  const sub = couple ? 'and their ancestors' : (P[roots[0]].dates || '');
+  out += `<a href="#/person/${roots[0]}" class="cell centre" aria-label="Open ${esc(centreLabel(centre))}"><circle r="99"/><text y="${l2 ? -12 : 4}" style="font-size:25px">${esc(l1)}</text>${l2 ? `<text y="18" style="font-size:25px">${esc(l2)}</text>` : ''}<text class="sans" y="${l2 ? 46 : 30}" style="font-size:12px">${esc(sub)}</text></a></svg>`;
+  return out;
+}
+let fz = 1, fdx = 0, fdy = 0;
+function treeView(arg, params) {
   setTitle('Family tree');
+  if (params.get('view') === 'desc') return descendantsView(arg);
+  const centre = parseCentre(arg).length ? parseCentre(arg).join('+') : defaultCentre();
+  const g = Math.min(8, Math.max(3, +params.get('g') || 6));
+  const roots = parseCentre(centre), one = roots[0];
+  const partners = roots.length === 1 ? P[one].partners.filter(j => P[j]) : [];
+  const couples = []; const seen = new Set();
+  for (const i of ids()) for (const j of P[i].partners) if (P[j] && !seen.has(j + '+' + i)) { seen.add(i + '+' + j); }
+  const quick = [defaultCentre(), ...SITE.roots.map(r => r[0])].filter((v, k, a) => parseCentre(v).length && a.indexOf(v) === k).slice(0, 6);
+  return `<div class="fanpage"><div class="fanwrap" id="fanwrap"><div id="faninner">${fanSVG(centre, g + 1, 'tree', g)}</div>
+   <div class="fancard"><span class="kicker">Ancestor fan</span><h1>${esc(centreLabel(centre))}</h1>
+    <input id="centrePick" list="peopleList" placeholder="Put someone in the centre…" autocomplete="off" aria-label="Put someone in the centre">
+    <datalist id="peopleList">${ids().sort(byName).map(i => `<option value="${esc(P[i].name)}${P[i].dates ? ' (' + esc(P[i].dates) + ')' : ''}">`).join('')}</datalist>
+    <div class="row">${partners.map(j => `<a class="chip" href="#/tree/${one}+${j}?g=${g}">With ${esc(P[j].name)}</a>`).join('')}${roots.length === 2 ? roots.map(k => `<a class="chip" href="#/tree/${k}?g=${g}">${esc(P[k].name.split(' ')[0])} alone</a>`).join('') : ''}<a class="chip" href="#/person/${one}">Profile</a><a class="chip" href="#/tree/${one}?view=desc">Descendants</a>${centre !== defaultCentre() ? `<a class="chip" href="#/tree?g=${g}">Start again</a>` : ''}</div></div>
+   <div class="fanbar"><label class="pillsel">Generations <select id="gens">${[3, 4, 5, 6, 7].map(n => `<option value="${n}"${n === g ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
+   <span class="zoom"><button type="button" data-fz="0.8" aria-label="Zoom out">−</button><button type="button" data-fz="0" aria-label="Reset view" id="fzNum">100%</button><button type="button" data-fz="1.25" aria-label="Zoom in">+</button></span></div>
+   <p class="tip">Select a name to put that person in the centre · Drag to move · Scroll or pinch to zoom · “?” needs checking</p></div></div>`;
+}
+function setupFan(params) {
+  const wrap = $('#fanwrap'); if (!wrap) return;
+  fz = 1; fdx = fdy = 0;
+  const inner = $('#faninner'), apply = () => { inner.style.transform = `translate(${fdx}px,${fdy}px) scale(${fz})`; $('#fzNum').textContent = Math.round(fz * 100) + '%'; };
+  apply();
+  $('#gens').onchange = e => { const c = location.hash.replace(/^#\/tree\/?/, '').split('?')[0]; location.hash = `#/tree/${c || defaultCentre()}?g=${e.target.value}`; };
+  const pick = $('#centrePick');
+  pick.onchange = () => { const v = norm(pick.value.replace(/\s*\(.*\)$/, '')); const hit = ids().find(i => norm(P[i].name) === v) || ids().find(i => norm(P[i].name).includes(v)); if (hit) location.hash = `#/tree/${hit}?g=${params.get('g') || 6}`; };
+  wrap.querySelector('.fanbar').onclick = e => { const b = e.target.closest('[data-fz]'); if (!b) return; const v = +b.dataset.fz; if (!v) { fz = 1; fdx = fdy = 0; } else { fz = Math.min(5, Math.max(.5, fz * v)); } apply(); };
+  let drag = null, moved = 0; const pts = new Map(); let pinch = null;
+  wrap.onpointerdown = e => { if (e.target.closest('.fanbar')) return; pts.set(e.pointerId, [e.clientX, e.clientY]); if (pts.size === 2) { const [p, q] = [...pts.values()]; pinch = [Math.hypot(p[0] - q[0], p[1] - q[1]), fz]; } drag = [e.clientX, e.clientY]; moved = 0; };
+  wrap.onpointermove = e => {
+    if (!pts.has(e.pointerId)) return; pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pinch && pts.size === 2) { const [p, q] = [...pts.values()]; fz = Math.min(5, Math.max(.5, pinch[1] * Math.hypot(p[0] - q[0], p[1] - q[1]) / pinch[0])); moved = 99; apply(); return; }
+    if (!drag) return; const dx = e.clientX - drag[0], dy = e.clientY - drag[1]; moved += Math.abs(dx) + Math.abs(dy);
+    if (moved > 6) { if (!wrap.hasPointerCapture(e.pointerId)) wrap.setPointerCapture(e.pointerId); fdx += dx; fdy += dy; apply(); wrap.classList.add('panning'); } drag = [e.clientX, e.clientY];
+  };
+  wrap.onpointerup = wrap.onpointercancel = e => { pts.delete(e.pointerId); if (pts.size < 2) pinch = null; drag = null; wrap.classList.remove('panning'); };
+  wrap.addEventListener('click', e => { if (moved > 6 && e.target.closest('a')) { e.preventDefault(); moved = 0; } }, true);
+  wrap.onwheel = e => { e.preventDefault(); fz = Math.min(5, Math.max(.5, fz * (e.deltaY < 0 ? 1.12 : 1 / 1.12))); apply(); };
+}
+
+function descendantsView(root) {
+  root = P[root] ? root : SITE.roots[0][0];
+  setTitle('Descendants');
   const seen = new Set();
   function node(i, depth) {
     if (seen.has(i) || depth > 9) return '';
@@ -63,8 +161,8 @@ function treeView(root) {
     const box = j => `<a class="twig${P[j].tentative ? ' tentative' : ''}" href="#/person/${j}"><b>${esc(P[j].name)}</b><small>${esc(P[j].dates || '')}</small></a>`;
     return `<li><div class="couple">${box(i)}${partners.map(j => '<span class="amp">&amp;</span>' + box(j)).join('')}</div>${ch.length ? '<ul>' + ch.map(c => node(c, depth + 1)).join('') + '</ul>' : ''}</li>`;
   }
-  return `<span class="kicker">Descendants</span><h1>Family tree</h1><p class="muted">Choose an earliest known ancestor. A dashed box marks a link or name that still needs checking.</p>
-  <div class="row" style="margin:18px 0 28px">${SITE.roots.filter(r => P[r[0]]).map(([k, label]) => `<a class="chip${k === root ? ' sel' : ''}" href="#/tree/${k}">${esc(label)}</a>`).join('')}</div>
+  return `<span class="kicker">Descendants</span><h1>Family lines</h1><p class="muted">Choose an earliest known ancestor to follow the family down. A dashed box marks a link or name that still needs checking. <a href="#/tree">Back to the ancestor fan</a></p>
+  <div class="row" style="margin:18px 0 28px">${SITE.roots.filter(r => P[r[0]]).map(([k, label]) => `<a class="chip${k === root ? ' sel' : ''}" href="#/tree/${k}?view=desc">${esc(label)}</a>`).join('')}</div>
   <div class="tree"><ul>${node(root, 0)}</ul></div>`;
 }
 
@@ -95,20 +193,13 @@ function personView(i) {
    ${p.notes ? `<h4 style="margin-top:28px">Research notes</h4><div class="note">${esc(p.notes)}</div>` : ''}
    ${pics.length ? '<h4>Images</h4><div class="grid">' + pics.map(cardRecord).join('') + '</div>' : ''}
    ${evs.length ? '<h4 style="margin-top:28px">Life events</h4>' + evs.map(evtRow).join('') : ''}
-   <h4 style="margin-top:28px">Ancestors</h4>${pedigree(i)}
+   <h4 style="margin-top:28px">Ancestors</h4>${p.parents.some(k => P[k]) ? `<div class="minifan">${fanSVG(i, 5, 'person')}</div><p><a href="#/tree/${i}">Open the full fan with ${esc(p.name)} in the centre →</a></p>` : '<p class="muted">No parents recorded yet.</p>'}
   </div><aside class="side">
    ${group('Parents', p.parents.filter(k => P[k]))}${group('Spouses and partners', partners)}${group('Children', ch)}${group('Siblings', sibs)}${group('Other connections', (p.related || []).filter(k => P[k]))}
    <h4>Sources</h4><div class="list">${p.sources.map(srcRow).join('') || '<p class="muted">No sources listed.</p>'}</div>
    ${p.origin ? `<p><small>Original tree reference: ${esc(p.origin)}</small></p>` : ''}
   </aside></div>`;
 }
-function pedigree(i) {
-  const gens = [[i]];
-  for (let g = 1; g < 4; g++) gens.push(gens[g - 1].flatMap(k => k && P[k] ? [P[k].parents[0] || '', P[k].parents[1] || ''] : ['', '']));
-  if (gens[1].every(k => !k)) return '<p class="muted">No parents recorded yet.</p>';
-  return '<div class="pedigree">' + gens.map(g => '<div class="gen">' + g.map(k => k && P[k] ? `<a class="twig${P[k].tentative ? ' tentative' : ''}" href="#/person/${k}"><b>${esc(P[k].name)}</b><small>${esc(P[k].dates || '')}</small></a>` : '<span class="twig unk"><small>Unknown</small></span>').join('') + '</div>').join('') + '</div>';
-}
-
 function recordsView(params) {
   setTitle('Records');
   const ev = params.get('e') || '';
@@ -252,10 +343,11 @@ const notFound = () => '<h1>Not found</h1><p><a href="#/">Back to the start</a><
 /* ---------- router ---------- */
 function route() {
   const h = location.hash.replace(/^#\/?/, ''), [path, qs] = h.split('?'), params = new URLSearchParams(qs || ''), [view, arg] = path.split('/');
-  const map = { '': home, tree: () => treeView(arg), people: () => peopleView(params), person: () => personView(arg), records: () => recordsView(params), record: () => recordView(arg, params),
+  const map = { '': home, tree: () => treeView(arg, params), people: () => peopleView(params), person: () => personView(arg), records: () => recordsView(params), record: () => recordView(arg, params),
     stories: storiesView, story: () => storyView(arg), timeline: () => timelineView(params), places: () => placesView(arg), research: researchView, search: () => searchView(params.get('q') || ''), about: aboutView };
   app.innerHTML = (map[view] || notFound)();
   document.querySelectorAll('[data-nav]').forEach(a => a.classList.toggle('sel', a.dataset.nav === view || (view === 'person' && a.dataset.nav === 'people') || (view === 'record' && a.dataset.nav === 'records') || (view === 'story' && a.dataset.nav === 'stories')));
+  if (view === 'tree') setupFan(params);
   if (view === 'places') setupMap(arg).then(() => { if (arg) $('#placeDetail')?.scrollIntoView({ block: 'nearest' }); });
   if (!(view === 'record' && params.get('p'))) window.scrollTo(0, 0);
   const pf = $('#pf');
