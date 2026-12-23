@@ -56,8 +56,11 @@ const FAN_COLORS = ['#d9c4a4', '#afcdb2', '#acccdc', '#e4b0a2'];
 const polar = (r, a) => { a = a * Math.PI / 180; return [+(r * Math.sin(a)).toFixed(1), +(-r * Math.cos(a)).toFixed(1)]; };
 const ring = (r, R, a, b) => `M${polar(r, a)} L${polar(R, a)} A${R} ${R} 0 0 1 ${polar(R, b)} L${polar(r, b)} A${r} ${r} 0 0 0 ${polar(r, a)}Z`;
 const tint = (c, p) => '#' + [1, 3, 5].map(i => Math.round(parseInt(c.slice(i, i + 2), 16) * (1 - p) + p * 251).toString(16).padStart(2, '0')).join('');
-const parseCentre = c => (c || '').split('+').filter(k => P[k]).slice(0, 2);
-const centreLabel = c => parseCentre(c).map(k => P[k].name).join(' & ');
+const parseCentre = c => (c || '').split('+').filter(k => P[k]).slice(0, 4);
+const sameParents = r => r.length > 1 && r.every(k => P[k].parents.join() === P[r[0]].parents.join() && P[k].parents.some(Boolean));
+const centreKind = r => r.length === 1 ? 'one' : sameParents(r) ? 'siblings' : 'couple';
+const joinNames = n => n.length < 3 ? n.join(' & ') : n.slice(0, -1).join(', ') + ' & ' + n.at(-1);
+const centreLabel = c => joinNames(parseCentre(c).map(k => P[k].name));
 function defaultCentre() {
   if (SITE.centre && parseCentre(SITE.centre).length) return SITE.centre;
   const anc = (i, d = 0) => !i || !P[i] || d > 8 ? 0 : 1 + P[i].parents.reduce((s, j) => s + anc(j, d + 1), 0);
@@ -67,7 +70,7 @@ function defaultCentre() {
 }
 /* centre: "id" (ring 1 = parents) or "a+b" (ring 1 = the couple). link: 'tree' re-centres, 'person' opens the profile. */
 function fanSVG(centre, depth, link = 'tree', g = depth) {
-  const roots = parseCentre(centre), couple = roots.length === 2;
+  let roots = parseCentre(centre); const kind = centreKind(roots); if (kind === 'couple') roots = roots.slice(0, 2); const couple = kind === 'couple';
   const rad = [107, 222, 340, 460, 580, 700, 820, 940], L = -112, Rt = 112, cells = [];
   function cell(i, d, a, b, slot) {
     if (d >= depth) return;
@@ -101,9 +104,9 @@ function fanSVG(centre, depth, link = 'tree', g = depth) {
     if (detail) out += `<text class="sans" style="font-size:${Math.min(14, 156 / detail.length).toFixed(1)}px" y="${(y0 + fs * (lines.length - 1) + 21).toFixed(1)}">${esc(detail)}</text>`;
     out += '</g></a>';
   }
-  const words = couple ? roots.map(k => P[k].name.split(' ')[0]) : P[roots[0]].name.split(' ');
-  const l1 = couple ? words[0] + ' &' : words.slice(0, -1).join(' ') || words[0], l2 = couple ? words[1] : words.length > 1 ? words.at(-1) : '';
-  const sub = couple ? 'and their ancestors' : (P[roots[0]].dates || '');
+  let l1, l2, sub;
+  if (kind === 'one') { const w = P[roots[0]].name.split(' '); l1 = w.slice(0, -1).join(' ') || w[0]; l2 = w.length > 1 ? w.at(-1) : ''; sub = P[roots[0]].dates || (P[roots[0]].living ? 'Living' : ''); }
+  else { const f = roots.map(k => P[k].name.split(' ')[0]); l1 = f.length > 2 ? f.slice(0, -1).join(', ') : f[0] + ' &'; l2 = f.length > 2 ? '& ' + f.at(-1) : f[1]; sub = kind === 'couple' ? 'and their ancestors' : 'and their ancestors'; }
   out += `<a href="#/person/${roots[0]}" class="cell centre" aria-label="Open ${esc(centreLabel(centre))}"><circle r="99"/><text y="${l2 ? -12 : 4}" style="font-size:25px">${esc(l1)}</text>${l2 ? `<text y="18" style="font-size:25px">${esc(l2)}</text>` : ''}<text class="sans" y="${l2 ? 46 : 30}" style="font-size:12px">${esc(sub)}</text></a></svg>`;
   return out;
 }
@@ -113,7 +116,7 @@ function treeView(arg, params) {
   if (params.get('view') === 'desc') return descendantsView(arg);
   const centre = parseCentre(arg).length ? parseCentre(arg).join('+') : defaultCentre();
   const g = Math.min(8, Math.max(3, +params.get('g') || 6));
-  const roots = parseCentre(centre), one = roots[0];
+  const roots = parseCentre(centre), one = roots[0], kind = centreKind(roots);
   const partners = roots.length === 1 ? P[one].partners.filter(j => P[j]) : [];
   const couples = []; const seen = new Set();
   for (const i of ids()) for (const j of P[i].partners) if (P[j] && !seen.has(j + '+' + i)) { seen.add(i + '+' + j); }
@@ -122,7 +125,7 @@ function treeView(arg, params) {
    <div class="fancard"><span class="kicker">Ancestor fan</span><h1>${esc(centreLabel(centre))}</h1>
     <input id="centrePick" list="peopleList" placeholder="Put someone in the centre…" autocomplete="off" aria-label="Put someone in the centre">
     <datalist id="peopleList">${ids().sort(byName).map(i => `<option value="${esc(P[i].name)}${P[i].dates ? ' (' + esc(P[i].dates) + ')' : ''}">`).join('')}</datalist>
-    <div class="row">${partners.map(j => `<a class="chip" href="#/tree/${one}+${j}?g=${g}">With ${esc(P[j].name)}</a>`).join('')}${roots.length === 2 ? roots.map(k => `<a class="chip" href="#/tree/${k}?g=${g}">${esc(P[k].name.split(' ')[0])} alone</a>`).join('') : ''}<a class="chip" href="#/person/${one}">Profile</a><a class="chip" href="#/tree/${one}?view=desc">Descendants</a>${centre !== defaultCentre() ? `<a class="chip" href="#/tree?g=${g}">Start again</a>` : ''}</div></div>
+    <div class="row">${partners.map(j => `<a class="chip" href="#/tree/${one}+${j}?g=${g}">With ${esc(P[j].name)}</a>`).join('')}${roots.length > 1 ? roots.map(k => `<a class="chip" href="#/tree/${k}?g=${g}">${esc(P[k].name.split(' ')[0])} alone</a>`).join('') : ''}${kind === 'one' ? (() => { const sib = ids().filter(j => j !== one && P[j].parents.some(Boolean) && P[j].parents.join() === P[one].parents.join()); return sib.length ? `<a class="chip" href="#/tree/${[one, ...sib].join('+')}?g=${g}">With siblings</a>` : ''; })() : ''}<a class="chip" href="#/person/${one}">Profile</a><a class="chip" href="#/tree/${one}?view=desc">Descendants</a>${centre !== defaultCentre() ? `<a class="chip" href="#/tree?g=${g}">Start again</a>` : ''}</div></div>
    <div class="fanbar"><label class="pillsel">Generations <select id="gens">${[3, 4, 5, 6, 7].map(n => `<option value="${n}"${n === g ? ' selected' : ''}>${n}</option>`).join('')}</select></label>
    <span class="zoom"><button type="button" data-fz="0.8" aria-label="Zoom out">−</button><button type="button" data-fz="0" aria-label="Reset view" id="fzNum">100%</button><button type="button" data-fz="1.25" aria-label="Zoom in">+</button></span></div>
    <p class="tip">Select a name to put that person in the centre · Drag to move · Scroll or pinch to zoom · “?” needs checking</p></div></div>`;
@@ -187,7 +190,7 @@ function personView(i) {
   return `<div class="person-head">${badge(i)}<div><span class="kicker">${esc(SITE.families[p.family]?.[0] || '')}</span><h1>${esc(p.name)}</h1><small>${esc([p.dates, p.status].filter(Boolean).join(' · '))}</small></div></div>
   <div class="cols"><div>
    ${p.tentative ? '<div class="note">A name or relationship for this person still needs checking. See the notes and sources.</div>' : ''}
-   <p class="story">${esc(p.story) || 'No story recorded yet.'}</p>
+   <p class="story">${esc(p.story) || (p.living ? 'Living relatives appear by name and family link only.' : 'No story recorded yet.')}</p>
    ${p.aka?.length ? `<p><small>Also recorded as: ${esc(p.aka.join(' · '))}</small></p>` : ''}
    ${p.facts?.length ? '<table class="facts">' + p.facts.map(([a, b]) => `<tr><td>${esc(a)}</td><td>${esc(b)}</td></tr>`).join('') + '</table>' : ''}
    ${p.notes ? `<h4 style="margin-top:28px">Research notes</h4><div class="note">${esc(p.notes)}</div>` : ''}
@@ -335,7 +338,7 @@ function aboutView() {
   setTitle('About');
   return `<article style="max-width:720px"><span class="kicker">About</span><h1>About this archive</h1><p class="story">${esc(SITE.privacy)}</p>
   <p>The records here come from family papers, contributed online trees and public archives. Every person and event cites its sources. A dashed box or a question mark marks a name or relationship that needs checking.</p>
-  <p>If you recognise someone in a photograph or hold a record about these families, please get in touch with the family. Never add details about living people.</p>
+  <p>If you recognise someone in a photograph or hold a record about these families, please get in touch with the family. Living relatives are shown by name and family link only.</p>
   <p><small>Fonts: DM Sans and Newsreader, SIL Open Font License. Map: Natural Earth via world-atlas.</small></p></article>`;
 }
 const notFound = () => '<h1>Not found</h1><p><a href="#/">Back to the start</a></p>';

@@ -9,7 +9,8 @@ Checks:
     places, images, stories) points at something that exists
   * partners are reciprocal and there are no ancestry loops
   * every person is deceased, or was born more than 100 years ago, or has a
-    `deceasedNote` explaining why they are treated as deceased
+    `deceasedNote` explaining why they are treated as deceased, or is marked
+    `"living": true` and then carries no dates, facts, notes, story or aliases
   * no name from the private blocklist appears anywhere in the published files
     (blocklist = the PRIVACY_BLOCKLIST environment variable, comma separated,
     plus the optional untracked file private/blocklist.txt, one name per line)
@@ -74,6 +75,12 @@ for k, p in P.items():
             err(f'{w}: unknown source {s}')
     if not p.get('sources'):
         warn(f'{w}: no sources')
+    if p.get('living'):
+        # living relatives: name and family links only
+        for f in ('dates', 'facts', 'notes', 'story', 'aka', 'deceasedNote'):
+            if p.get(f):
+                err(f'{w}: marked living, so {f} must stay empty (names and family links only)')
+        continue
     # privacy rule: deceased, or born 100+ years ago, or an explicit note
     text = ' '.join([p.get('dates', '')] + [f'{a} {b}' for a, b in p.get('facts', [])])
     died = re.search(r'–\s*(c\.\s*)?\d{4}|\bd\. ', p.get('dates', '')) or any(a in ('Death', 'Burial') for a, _ in p.get('facts', []))
