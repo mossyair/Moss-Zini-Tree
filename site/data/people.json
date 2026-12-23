@@ -3753,13 +3753,15 @@
    "Eli Lazarus Cornofsky"
   ],
   "dates": "c. 1882–1922",
-  "partners": [],
+  "partners": [
+   "ethd"
+  ],
   "related": [],
   "story": "",
   "facts": [
    [
     "Marriage",
-    "Dermake · 19 Feb 1911 · Cape Town"
+    "Ethel Dermake · 19 Feb 1911 · Cape Town"
    ],
    [
     "Birth",
@@ -3790,7 +3792,7 @@
    "gen",
    "egcorn"
   ],
-  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky. His gravestone at Maitland reads “Eliezer bar Moshe Karnofsky”, son of Moshe (Morris), and says he was mourned by his wife and sons, his parents, and his sisters and brothers. That makes his link to Morris and Fanny supported. His only daughter died in 1921, aged nine. The 1926 court file under his name was opened after his death.",
+  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky. His gravestone at Maitland reads “Eliezer bar Moshe Karnofsky”, son of Moshe (Morris), and says he was mourned by his wife and sons, his parents, and his sisters and brothers. That makes his link to Morris and Fanny supported. His only daughter died in 1921, aged nine. The 1926 court file under his name was opened after his death. His widow was very probably Ethel, born Dermake, who later remarried as Ethel Gawronsky and died in 1959.",
   "deceasedNote": "Married in 1911, so born before about 1890."
  },
  "bella": {
@@ -4002,5 +4004,50 @@
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Father of a woman born about 1841."
+ },
+ "ethd": {
+  "name": "Ethel Dermake",
+  "sex": "F",
+  "family": "barron",
+  "aka": [
+   "Ethel Cornofsky",
+   "Ethel Gawronsky",
+   "Ethel Gavronsky"
+  ],
+  "dates": "d. 1959",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "laz"
+  ],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Arrival",
+    "immigration papers 1906–1910 (Cape)"
+   ],
+   [
+    "Marriage",
+    "Lazarus Cornofsky · 19 Feb 1911 · Cape Town"
+   ],
+   [
+    "Death",
+    "January 1959 · Cape Town"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ]
+  ],
+  "notes": "Her estate papers in Cape Town are filed under “Gavronsky, Ethel. (Born Dermake)” (1959), and her stone at Pinelands reads “Ethel Gawronsky (Cornofsky)”. With the 1911 Cornofsky–Dermake wedding and a 1921 court application in the name of Ethel Cornofsky, this makes her very probably the wife of Lazarus Cornofsky, who died in 1922. She later married a Gawronsky. Probable.",
+  "sources": [
+   "na-corn",
+   "egethel",
+   "capewed"
+  ],
+  "status": "Deceased (estate papers 1959)"
  }
 }

@@ -597,7 +597,7 @@
   "evidence": "catalogue",
   "images": [],
   "credit": "National Archives of South Africa, NAAIRS index: Cape Town Archives Repository (KAB), including Cape Town municipal files (3/CT). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
-  "desc": "Estate papers of Morris Cornofsky (KAB MOOC 6/9/3682, ref. 25764, 1930). Estate papers of Rebecca Bertha Miller, born Cornofsky (KAB MOOC 6/9/20470, ref. 6927/52, 1952). Estate papers of Samuel Cornofsky (KAB MOOC 6/9/24080, ref. 4517/56, 1956). A 1913 court motion against Lazarus Cornofsky (KAB CSC 2/6/1/456, 890). Building plans for M. Cornofsky in Maynard Street and Stone Street, Cape Town (3/CT, 1930–1935), and for S. Cornofsky in Upper Union Street (1949). Estate papers of Fanny Cornofsky, née Ginofsky (KAB MOOC 6/9/7223, ref. 72207, 1940), and of Bella Diamond, née Carnofski (KAB MOOC 6/9/10647, ref. 90176, 1944). A 1926 court case names Eli Lazarus Cornofsky (KAB CSC 2/1/1/1092, 418).",
+  "desc": "Estate papers of Morris Cornofsky (KAB MOOC 6/9/3682, ref. 25764, 1930). Estate papers of Rebecca Bertha Miller, born Cornofsky (KAB MOOC 6/9/20470, ref. 6927/52, 1952). Estate papers of Samuel Cornofsky (KAB MOOC 6/9/24080, ref. 4517/56, 1956). A 1913 court motion against Lazarus Cornofsky (KAB CSC 2/6/1/456, 890). Building plans for M. Cornofsky in Maynard Street and Stone Street, Cape Town (3/CT, 1930–1935), and for S. Cornofsky in Upper Union Street (1949). Estate papers of Fanny Cornofsky, née Ginofsky (KAB MOOC 6/9/7223, ref. 72207, 1940), and of Bella Diamond, née Carnofski (KAB MOOC 6/9/10647, ref. 90176, 1944). A 1926 court case names Eli Lazarus Cornofsky (KAB CSC 2/1/1/1092, 418). Immigration papers of Ethel Dermake (KAB PIO 12, 1671E, 1906–1910). An ex parte application by Ethel Cornofsky (KAB CSC 2/6/1/621, 1149, 1921). Estate papers of “Gavronsky, Ethel. (Born Dermake)” (KAB MOOC 6/9/24687, 902/59, 1959).",
   "reading": "The 1930 estate file matches Morris Karnovsky’s death in Cape Town on 27 February 1930. Rebecca Bertha Miller fits the Miller–Cornofski wedding of 1908 and Geni’s daughter Rebecca Miller. The city building files probably belong to a younger M. Cornofsky, perhaps Mark, who died in 1979 aged 78, since Morris died early in 1930. Fanny’s file gives her maiden name as Ginofsky, which agrees with the 1881 marriage and 1887 birth indexes. Three separate records now name her, so she can be placed in the tree as Lena Barron’s mother.",
   "label": "Reading notes"
  },
@@ -836,5 +836,18 @@
   "desc": "Maitland: “איש תם וישר פרץ בר מרדכי ז״ל נפטר כ״ו מרחשון תרצ״ה” (a simple and upright man, Peretz son of Mordechai, of blessed memory, died 26 Marcheshvan 5695). “Perez Spiro, who passed away on the 4th November 1934, age 73 years. Deeply mourned by his sorrowing wife, children & grandchildren.” Maitland: Harry Spiro, 1893–1942, “צבי בר פרץ” (Tzvi son of Peretz). Pinelands: Morris Spiro, died 29 August 1969 aged 73, “ר׳ משה שלמה בר פרץ” (Moshe Shlomo son of Peretz).",
   "reading": "None of the three stones calls the men Kohanim, and Peretz’s father was Mordechai, not Shabsai. Kohen status passes from father to son, so this was a different Spiro line from Sabse’s. Lena Goldblatt’s stone in Kroonstad names her father Peretz; she was probably a daughter of this Peretz Spiro.",
   "label": "Read from the photographs"
+ },
+ "egethel": {
+  "title": "Ethel Gawronsky’s gravestone at Pinelands",
+  "kind": "Gravestone photograph",
+  "when": "1959",
+  "evidence": "image",
+  "images": [],
+  "credit": "eGGSA Graves in South Africa, Western Cape: Pinelands No. 1 Jewish cemetery. The photograph belongs to eGGSA and is not reproduced here. Viewed 23 December 2026.",
+  "url": "https://www.graveswcape.eggsa.org/Cape-town-urban/PINELANDS/Pinelands%20No1/G%20-%20Surnames%20__%20Vanne%20-%20G/p/DSC_0841.JPG",
+  "linkTitle": "Open the photograph",
+  "desc": "“In loving memory of Ethel Gawronsky (Cornofsky), died … Jan 195[9]. Fondly remembered by her family and friends.” The photograph is overexposed: the Hebrew lines and the day of death cannot be read.",
+  "reading": "The stone gives Cornofsky as an earlier surname. Her estate file names her as born Dermake, and a Cornofsky–Dermake wedding was registered in Cape Town in 1911. With the 1921 application by an Ethel Cornofsky, this makes her very probably Lazarus’s widow, who later remarried. A Gertrude Dick, née Cornofsky, buried nearby (died 1967), was “Gittel daughter of Yehuda Leib” and belonged to a different Cornofsky family.",
+  "label": "Reading notes"
  }
 }
