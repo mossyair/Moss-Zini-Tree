@@ -1076,7 +1076,7 @@
   ],
   "related": [],
   "story": "David appears in the family tree as the father of Isaac Moss, Annie Nathan, Jack Moss, Leah Levin, Esther Nyman, Sarah Moss and Joseph Moss.",
-  "notes": "Tree account. The memoir’s Davis also headed for New York. These may describe the same man. The different names for Isaac’s mother make it important to check a family record.",
+  "notes": "Tree account. The memoir’s Davis also headed for New York. These may describe the same man. The different names for Isaac’s mother make it important to check a family record. Esther Nyman’s gravestone at Kimberley names her father David, which fits this account. The memoir’s Davis would have had the same Hebrew name.",
   "facts": [
    [
     "Birth",
@@ -1090,7 +1090,8 @@
   "sources": [
    "tree",
    "gen",
-   "memo"
+   "memo",
+   "egkim"
   ],
   "origin": "I500020 · Geni 23333488",
   "tentative": true,
@@ -1435,7 +1436,7 @@
   "partners": [],
   "related": [],
   "story": "Esther appears in the family tree as a daughter of David Moses and Rebecca Urbach.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 37864.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 37864. Her gravestone at Kimberley reads “Esther Breina daughter of Reb David”, died 2 Iyar 5722 (6 May 1962), aged 86.",
   "facts": [
    [
     "Birth",
@@ -1448,12 +1449,17 @@
    [
     "Burial",
     "Green Street Cemetery, Kimberley"
+   ],
+   [
+    "Hebrew name",
+    "Esther Breina bat David (gravestone)"
    ]
   ],
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "egkim"
   ],
   "origin": "I500033 · Geni 52879970",
   "status": "Deceased"
