@@ -313,7 +313,7 @@
   ],
   "related": [],
   "story": "Marcus, known to the family as Max, married Clara Sher in Bultfontein. He was a general dealer and one of the brothers behind the Spiro Bros. store. Clara died in 1926 and Max in 1930, leaving three children, Sidney, Molly and Minnie.",
-  "notes": "Geni names him Marcus (Max), a general dealer and son of Sabse. The Brandfort cemetery index agrees with his death date (UCT 8114). A naturalisation index entry for a Marcus born in 1882 in Kovna remains a separate candidate. If David Mendel Spiro was his brother, Max’s gravestone should read “ben Shabsai haKohen” and may show the Kohen hands. His Free State estate file is indexed as VAB MHG 22595 (1930), “Spiro, Marcus, spouse Clara born Sher”. Its death notice should name his parents.",
+  "notes": "Geni names him Marcus (Max), a general dealer and son of Sabse. The Brandfort cemetery index agrees with his death date (UCT 8114). A naturalisation index entry for a Marcus born in 1882 in Kovna remains a separate candidate. If David Mendel Spiro was his brother, Max’s gravestone should read “ben Shabsai haKohen” and may show the Kohen hands. His Free State estate file is indexed as VAB MHG 22595 (1930), “Spiro, Marcus, spouse Clara born Sher”. Its death notice should name his parents. His brother Chaim’s stone shows that their father was Shabsai the Kohen, so Max was a Kohen too. His own stone in Brandfort has not been seen.",
   "facts": [
    [
     "Birth",
@@ -345,7 +345,8 @@
    "tree",
    "chai",
    "leeds",
-   "naairs"
+   "naairs",
+   "egspiro"
   ],
   "origin": "I500028 · Geni 21450382",
   "status": "Deceased"
@@ -413,7 +414,7 @@
   ],
   "related": [],
   "story": "In Vilna, Solomon repaired watches at the end of the building where his family lived. His 1937 certificate in South Africa still gives his occupation as watchmaker.",
-  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies. His estate papers are in Cape Town (KAB MOOC 6/9/15857, 1949).",
+  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies. His estate papers are in Cape Town (KAB MOOC 6/9/15857, 1949). An Elias Chaim Gilinsky, “Eliyahu Chaim son of Yitzchak”, died in Cape Town on 8 June 1942 aged 42 and is buried at Pinelands. His father’s name matches Solomon’s father, Isaac, so he may have been a brother. Possible.",
   "facts": [
    [
     "Birth",
@@ -436,7 +437,8 @@
    "tree",
    "dates",
    "sven",
-   "na-gil"
+   "na-gil",
+   "eggil"
   ],
   "origin": "I500013 · RamTree 7001780",
   "status": "Deceased"
@@ -458,7 +460,7 @@
   ],
   "related": [],
   "story": "Known in the family as Rachel, she took her sons to South Africa to join Solomon. Decades later a bowl of vegetable soup in Švenčionys reminded Ike of her cooking.",
-  "notes": "A family album gives 9 January 1893. RamTree gives 1892 and an approximate death in 1959. The UCT index lists Rachel “Gilinssky”, died 2 September 1959 aged 66, at Pinelands 1, Cape Town (ID 24230), which fits. Her estate papers, under “Gilinsky, Rachel (born Rabihowitz)”, were opened in Cape Town in 1959 (KAB MOOC 6/9/24842). This confirms her death in Cape Town in 1959.",
+  "notes": "A family album gives 9 January 1893. RamTree gives 1892 and an approximate death in 1959. The UCT index lists Rachel “Gilinssky”, died 2 September 1959 aged 66, at Pinelands 1, Cape Town (ID 24230), which fits. Her estate papers, under “Gilinsky, Rachel (born Rabihowitz)”, were opened in Cape Town in 1959 (KAB MOOC 6/9/24842). This confirms her death in Cape Town in 1959. Her gravestone at Pinelands reads “Rachel daughter of Reb Nachum”, which agrees with the 1920 birth extract.",
   "facts": [
    [
     "Birth",
@@ -470,11 +472,15 @@
    ],
    [
     "Burial",
-    "Pinelands 1, Cape Town (probable)"
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
    ],
    [
     "Marriage",
     "Solomon Gilinsky · 1919"
+   ],
+   [
+    "Hebrew name",
+    "Rachel bat Nachum (gravestone)"
    ]
   ],
   "sources": [
@@ -484,7 +490,8 @@
    "ram",
    "tree",
    "gilgraves",
-   "na-gil"
+   "na-gil",
+   "eggil"
   ],
   "origin": "I500018 · RamTree 7001786",
   "status": "Deceased"
@@ -614,10 +621,11 @@
   "partners": [],
   "related": [],
   "story": "Isaac (Ike) Gilinsky’s 1920 birth extract names his maternal grandfather. The Polish text reads “córka Nochuma”, daughter of Nochum.",
-  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed.",
+  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed. His daughter Rachel’s gravestone in Cape Town also reads “Rachel daughter of Reb Nachum”: a second, independent source.",
   "facts": [],
   "sources": [
-   "birth"
+   "birth",
+   "eggil"
   ],
   "origin": "",
   "status": "Presumed deceased: Father of Rachil Rabinowitz (born 1892/93).",
@@ -643,7 +651,7 @@
   ],
   "related": [],
   "story": "David’s eldest brother served in southern Africa during the First World War, settled in Cape Town and opened a menswear shop.",
-  "notes": "Probably Phil (Pinkus) Moss. In the 1929 Yearbook, Phil’s wife is Tilly and his town is Cape Town. The cemetery dates for both match the tree. The file’s burial field says Whitechapel. The Cape Town cemetery listing makes the place uncertain. Check Pinkus Moses, Whitechapel, June quarter 1891, 1c 323.",
+  "notes": "Probably Phil (Pinkus) Moss. In the 1929 Yearbook, Phil’s wife is Tilly and his town is Cape Town. The cemetery dates for both match the tree. The file’s burial field says Whitechapel. The Cape Town cemetery listing makes the place uncertain. Check Pinkus Moses, Whitechapel, June quarter 1891, 1c 323. His gravestone at Pinelands, shared with Tilly, reads “Reb Pinchas son of Yitzchak”, died 22 Tevet 5727 (3 January 1967), aged 75. That confirms him as Isaac’s son and places his burial in Cape Town; the Whitechapel entry in the file is probably his birthplace. He married again after Tilly’s death.",
   "facts": [
    [
     "Birth",
@@ -654,12 +662,16 @@
     "3 Jan 1967 · Cape Town, South Africa"
    ],
    [
-    "Burial",
-    "Whitechapel, London, England"
-   ],
-   [
     "Occupation",
     "Tailor"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ],
+   [
+    "Hebrew name",
+    "Pinchas bar Yitzchak (gravestone)"
    ]
   ],
   "sources": [
@@ -667,7 +679,8 @@
    "gen",
    "tree",
    "phil",
-   "moses"
+   "moses",
+   "egmoss"
   ],
   "origin": "I500027 · Geni 54566008",
   "tentative": true,
@@ -751,7 +764,7 @@
   "aka": [
    "חיים ספירו"
   ],
-  "dates": "",
+  "dates": "c. 1879–1958",
   "parents": [
    "mh47"
   ],
@@ -760,8 +773,21 @@
    "miriam"
   ],
   "story": "Chaim and Miriam raised his brother Max’s three children after their parents died. Chaim kept a traditional Jewish home. His public profile names his father Sabse and his sister Beile.",
-  "notes": "Miriam’s name comes from the family memoir. Geni lists a spouse without a name on the public page. The UCT index lists Hyman Spiro, died 25 August 1958 aged 79, and Miriam Spiro, died 19 June 1963 aged 70, at Pinelands 1, Cape Town (IDs 18782 and 25143). Hyman is a common English form of Chaim, so these are possible graves of the couple. Hyman Spiro’s estate papers are indexed at the Cape Town archives (KAB MOOC 6/9/24579, 3620/58, 1958), with a 1902 naturalisation application (KAB CO 8584/22). The death notice would show whether Hyman was Chaim, son of Sabse (possible).",
-  "facts": [],
+  "notes": "Miriam’s name comes from the family memoir. Geni lists a spouse without a name on the public page. The UCT index lists Hyman Spiro, died 25 August 1958 aged 79, and Miriam Spiro, died 19 June 1963 aged 70, at Pinelands 1, Cape Town (IDs 18782 and 25143). Hyman is a common English form of Chaim, so these are possible graves of the couple. Hyman Spiro’s estate papers are indexed at the Cape Town archives (KAB MOOC 6/9/24579, 3620/58, 1958), with a 1902 naturalisation application (KAB CO 8584/22). The death notice would show whether Hyman was Chaim, son of Sabse (possible). His gravestone, carved with the Kohen hands, reads “Reb Chaim son of Shabsai the Kohen”. That confirms his father Sabse (Shabsai) and shows the family were Kohanim.",
+  "facts": [
+   [
+    "Hebrew name",
+    "Chaim bar Shabsai haKohen (gravestone)"
+   ],
+   [
+    "Death",
+    "25 Aug 1958 · Cape Town"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ]
+  ],
   "sources": [
    "chai",
    "memo",
@@ -769,7 +795,8 @@
    "sabb",
    "beile",
    "pinespiro",
-   "naairs"
+   "naairs",
+   "egspiro"
   ],
   "origin": "",
   "status": "Presumed deceased: Brother of Max Spiro (born 1884). Raised children born 1914–1919.",
@@ -782,18 +809,32 @@
   "aka": [
    "מרים ספירו"
   ],
-  "dates": "",
+  "dates": "c. 1893–1963",
   "parents": [],
   "partners": [],
   "related": [
    "chaim"
   ],
   "story": "Miriam and Chaim took the three Spiro children into their home. Minnie asked both of them about traveling in 1937.",
-  "notes": "Possible grave: Miriam Spiro, died 19 June 1963 aged 70, Pinelands 1, Cape Town (UCT 25143). The index gives no relationships.",
-  "facts": [],
+  "notes": "Possible grave: Miriam Spiro, died 19 June 1963 aged 70, Pinelands 1, Cape Town (UCT 25143). The index gives no relationships. Her gravestone stands beside Hyman’s and reads “Miriam daughter of Reb Yechezkel”, died 7 Tammuz 5723, which is 29 June 1963; the UCT index’s 19 June is a slip. She is remembered as “a devoted aunt and sister”.",
+  "facts": [
+   [
+    "Hebrew name",
+    "Miriam bat Yechezkel (gravestone)"
+   ],
+   [
+    "Death",
+    "29 Jun 1963 · Cape Town"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, beside Hyman Spiro"
+   ]
+  ],
   "sources": [
    "memo",
-   "pinespiro"
+   "pinespiro",
+   "egspiro"
   ],
   "origin": "",
   "status": "Presumed deceased: Wife of Chaim Spiro. Raised children born 1914–1919.",
@@ -1478,7 +1519,7 @@
   ],
   "related": [],
   "story": "Ruben appears in the family tree as a son of Meir Kuper and Golda Kuper. The next generation includes Ethel Gonski Moss, Edna Sarah Jaffe, Golda Rebecca Hotz, Max Kuper and Solomon Israel Kuper.",
-  "notes": "",
+  "notes": "His gravestone in Pretoria reads “Reuven bar Meir”, son of Meir, which confirms his father from a source independent of the family file. It gives his age as 61, which implies birth about 1879 rather than 1877.",
   "facts": [
    [
     "Birth",
@@ -1491,11 +1532,20 @@
    [
     "Marriage",
     "Rosie Kuper · 13 Aug 1905 · Klipdrift, George District, Cape Province, South Africa"
+   ],
+   [
+    "Hebrew name",
+    "Reuven bar Meir (gravestone)"
+   ],
+   [
+    "Burial",
+    "Rebecca Street Cemetery, Pretoria"
    ]
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "egkuper"
   ],
   "origin": "I500036 · Geni 14305759",
   "status": "Deceased"
@@ -1518,7 +1568,7 @@
   ],
   "related": [],
   "story": "Rosie appears in the family tree as a daughter of Max Fleischer and Leah Fleischer. The next generation includes Ethel Gonski Moss, Edna Sarah Jaffe, Golda Rebecca Hotz, Max Kuper and Solomon Israel Kuper.",
-  "notes": "Her estate file reads “Kuper, Rassa. Born Fleischer. Also known as Rosie Kuper” (TAB MHG 3427/66, 1966).",
+  "notes": "Her estate file reads “Kuper, Rassa. Born Fleischer. Also known as Rosie Kuper” (TAB MHG 3427/66, 1966). Her gravestone in Pretoria reads “Mrs Rasha daughter of Reb Melech”. Melech is often rendered Max in English, which fits Max Fleischer as her father.",
   "facts": [
    [
     "Birth",
@@ -1529,18 +1579,23 @@
     "20 Apr 1966 · Pretoria, South Africa"
    ],
    [
-    "Burial",
-    "1966 · Pretoria"
-   ],
-   [
     "Marriage",
     "Ruben Kuper · 13 Aug 1905 · Klipdrift, George District, Cape Province, South Africa"
+   ],
+   [
+    "Hebrew name",
+    "Rasha bat Melech (gravestone)"
+   ],
+   [
+    "Burial",
+    "Rebecca Street Cemetery, Pretoria"
    ]
   ],
   "sources": [
    "tree",
    "gen",
-   "na-kuper"
+   "na-kuper",
+   "egkuper"
   ],
   "origin": "I500037 · Geni 22790255",
   "status": "Deceased"
@@ -1732,13 +1787,16 @@
    "Tilly Broll"
   ],
   "dates": "1896–1945",
-  "parents": [],
+  "parents": [
+   "jbroll",
+   ""
+  ],
   "partners": [
    "pin"
   ],
   "related": [],
   "story": "Tilly appears in the family tree as the mother of Beryl Hanna Moss.",
-  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked. The Cape Town archives also hold a 1923 distribution account for Jacob Broll and the 1955 estate of Rebecca Klevansky, née Broll; a Moss and Broll property subdivision in Sea Point is filed in 1951. Any of these may be her family.",
+  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked. The Cape Town archives also hold a 1923 distribution account for Jacob Broll and the 1955 estate of Rebecca Klevansky, née Broll; a Moss and Broll property subdivision in Sea Point is filed in 1951. Any of these may be her family. Her gravestone reads “Tzila daughter of Reb Yaakov”, died 21 Elul 5705, “in her 49th year”. Her father was therefore Yaakov (Jacob) Broll, probably the Jacob Broll whose estate account was filed in Cape Town in 1923. Issie Broll (died 1965), whose stone reads “Yisrael son of Yaakov”, was probably her brother.",
   "facts": [
    [
     "Birth",
@@ -1747,6 +1805,10 @@
    [
     "Death",
     "29 Aug 1945 · Cape Town, South Africa"
+   ],
+   [
+    "Hebrew name",
+    "Tzila bat Yaakov (gravestone)"
    ]
   ],
   "sources": [
@@ -1754,7 +1816,8 @@
    "gen",
    "phil",
    "na-moss",
-   "uctbroll"
+   "uctbroll",
+   "egmoss"
   ],
   "origin": "I500045 · Geni 54998865",
   "status": "Deceased"
@@ -1805,7 +1868,7 @@
   ],
   "related": [],
   "story": "Sabse (Shabsai) Spiro is the earliest known ancestor on the Spiro line. His sons Marcus (Max) and Chaim and his daughter Beile all name him on their Geni profiles. A record for David Mendel Spiro, probably another son, calls him Shabsai the Kohen and names his wife Minna. A grandson born in Kroonstad in 1910 was named Sabse, which suggests the elder Sabse had died by then.",
-  "notes": "Hebrew name Shabsai haKohen (from David Mendel Spiro’s family). His wife may have been Minna (possible). Dates remain open; Geni’s broad birth range is an automatic estimate. Dr Simon (Sabse) Spiro, born Kroonstad 1910, of the Bultfontein Spiro family, was probably a grandson named after him. Estate files for Marcus (1930) and possibly Hyman (1958) have been located in the South African archives; their death notices could name his wife.",
+  "notes": "Hebrew name Shabsai haKohen (from David Mendel Spiro’s family). His wife may have been Minna (possible). Dates remain open; Geni’s broad birth range is an automatic estimate. Dr Simon (Sabse) Spiro, born Kroonstad 1910, of the Bultfontein Spiro family, was probably a grandson named after him. Estate files for Marcus (1930) and possibly Hyman (1958) have been located in the South African archives; their death notices could name his wife. His son Chaim’s gravestone at Pinelands reads “Chaim son of Shabsai the Kohen” and carries the Kohen hands. Sarah Rebecca Spiro’s stone at Willesden calls her husband David Mendel “son of Shabsai the Kohen”. The two stones are independent and agree.",
   "facts": [],
   "sources": [
    "sabb",
@@ -1819,7 +1882,8 @@
    "leeds",
    "tna",
    "roode",
-   "naairs"
+   "naairs",
+   "egspiro"
   ],
   "origin": "I500047 · Geni 29293545",
   "status": "Presumed deceased: Father of children born about 1871 and 1884.",
@@ -2300,7 +2364,7 @@
   ],
   "related": [],
   "story": "Meir appears in the family tree as the father of Ruben Kuper.",
-  "notes": "A separate marriage note in the export names Riva Leah Kuper formerly Kaplan (born Fleischer) · 4 Apr 1905 · George, Western Cape, South Africa. South African Jewish Rootsbank, cemetery entry 42637, under Meyer Kuper, age 73. His gravestone reads “Meir ben Yisrael” (Oudtshoorn cemetery list).",
+  "notes": "A separate marriage note in the export names Riva Leah Kuper formerly Kaplan (born Fleischer) · 4 Apr 1905 · George, Western Cape, South Africa. South African Jewish Rootsbank, cemetery entry 42637, under Meyer Kuper, age 73. His gravestone reads “Meir ben Yisrael” (Oudtshoorn cemetery list). The photograph of his stone in Oudtshoorn shows “Our dear father Meyer Kuper, died 25 June 1932” and the Hebrew date 21 Sivan 5692. His son Reuben’s stone in Pretoria names him as Meir. His second wife, Riva Leah, died on 28 November 1947 and is buried in Oudtshoorn; a Rae Kuper who died in Pretoria in 1966 is called “daughter of Meir” on her stone.",
   "facts": [
    [
     "Birth",
@@ -2321,6 +2385,10 @@
    [
     "Marriage",
     "Golda Kuper · 17 Sep 1876 · Jonava, Lithuania"
+   ],
+   [
+    "Hebrew death date",
+    "21 Sivan 5692 (gravestone)"
    ]
   ],
   "sources": [
@@ -2328,7 +2396,8 @@
    "gen",
    "extended",
    "cholout",
-   "oudts"
+   "oudts",
+   "egkuper"
   ],
   "origin": "I500063 · Geni 14303586",
   "status": "Deceased"
@@ -2497,7 +2566,9 @@
   "name": "Max Fleischer",
   "sex": "M",
   "family": "kuper",
-  "aka": [],
+  "aka": [
+   "Melech Fleischer?"
+  ],
   "dates": "c. 1840–1897",
   "parents": [],
   "partners": [
@@ -2505,7 +2576,7 @@
   ],
   "related": [],
   "story": "Max appears in the family tree as the father of Rosie Kuper.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 38354. His death notice is in the Cape Town archives (KAB MOOC 6/9/371, 1897). It should list his children. The Kimberley virtual cemetery gives the Hebrew date 21 Heshvan 5658, which is 16 November 1897, one day before the date in the family file.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 38354. His death notice is in the Cape Town archives (KAB MOOC 6/9/371, 1897). It should list his children. The Kimberley virtual cemetery gives the Hebrew date 21 Heshvan 5658, which is 16 November 1897, one day before the date in the family file. His daughter Rasse’s gravestone calls her father Melech, a name often anglicised as Max.",
   "facts": [
    [
     "Birth",
@@ -2529,7 +2600,8 @@
    "gen",
    "extended",
    "na-kuper",
-   "kimvc"
+   "kimvc",
+   "egkuper"
   ],
   "origin": "I500069 · Geni 695748529",
   "status": "Deceased"
@@ -2643,7 +2715,7 @@
   ],
   "related": [],
   "story": "David Mendel Spiro was born about December 1871 in Grusd (Gruzdžiai), Kovno province, near Šiauliai. He was a wholesale draper in Dublin, where he was naturalised in 1902, and later lived in Manchester. He died in Tel Aviv on 20 February 1940. His naturalisation papers are described as naming his parents Shabsy and Minna, and his wife’s gravestone calls him “Dovid Menachem son of Shabsai the Kohen”.",
-  "notes": "Leeds Jewry Database person I0039810. The National Archives (Kew) holds his naturalisation file HO 144/651/B38313 and certificate HO 334/34/12940 (20 October 1902, Dublin). One of his daughters married a Goldstone, which fits a family letter calling a Goldstone “a Spiro second cousin”. Son of Shabsai and Minna: supported. Brother of Marcus (Max): probable. WikiTree gives Šiauliai as his birthplace. The 1901 Irish census image confirms the household at 26 Lower Clanbrassil Street: wife Sarah Rebecca and six children, Dora, Benny, Moses, Solomon, Ellen and Hanah (supported). A Sarah Rebecca Spiro buried at Worcester, Cape, in 1907 is not his wife: the Leeds Jewry Database records his wife Sarah Rebecca, born Masell, dying in London on 21 March 1939, and the family was in Manchester by 1911.",
+  "notes": "Leeds Jewry Database person I0039810. The National Archives (Kew) holds his naturalisation file HO 144/651/B38313 and certificate HO 334/34/12940 (20 October 1902, Dublin). One of his daughters married a Goldstone, which fits a family letter calling a Goldstone “a Spiro second cousin”. Son of Shabsai and Minna: supported. Brother of Marcus (Max): probable. WikiTree gives Šiauliai as his birthplace. The 1901 Irish census image confirms the household at 26 Lower Clanbrassil Street: wife Sarah Rebecca and six children, Dora, Benny, Moses, Solomon, Ellen and Hanah (supported). A Sarah Rebecca Spiro buried at Worcester, Cape, in 1907 is not his wife: the Leeds Jewry Database records his wife Sarah Rebecca, born Masell, dying in London on 21 March 1939, and the family was in Manchester by 1911. Chaim Spiro’s gravestone in Cape Town also names his father as Shabsai the Kohen. That agreement makes David Mendel’s place as a brother of Chaim and Max more likely.",
   "facts": [
    [
     "Birth",
@@ -2667,7 +2739,8 @@
    "leeds",
    "tna",
    "irl1901",
-   "naairs"
+   "naairs",
+   "egspiro"
   ],
   "origin": "",
   "links": {
@@ -3654,7 +3727,7 @@
    "Lazarus Cornofski",
    "Eli Lazarus Cornofsky"
   ],
-  "dates": "",
+  "dates": "c. 1882–1922",
   "partners": [],
   "related": [],
   "story": "",
@@ -3662,9 +3735,25 @@
    [
     "Marriage",
     "Dermake · 19 Feb 1911 · Cape Town"
+   ],
+   [
+    "Birth",
+    "about 1882"
+   ],
+   [
+    "Death",
+    "7 Jul 1922 · Cape Town, aged 40"
+   ],
+   [
+    "Burial",
+    "Maitland Cemetery, Jewish section, Cape Town"
+   ],
+   [
+    "Hebrew name",
+    "Eliezer bar Moshe Karnofsky (gravestone)"
    ]
   ],
-  "status": "Presumed deceased: married in 1911",
+  "status": "Deceased (gravestone 1922)",
   "name": "Lazarus Cornofsky",
   "parents": [
    "mh10",
@@ -3673,9 +3762,10 @@
   "sources": [
    "capewed",
    "na-corn",
-   "gen"
+   "gen",
+   "egcorn"
   ],
-  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky.",
+  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky. His gravestone at Maitland reads “Eliezer bar Moshe Karnofsky”, son of Moshe (Morris), and says he was mourned by his wife and sons, his parents, and his sisters and brothers. That makes his link to Morris and Fanny supported. His only daughter died in 1921, aged nine. The 1926 court file under his name was opened after his death.",
   "deceasedNote": "Married in 1911, so born before about 1890."
  },
  "bella": {
@@ -3789,5 +3879,82 @@
   ],
   "deceasedNote": "Father of Golda Kuper, who was born about 1856.",
   "status": "Presumed deceased: father of Golda Kuper (born about 1856)"
+ },
+ "samc": {
+  "name": "Samuel Cornofsky",
+  "sex": "M",
+  "family": "barron",
+  "aka": [
+   "Sam Cornofsky",
+   "Shmuel bar Moshe"
+  ],
+  "dates": "c. 1899–1956",
+  "parents": [
+   "mh10",
+   "fannyc"
+  ],
+  "partners": [],
+  "related": [
+   "laz",
+   "mh9",
+   "rebm",
+   "bella"
+  ],
+  "story": "",
+  "facts": [
+   [
+    "Birth",
+    "about 1899"
+   ],
+   [
+    "Marriage",
+    "a bride surnamed Marks · 21 Oct 1923 · Cape Town"
+   ],
+   [
+    "Death",
+    "31 Jul 1956 · Cape Town"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ],
+   [
+    "Hebrew name",
+    "Shmuel bar Moshe (gravestone)"
+   ]
+  ],
+  "notes": "His gravestone reads “Reb Shmuel son of Reb Moshe”. The UCT cemetery index gives his death on 31 July 1956 aged 57, and his estate papers are in Cape Town (KAB MOOC 6/9/24080, 4517/56). As a son of Moshe Cornofsky born about 1899, he was probably the youngest son of Morris and Fanny. Probable.",
+  "sources": [
+   "egcorn",
+   "uctbroll",
+   "na-corn"
+  ],
+  "status": "Deceased (gravestone 1956)"
+ },
+ "jbroll": {
+  "name": "Jacob Broll",
+  "sex": "M",
+  "family": "moss",
+  "aka": [
+   "Yaakov Broll"
+  ],
+  "dates": "d. by 1923",
+  "parents": [],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Death",
+    "by 1923 · Cape Town (estate account 1923)"
+   ]
+  ],
+  "notes": "Tilly Moss, born Broll, is “daughter of Reb Yaakov” on her gravestone, and Issie Broll is “son of Yaakov” on his. A liquidation and distribution account for a Jacob Broll was filed in Cape Town in 1923 (KAB MOOC 13/1/4691, ref. 547). That he is the same Jacob is probable, not proved. His wife is unknown; Fanny Broll (1862–1937) is a possible candidate.",
+  "sources": [
+   "egmoss",
+   "na-moss"
+  ],
+  "status": "Deceased (estate account 1923)",
+  "deceasedNote": "Estate account filed in 1923."
  }
 }

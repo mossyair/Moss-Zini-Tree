@@ -1,9 +1,9 @@
 [
  {
   "question": "Does Max Spiro’s gravestone say “son of Shabsai the Kohen”?",
-  "status": "Top lookup",
-  "summary": "If David Mendel Spiro, son of Shabsai the Kohen and Minna, was Max’s brother, Max’s stone in Brandfort should give the same patronymic and may carry the Kohen hands.",
-  "next": "Find a photograph of the Brandfort stone (UCT 8114), for example through the South African Jewish cemetery projects. Also look for Max’s 1930 Orange Free State estate file and death notice, which should name his parents. His estate file is VAB MHG 22595 (1930).",
+  "status": "Partly answered",
+  "summary": "Max’s stone in Brandfort has still not been seen, but his brother Chaim’s has. It reads “Chaim son of Shabsai the Kohen” and carries the Kohen hands, matching David Mendel Spiro’s “son of Shabsai the Kohen” at Willesden.",
+  "next": "A photograph of Max’s stone (UCT 8114) would confirm that he shared the patronymic. His Free State estate file, VAB MHG 22595 (1930), should name his parents.",
   "refs": "UCT cemetery 8114. National Archives of South Africa (NAAIRS), Free State estates, 1930.",
   "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx"
  },
@@ -136,9 +136,9 @@
  },
  {
   "question": "Phil’s two places",
-  "status": "Location conflict",
-  "summary": "The file places Phil’s burial in Whitechapel, London. The South African index lists Phillip Moss in Cape Town’s Pinelands 1 on the exact death date, 3 January 1967. The 1929 Yearbook gives London as Phil’s origin.",
-  "next": "A burial register or gravestone with Tilly’s name could distinguish birthplace from burial place. The archive leaves the burial field open until the conflict is settled.",
+  "status": "Resolved",
+  "summary": "Phil and Tilly share a gravestone at Pinelands, Cape Town. Phil’s reads “Pinchas son of Yitzchak”, died 3 January 1967. Whitechapel was probably his birthplace.",
+  "next": "None needed.",
   "refs": "UCT, cemetery IDs 24392 and 21220. SA General 2364.",
   "url": "https://www.jewishroots.uct.ac.za/SAGeneral.aspx"
  },
@@ -152,8 +152,8 @@
  },
  {
   "question": "Who were Tilly Moss’s parents?",
-  "status": "New lead",
-  "summary": "Her 1945 estate file names her “Tilly Moss, née Broll”. Fanny Broll (1862–1937, Johannesburg) and Issy Broll (about 1898–1965, Cape Town) are possible relatives.",
-  "next": "Order KAB MOOC 6/9/12261 (1576/45). The death notice should name her parents. Then search the Broll name in Cape Town marriages around 1920–1928."
+  "status": "Father found",
+  "summary": "Her estate file names her Tilly Moss, née Broll, and her gravestone calls her “Tzila daughter of Reb Yaakov”. Issie Broll, “Yisrael son of Yaakov”, was probably her brother. A Jacob Broll’s estate account was filed in Cape Town in 1923.",
+  "next": "Order KAB MOOC 13/1/4691 (547) and KAB MOOC 6/9/12261 (1576/45) to confirm her father and find her mother."
  }
 ]
