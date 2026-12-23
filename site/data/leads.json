@@ -1,11 +1,11 @@
 [
  {
   "question": "Does Max Spiro’s gravestone say “son of Shabsai the Kohen”?",
-  "status": "Partly answered",
-  "summary": "Max’s stone in Brandfort has still not been seen, but his brother Chaim’s has. It reads “Chaim son of Shabsai the Kohen” and carries the Kohen hands, matching David Mendel Spiro’s “son of Shabsai the Kohen” at Willesden.",
-  "next": "A photograph of Max’s stone (UCT 8114) would confirm that he shared the patronymic. His Free State estate file, VAB MHG 22595 (1930), should name his parents.",
-  "refs": "UCT cemetery 8114. National Archives of South Africa (NAAIRS), Free State estates, 1930.",
-  "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx"
+  "status": "Answered",
+  "summary": "Yes. Max’s stone in Brandfort reads “Reb Mordechai son of Shabsai the Kohen”, born Lag BaOmer 5644 (13 May 1884). His brother Chaim’s stone in Cape Town carries the Kohen hands and the same patronymic, and David Mendel Spiro’s wife’s stone in London calls him “son of Shabsai the Kohen”.",
+  "next": "The remaining question is Sabse’s wife: order Max’s Free State estate file, VAB MHG 22595 (1930), and Hyman’s, KAB MOOC 6/9/24579, whose death notices should name their mother.",
+  "refs": "CHOL Brandfort cemetery table and photograph; eGGSA Pinelands photograph; Leeds Jewry Database.",
+  "url": "https://chol.website/cemeteries.htm#brandfort"
  },
  {
   "question": "What does David Mendel Spiro’s naturalisation file say?",
@@ -25,9 +25,9 @@
  },
  {
   "question": "Was Lena Goldblatt, born Spiro, one of the family?",
-  "status": "Possible",
-  "summary": "Lena Goldblatt, born Spiro, wife of Lewis Goldblatt, died in Kroonstad on 28 December 1918 aged 26 (UCT cemetery index 38833; estate file VAB MHG G1445). The Bultfontein Spiros had a son born in Kroonstad in 1910. Nothing yet connects her to Sabse’s family.",
-  "next": "Order VAB MHG G1445 and look for her gravestone in Kroonstad Old cemetery. A father’s Hebrew name on the stone would place her.",
+  "status": "Rejected as a sister",
+  "summary": "Her gravestone in Kroonstad reads “Mrs Sara Leah daughter of Reb Peretz”, wife of Louis Goldblatt, died 28 December 1918 aged 26. Her father was Peretz, not Shabsai, so she was not Max’s sister. A cousin is still possible.",
+  "next": "Only if a Peretz Spiro turns up in the family. Her estate file is VAB MHG G1445.",
   "refs": "NAAIRS VAB MHG G1445. UCT 38833."
  },
  {
@@ -129,7 +129,7 @@
  {
   "question": "The four brothers of Spiro Bros.",
   "status": "Names to test",
-  "summary": "A 2009 family letter names Zelig, Chaim and Max. Geni lists them alongside David Mendel, Beile and Gita. The timeline suggests a fourth brother but cannot tell us who ran the shop. Beile’s profile gives Shapiro as another spelling.",
+  "summary": "A 2009 family letter names Zelig, Chaim and Max. Geni lists them alongside David Mendel, Beile and Gita. The timeline suggests a fourth brother but cannot tell us who ran the shop. Beile’s profile gives Shapiro as another spelling. Max’s and Chaim’s stones both read “son of Shabsai the Kohen”, so any brother should share that patronymic.",
   "next": "Look for the Hebrew name of the father on the stone of Max Spiro in Brandfort. Compare it with a brother’s stone. A different Sabse, born in 1911, is too young to be their father.",
   "refs": "Geni, Sabse Spiro. UCT cemetery entries 8114 and 76877.",
   "url": "https://www.geni.com/people/Sabse-Spiro/6000000001276080651"

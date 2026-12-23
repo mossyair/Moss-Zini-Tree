@@ -784,5 +784,18 @@
   "label": "Read from the photograph",
   "url": "https://kimberley.jewishcemetery.net/deceaseds/view/646",
   "linkTitle": "Open the record"
+ },
+ "cholbrand": {
+  "title": "Max Spiro’s gravestone at Brandfort",
+  "kind": "Gravestone photograph",
+  "when": "1930",
+  "evidence": "image",
+  "images": [],
+  "credit": "Country Communities Heritage (CHOL) website, Brandfort cemetery table, adapted from the South African Jewish Rootsbank (University of Cape Town), with a photograph taken in January 2010 for the Small Jewish Communities Association of South Africa. Viewed 23 December 2026; Hebrew read and translated for this site. The photograph is not reproduced here.",
+  "desc": "“ר׳ מרדכי בר שבתי הכהן נולד ל״ג בעומר תרמ״ד ונפטר א׳ מנחם אב תר״צ תנצב״ה” (Reb Mordechai son of Shabsai the Kohen, born on Lag BaOmer 5644 and died on 1 Menachem Av 5690; may his soul be bound in the bond of life). “In loving memory of our dear father and brother Max Spiro, died on the 26 July 1930 at Brandfort, aged 46.” The CHOL table reads: “SPIRO, Max, Mordechai b Shabtai HaCohen, 1930-07-26, 46.”",
+  "reading": "This answers the test set for Max’s stone: it names the same father, Shabsai the Kohen, as his brother Chaim’s stone in Cape Town and David Mendel Spiro’s wife’s stone in London. It also gives Max’s exact birth date. Lag BaOmer 5644 was 13 May 1884, and 1 Av 5690 was 26 July 1930, the English date on the stone. His Hebrew name was Mordechai, the name behind both Marcus and Max.",
+  "label": "Read from the photograph",
+  "url": "https://chol.website/cemeteries.htm#brandfort",
+  "linkTitle": "Open the Brandfort table"
  }
 }
