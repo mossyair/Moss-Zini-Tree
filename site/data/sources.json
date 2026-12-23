@@ -543,5 +543,29 @@
   "desc": "Recollections preserved by the family about the Argamani grandparents. They have not yet been checked against civil or community records.",
   "reading": "Use these as leads. A marriage record, death notice or gravestone would confirm names, dates and places.",
   "label": "Reading notes"
+ },
+ "irl1901": {
+  "title": "David Spiro’s household in the 1901 Irish census",
+  "kind": "Census return",
+  "when": "31 March 1901",
+  "evidence": "image",
+  "images": [],
+  "credit": "Census of Ireland 1901, Form A, 26 Lower Clanbrassil Street East, Wood Quay, Dublin. National Archives of Ireland, image nai003809311.",
+  "desc": "David Spiro, 30, head, “Wholsale Draper”, born Russia, with his wife Sarah Rebecca, 30, born Russia, and six children born in Dublin: Dora 8, Benny 7, Moses 5, Solomon 4, Ellen 2 and Hanah, 4 months. All are entered as Hebrew.",
+  "label": "Reading notes",
+  "reading": "The image was inspected. “Sarah” is written above “Rebecca” on line 2, matching the name Sarah Rebecca on her Willesden stone. The six children match the 1902 naturalisation note, “married with 6 children”. The family is not in the 1911 Irish census, which fits the Leeds database’s 1911 address in Cheetham, Manchester. An Annie Spiro, 75, born Germany, living at no. 35 in the same street, was the mother of the Taylor household there, not of David, and is not Sabse’s wife.",
+  "url": "https://nationalarchives.ie/collections/search-the-census/",
+  "linkTitle": "Search the 1901 and 1911 census"
+ },
+ "naairs": {
+  "title": "Spiro estate and court files in the South African archives index",
+  "kind": "Archive catalogue",
+  "when": "1902–1958",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Free State Archives Repository (VAB) and Cape Town Archives Repository (KAB). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Estate files for Marcus Spiro (VAB MHG 22595, 1930, “eggenote Clara (gebore Sher)”) and Clara Spiro, born Sher (VAB MHG 18528, 1926). Estate papers of Hyman Spiro (KAB MOOC 6/9/24579, 3620/58, 1958) and his 1902 naturalisation application (KAB CO 8584/22). Free State court files for a Spiro Brothers firm (1914) and for Selig Spiro (1914, 1928, 1929, 1932). An estate file for Lena Goldblatt, born Spiro, wife of Lewis Goldblatt (VAB MHG G1445, 1918). Articles of clerkship for Harold Gritzman (VAB HG 7/5/1/82, 301/1940).",
+  "label": "Reading notes",
+  "reading": "“Eggenote, gebore” means “spouse, born”; “nooiensvan” means “maiden name”. A South African death notice in an estate file normally names the deceased’s parents and children, so the Marcus and Hyman files could name Sabse’s wife from two more sons. The index gives no ages or parents, so Selig as Zelig, Hyman as Chaim and Lena as a Spiro daughter remain possibilities. Copies can be ordered using the source, volume and reference."
  }
 }

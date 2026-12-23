@@ -3,7 +3,7 @@
   "question": "Does Max Spiro’s gravestone say “son of Shabsai the Kohen”?",
   "status": "Top lookup",
   "summary": "If David Mendel Spiro, son of Shabsai the Kohen and Minna, was Max’s brother, Max’s stone in Brandfort should give the same patronymic and may carry the Kohen hands.",
-  "next": "Find a photograph of the Brandfort stone (UCT 8114), for example through the South African Jewish cemetery projects. Also look for Max’s 1930 Orange Free State estate file and death notice, which should name his parents.",
+  "next": "Find a photograph of the Brandfort stone (UCT 8114), for example through the South African Jewish cemetery projects. Also look for Max’s 1930 Orange Free State estate file and death notice, which should name his parents. His estate file is VAB MHG 22595 (1930).",
   "refs": "UCT cemetery 8114. National Archives of South Africa (NAAIRS), Free State estates, 1930.",
   "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx"
  },
@@ -22,6 +22,13 @@
   "next": "Order 512/4/188 (marriage, 1881), CEN/40/232 (death, 1897) and 512/6/35 (marriage, 1887).",
   "refs": "Lancashire BMD.",
   "url": "https://www.lancashirebmd.org.uk/"
+ },
+ {
+  "question": "Was Lena Goldblatt, born Spiro, one of the family?",
+  "status": "Possible",
+  "summary": "Lena Goldblatt, born Spiro, wife of Lewis Goldblatt, died in Kroonstad on 28 December 1918 aged 26 (UCT cemetery index 38833; estate file VAB MHG G1445). The Bultfontein Spiros had a son born in Kroonstad in 1910. Nothing yet connects her to Sabse’s family.",
+  "next": "Order VAB MHG G1445 and look for her gravestone in Kroonstad Old cemetery. A father’s Hebrew name on the stone would place her.",
+  "refs": "NAAIRS VAB MHG G1445. UCT 38833."
  },
  {
   "question": "Who were Morris and Fanny’s fathers?",
@@ -49,9 +56,9 @@
  },
  {
   "question": "Who was Sabse’s wife?",
-  "status": "Record to seek",
-  "summary": "The tree calls Minnie’s father Marcus (Max) Spiro, son of Sabse. The Brandfort index matches his death date. Clara’s Brixton entry agrees too. Neither lists parents. The naturalization entry for Marcus born in 1882 remains separate.",
-  "next": "Look for an Orange Free State estate notice for Max or Marcus, died 26 July 1930. Check his parents, Clara and the children Sidney, Molly and Chesna Mina. The mother’s name could extend the branch opposite Sabse.",
+  "status": "Files located",
+  "summary": "The tree calls Minnie’s father Marcus (Max) Spiro, son of Sabse. The Brandfort index matches his death date. Clara’s Brixton entry agrees too. Neither lists parents. The naturalization entry for Marcus born in 1882 remains separate. The South African archives index now shows Marcus Spiro’s 1930 estate file (VAB MHG 22595) and Hyman Spiro’s 1958 estate papers (KAB MOOC 6/9/24579).",
+  "next": "Order the death notices in VAB MHG 22595 and KAB MOOC 6/9/24579. Three sons naming the same parents would settle her name.",
   "refs": "Geni, Chaim Spiro, son of Sabse. Family export F500020. Compare UCT records 8114 and 10272.",
   "url": "https://www.geni.com/people/Chaim-Spiro/6000000000623295038"
  },
