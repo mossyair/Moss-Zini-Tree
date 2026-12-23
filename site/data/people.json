@@ -1306,7 +1306,7 @@
   ],
   "related": [],
   "story": "Jack appears in the family tree as a son of David Moses and Rebecca Urbach. The next generation includes William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617. A Johannesburg estate file for Jacob Moss, 1948 (TAB MHG 30/49), probably belongs to him.",
+  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617. A Johannesburg estate file for Jacob Moss, 1948 (TAB MHG 30/49), probably belongs to him. The Germiston Jewish marriage register lists Jacob Moss marrying a bride surnamed Marks on 5 January 1910. His sons were born in 1911 and 1912, one of them in Germiston, so this is probably his marriage to Fanny.",
   "facts": [
    [
     "Birth",
@@ -1323,12 +1323,17 @@
    [
     "Occupation",
     "Tailor"
+   ],
+   [
+    "Marriage",
+    "a bride surnamed Marks (probably Fanny) · 5 Jan 1910 · Germiston"
    ]
   ],
   "sources": [
    "tree",
    "gen",
-   "na-moss"
+   "na-moss",
+   "uctmarr"
   ],
   "origin": "I500031 · Geni 30408945",
   "status": "Deceased"
@@ -2101,7 +2106,9 @@
   "name": "Fanny Moss",
   "sex": "F",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Fanny Marks?"
+  ],
   "dates": "1886–1965",
   "parents": [],
   "partners": [
@@ -2109,7 +2116,7 @@
   ],
   "related": [],
   "story": "Fanny appears in the family tree as the mother of William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889. A Johannesburg estate file for Fanny Moss, 1965 (TAB MHG 4110/1965), fits her death in May 1965.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889. A Johannesburg estate file for Fanny Moss, 1965 (TAB MHG 4110/1965), fits her death in May 1965. Probably born Marks: Jacob Moss married a Marks bride in Germiston on 5 January 1910.",
   "facts": [
    [
     "Birth",
@@ -2128,7 +2135,8 @@
    "tree",
    "gen",
    "extended",
-   "na-moss"
+   "na-moss",
+   "uctmarr"
   ],
   "origin": "I500058 · Geni 30408963",
   "status": "Deceased"
@@ -3620,7 +3628,7 @@
   "facts": [
    [
     "Marriage",
-    "Miller · 9 Aug 1908 · Cape Town"
+    "William Miller · 9 Aug 1908 · Cape Town"
    ]
   ],
   "status": "Deceased (estate papers 1952)",
@@ -3632,9 +3640,10 @@
   "sources": [
    "capewed",
    "na-corn",
-   "gen"
+   "gen",
+   "uctmarr"
   ],
-  "notes": "Born Cornofsky. Geni lists Rebecca Miller as a daughter of Morris and Fanny. A Miller–Cornofski wedding was registered in Cape Town on 9 August 1908, and her estate papers, “Miller, Rebecca Bertha. Born Cornofsky”, were opened there in 1952. Probable sister of Lena Barron.",
+  "notes": "Born Cornofsky. Geni lists Rebecca Miller as a daughter of Morris and Fanny. A Miller–Cornofski wedding was registered in Cape Town on 9 August 1908, and her estate papers, “Miller, Rebecca Bertha. Born Cornofsky”, were opened there in 1952. Probable sister of Lena Barron. The Rootsbank gives the groom as William Miller.",
   "deceasedNote": "Estate papers filed in 1952."
  },
  "laz": {
@@ -3681,7 +3690,7 @@
   "facts": [
    [
     "Marriage",
-    "Diamond · 21 Dec 1913 · Cape Town"
+    "Tobias Diamond · 21 Dec 1913 · Cape Town"
    ]
   ],
   "status": "Deceased (estate papers 1944)",
@@ -3693,9 +3702,10 @@
   "sources": [
    "capewed",
    "gen",
-   "na-corn"
+   "na-corn",
+   "uctmarr"
   ],
-  "notes": "Born Cornofski. Geni lists Bella Diamond as a daughter of Morris and Fanny. A Diamond–Cornofski wedding was registered in Cape Town on 21 December 1913. Probable sister of Lena Barron. Her estate papers read “Diamond, Bella. Nee Carnofski” (KAB MOOC 6/9/10647, 1944).",
+  "notes": "Born Cornofski. Geni lists Bella Diamond as a daughter of Morris and Fanny. A Diamond–Cornofski wedding was registered in Cape Town on 21 December 1913. Probable sister of Lena Barron. Her estate papers read “Diamond, Bella. Nee Carnofski” (KAB MOOC 6/9/10647, 1944). The Rootsbank gives the groom as Tobias Diamond.",
   "deceasedNote": "Estate papers filed in 1944."
  },
  "fannyc": {
