@@ -842,7 +842,8 @@
   ],
   "dates": "1886/87–1965",
   "parents": [
-   "mh10"
+   "mh10",
+   "fannyc"
   ],
   "partners": [
    "mh8"
@@ -892,7 +893,9 @@
    "mh11",
    "mh12"
   ],
-  "partners": [],
+  "partners": [
+   "fannyc"
+  ],
   "related": [],
   "story": "To find Morris in the tree, follow three spellings. His own record says Karnovsky. His daughter Lena’s says Cornofsky. A promising 1881 marriage in Manchester spells it Carnofskie.",
   "notes": "Manchester Great Synagogue marriage 512/4/188 (1881) may identify his and Fanny’s fathers. The Cape Town New Hebrew Congregation registers also contain marriages of Barron, Miller and Diamond to Cornofski brides (1908–1913), which fit his daughters in Geni. One Geni extract gives Vilkija, near Kaunas, as the birthplace of his brother Barnet. His estate papers, as Morris Cornofsky, were opened in Cape Town in 1930 (KAB MOOC 6/9/3682).",
@@ -1730,7 +1733,7 @@
   ],
   "related": [],
   "story": "Tilly appears in the family tree as the mother of Beryl Hanna Moss.",
-  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked.",
+  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked. The Cape Town archives also hold a 1923 distribution account for Jacob Broll and the 1955 estate of Rebecca Klevansky, née Broll; a Moss and Broll property subdivision in Sea Point is filed in 1951. Any of these may be her family.",
   "facts": [
    [
     "Birth",
@@ -3599,7 +3602,7 @@
    "Rebecca Cornofsky",
    "Rebecca Cornofski"
   ],
-  "dates": "",
+  "dates": "d. c. 1952",
   "partners": [],
   "related": [],
   "story": "",
@@ -3613,7 +3616,7 @@
   "name": "Rebecca Bertha Miller",
   "parents": [
    "mh10",
-   ""
+   "fannyc"
   ],
   "sources": [
    "capewed",
@@ -3621,13 +3624,14 @@
    "gen"
   ],
   "notes": "Born Cornofsky. Geni lists Rebecca Miller as a daughter of Morris and Fanny. A Miller–Cornofski wedding was registered in Cape Town on 9 August 1908, and her estate papers, “Miller, Rebecca Bertha. Born Cornofsky”, were opened there in 1952. Probable sister of Lena Barron.",
-  "deceasedNote": "Married in 1908; estate papers filed in 1952."
+  "deceasedNote": "Estate papers filed in 1952."
  },
  "laz": {
   "sex": "M",
   "family": "barron",
   "aka": [
-   "Lazarus Cornofski"
+   "Lazarus Cornofski",
+   "Eli Lazarus Cornofsky"
   ],
   "dates": "",
   "partners": [],
@@ -3643,14 +3647,14 @@
   "name": "Lazarus Cornofsky",
   "parents": [
    "mh10",
-   ""
+   "fannyc"
   ],
   "sources": [
    "capewed",
    "na-corn",
    "gen"
   ],
-  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron.",
+  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky.",
   "deceasedNote": "Married in 1911, so born before about 1890."
  },
  "bella": {
@@ -3659,7 +3663,7 @@
   "aka": [
    "Bella Cornofski"
   ],
-  "dates": "",
+  "dates": "d. c. 1944",
   "partners": [],
   "related": [],
   "story": "",
@@ -3669,17 +3673,56 @@
     "Diamond · 21 Dec 1913 · Cape Town"
    ]
   ],
-  "status": "Presumed deceased: married in 1913",
+  "status": "Deceased (estate papers 1944)",
   "name": "Bella Diamond",
   "parents": [
    "mh10",
-   ""
+   "fannyc"
   ],
   "sources": [
    "capewed",
-   "gen"
+   "gen",
+   "na-corn"
   ],
-  "notes": "Born Cornofski. Geni lists Bella Diamond as a daughter of Morris and Fanny. A Diamond–Cornofski wedding was registered in Cape Town on 21 December 1913. Probable sister of Lena Barron.",
-  "deceasedNote": "Married in 1913, so born before about 1895."
+  "notes": "Born Cornofski. Geni lists Bella Diamond as a daughter of Morris and Fanny. A Diamond–Cornofski wedding was registered in Cape Town on 21 December 1913. Probable sister of Lena Barron. Her estate papers read “Diamond, Bella. Nee Carnofski” (KAB MOOC 6/9/10647, 1944).",
+  "deceasedNote": "Estate papers filed in 1944."
+ },
+ "fannyc": {
+  "name": "Fanny Cornofsky",
+  "sex": "F",
+  "family": "barron",
+  "aka": [
+   "Fanny Ginofsky",
+   "Fanny Genofskie",
+   "Fanny Genofsky"
+  ],
+  "dates": "d. c. 1940",
+  "parents": [],
+  "partners": [
+   "mh10"
+  ],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Marriage",
+    "Morris Carnofskie · 1881 · Great Synagogue, Manchester (Prestwich district), England"
+   ],
+   [
+    "Death",
+    "about 1940 · Cape Town, South Africa (estate papers 1940)"
+   ]
+  ],
+  "notes": "Born Ginofsky; also spelled Genofskie and Genofsky. Three independent records agree on her maiden name: the 1881 Manchester marriage index pairs Fanny Genofskie with Morris Carnofskie, the 1887 and 1892 birth indexes give Ginofski as the mother’s maiden name, and her estate papers in Cape Town read “Cornofsky, Fanny. Nee Ginofsky” (KAB MOOC 6/9/7223, 1940). Geni names her as the mother of Lena, Rebecca, Bella and Lazarus. Mary Genoffskie, who married Simon Darkmake in Manchester in 1887, may have been her sister.",
+  "sources": [
+   "na-corn",
+   "manc",
+   "gro",
+   "lancs",
+   "lancs2",
+   "gen",
+   "capewed"
+  ],
+  "status": "Deceased (estate papers 1940)"
  }
 }

@@ -353,6 +353,23 @@
   "body": "Manchester’s index pairs Fanny Genofskie with Morris Carnofskie. The national index places both names on Prestwich page 592 in volume 8d. They are strong candidates for Lena’s parents."
  },
  {
+  "year": 1881,
+  "date": "June quarter 1881",
+  "places": [
+   "man"
+  ],
+  "people": [
+   "mh10",
+   "fannyc"
+  ],
+  "sources": [
+   "manc",
+   "gro"
+  ],
+  "title": "Morris and Fanny marry",
+  "body": "The Manchester marriage indexes pair Morris Carnofskie with Fanny Genofskie at the Great Synagogue."
+ },
+ {
   "year": 1882,
   "date": "1882",
   "places": [],
@@ -847,6 +864,7 @@
   ],
   "people": [
    "mh10",
+   "fannyc",
    "mh9",
    "rebm",
    "laz",
@@ -855,8 +873,8 @@
   "sources": [
    "capewed"
   ],
-  "title": "Three Cornofski weddings",
-  "body": "The New Hebrew Congregation registers record marriages of Barron, Miller and Diamond to Cornofski brides."
+  "title": "Four Cornofski weddings",
+  "body": "The New Hebrew Congregation registers record marriages of Barron, Miller and Diamond to Cornofski brides, and of Lazarus Cornofsky to a Dermake bride."
  },
  {
   "year": 1909,
@@ -1521,6 +1539,22 @@
   ],
   "title": "Death of David Mendel Spiro",
   "body": "He dies at the Assuta Hospital, Tel Aviv."
+ },
+ {
+  "year": 1940,
+  "date": "1940",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "fannyc",
+   "mh10"
+  ],
+  "sources": [
+   "na-corn"
+  ],
+  "title": "Estate of Fanny Cornofsky, née Ginofsky",
+  "body": "Her estate papers give her maiden name and place her death in Cape Town ten years after Morris."
  },
  {
   "year": 1942,
