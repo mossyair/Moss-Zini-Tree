@@ -2283,13 +2283,16 @@
    "Meyer Kuper?"
   ],
   "dates": "1856–1932",
-  "parents": [],
+  "parents": [
+   "yisk",
+   ""
+  ],
   "partners": [
    "mh64"
   ],
   "related": [],
   "story": "Meir appears in the family tree as the father of Ruben Kuper.",
-  "notes": "A separate marriage note in the export names Riva Leah Kuper formerly Kaplan (born Fleischer) · 4 Apr 1905 · George, Western Cape, South Africa. South African Jewish Rootsbank, cemetery entry 42637, under Meyer Kuper, age 73.",
+  "notes": "A separate marriage note in the export names Riva Leah Kuper formerly Kaplan (born Fleischer) · 4 Apr 1905 · George, Western Cape, South Africa. South African Jewish Rootsbank, cemetery entry 42637, under Meyer Kuper, age 73. His gravestone reads “Meir ben Yisrael” (Oudtshoorn cemetery list).",
   "facts": [
    [
     "Birth",
@@ -2315,7 +2318,9 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "cholout",
+   "oudts"
   ],
   "origin": "I500063 · Geni 14303586",
   "status": "Deceased"
@@ -2329,13 +2334,16 @@
    "Golda Lewin"
   ],
   "dates": "c. 1856–1899",
-  "parents": [],
+  "parents": [
+   "shimsh",
+   ""
+  ],
   "partners": [
    "mh63"
   ],
   "related": [],
   "story": "Golda appears in the family tree as the mother of Ruben Kuper.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 42636, under Golde Kuper, née Levin, age 44. The file dates her death seven days after the recorded burial. The cemetery lists 16 December 1899. Only the month and year are carried into the event fields. Her death notice, filed as “Kuper, Golda. Nee Lewin”, is in the Cape Town archives (KAB MOOC 6/9/399, 1900). It agrees with the cemetery’s maiden name.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 42636, under Golde Kuper, née Levin, age 44. The file dates her death seven days after the recorded burial. The cemetery lists 16 December 1899. Only the month and year are carried into the event fields. Her death notice, filed as “Kuper, Golda. Nee Lewin”, is in the Cape Town archives (KAB MOOC 6/9/399, 1900). It agrees with the cemetery’s maiden name. Her gravestone reads “Golda bat Shimon Shalom”.",
   "facts": [
    [
     "Birth",
@@ -2358,7 +2366,8 @@
    "tree",
    "gen",
    "extended",
-   "na-kuper"
+   "na-kuper",
+   "cholout"
   ],
   "origin": "I500064 · Geni 29757855",
   "status": "Deceased"
@@ -2488,7 +2497,7 @@
   ],
   "related": [],
   "story": "Max appears in the family tree as the father of Rosie Kuper.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 38354. His death notice is in the Cape Town archives (KAB MOOC 6/9/371, 1897). It should list his children.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 38354. His death notice is in the Cape Town archives (KAB MOOC 6/9/371, 1897). It should list his children. The Kimberley virtual cemetery gives the Hebrew date 21 Heshvan 5658, which is 16 November 1897, one day before the date in the family file.",
   "facts": [
    [
     "Birth",
@@ -2511,7 +2520,8 @@
    "tree",
    "gen",
    "extended",
-   "na-kuper"
+   "na-kuper",
+   "kimvc"
   ],
   "origin": "I500069 · Geni 695748529",
   "status": "Deceased"
@@ -3724,5 +3734,48 @@
    "capewed"
   ],
   "status": "Deceased (estate papers 1940)"
+ },
+ "yisk": {
+  "name": "Yisrael Kuper",
+  "sex": "M",
+  "family": "kuper",
+  "aka": [
+   "Yisrael",
+   "ישראל"
+  ],
+  "dates": "",
+  "parents": [],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [],
+  "notes": "Known only from his son’s gravestone in Oudtshoorn, which reads “Meir ben Yisrael”. The surname Kuper is assumed from his son.",
+  "sources": [
+   "cholout"
+  ],
+  "deceasedNote": "Father of Meir Kuper, who was born about 1856.",
+  "status": "Presumed deceased: father of Meir Kuper (born about 1856)"
+ },
+ "shimsh": {
+  "name": "Shimon Shalom Levin",
+  "sex": "M",
+  "family": "kuper",
+  "aka": [
+   "Shimon Shalom Lewin",
+   "שמעון שלום"
+  ],
+  "dates": "",
+  "parents": [],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [],
+  "notes": "Known only from his daughter’s gravestone in Oudtshoorn, which reads “Golda bat Shimon Shalom”. Her death notice and the cemetery give her maiden name as Lewin or Levin, so that was probably his surname. Golda was born about 1856 in Šeduva.",
+  "sources": [
+   "cholout",
+   "na-kuper"
+  ],
+  "deceasedNote": "Father of Golda Kuper, who was born about 1856.",
+  "status": "Presumed deceased: father of Golda Kuper (born about 1856)"
  }
 }

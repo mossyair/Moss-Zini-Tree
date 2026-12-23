@@ -454,7 +454,7 @@
   "when": "2021",
   "evidence": "publication",
   "credit": "F. Shaskolsky, The Jewish Community of Brandfort, Free State (2021), page 32. Country Communities Heritage (CHOL).",
-  "desc": "A wedding portrait of a Brandfort couple is captioned as the parents of a contributor “who took Minnie Spiro in”.",
+  "desc": "A wedding portrait of a Brandfort couple is captioned as the parents of a contributor “who took Minnie Spiro in”. The book also records that the Brandfort Hebrew Congregation was founded in 1903, its synagogue built in 1907 and its cemetery laid out in 1908, and that families came for the holidays from Bultfontein and other towns.",
   "reading": "The family memoir says Chaim and Miriam took in all three children. The two accounts may describe different periods: Max Spiro died in Brandfort in July 1930. No date is given for Minnie’s stay. The page images in the PDF were inspected.",
   "label": "Reading notes",
   "url": "https://chol.website/communities/brandfort/Brandfort%20Book.pdf",
@@ -633,5 +633,41 @@
   "desc": "Gritzman: Morris (1893–25 May 1972), Fanny Rose (1904–1984), Isaac Jacob “Jack” (15 Mar 1906–21 May 1989), Hyman (1908–14 Sep 1995) and Abraham Harold (1910–2 Apr 1962), mostly at West Park, Johannesburg. Cornofsky at Pinelands, Cape Town: Samuel (died 31 Jul 1956 aged 57), Mark (died 1979 aged 78), Reuben (died 1981 aged 76). Broll: Fanny (1862–1937, Brixton), Issy (died 1965 aged 67, Pinelands).",
   "reading": "The Gritzman dates fit Beile Gritzmacher’s children, born 1893–1910, and settle that Hyman (born 1908) and Abraham Harold (born 1910) are two men. Samuel, Mark and Reuben Cornofsky were born about 1899–1905 and could be Morris’s younger children. Issy Broll, born about 1898, could be Tilly’s brother. None of these entries names parents.",
   "label": "Reading notes"
+ },
+ "cholout": {
+  "title": "Oudtshoorn Jewish cemetery list",
+  "kind": "Cemetery index",
+  "when": "1899–1947",
+  "evidence": "index",
+  "images": [],
+  "url": "https://chol.website/communities/oudtshoorn/cemetery.htm",
+  "credit": "Country Communities (CHOL) website, Oudtshoorn cemetery table, adapted from the South African Jewish Rootsbank, University of Cape Town.",
+  "desc": "KUPER, Golde, maiden name LEVIN, Hebrew name “Golda b[at] Shimon Shalom”, died 1899-12-16, aged 44. KUPER, Meyer, Hebrew name “Meir b[en] Yisrael”, died 1932-06-25, aged 73. Also KUPER, David, died 1907-02-16 aged 6; KUPER, Riva, died 1947-11-28; GRITZMAN, Simon, died 1904-09-12 aged 35.",
+  "reading": "The Hebrew names come from the gravestones and give each spouse’s father: Yisrael for Meir and Shimon Shalom for Golda. Riva is probably Meir’s second wife, Riva Leah, born Fleischer. David, a child who died in 1907, may be a son of that marriage. Simon Gritzman is the earliest Gritzman found in South Africa.",
+  "label": "Reading notes"
+ },
+ "kimvc": {
+  "title": "Max Fleischer in the Kimberley virtual cemetery",
+  "kind": "Cemetery index",
+  "when": "1897",
+  "evidence": "index",
+  "images": [],
+  "url": "https://kimberley.jewishcemetery.net/deceaseds/view/234",
+  "credit": "Kimberley Jewish Heritage Group, Kimberley Jewish virtual cemetery, entry 234.",
+  "desc": "MAX FLEISCHER. Death date 21 Heshvan 5658 (16 Nov 1897). Cemetery: Kimberley, Stead Street.",
+  "reading": "The Hebrew date converts to 16 November 1897, one day earlier than the date in the family file (17 November). The Hebrew date is probably closer to the stone.",
+  "label": "Reading notes"
+ },
+ "oudts": {
+  "title": "Oudtshoorn and the feather trade",
+  "kind": "Community history",
+  "when": "1883–1914",
+  "evidence": "publication",
+  "images": [],
+  "url": "https://kehilalinks.jewishgen.org/oudtshoorn/Community.html",
+  "credit": "JewishGen KehilaLinks, Oudtshoorn pages; Country Communities (CHOL) Oudtshoorn timeline (https://chol.website/communities/oudtshoorn/timeline.htm).",
+  "desc": "Most congregants of the Queen Street synagogue in Oudtshoorn came from Šiauliai (Shavl), those of St John’s Street from Kelmė. The town was called the “Jerusalem of Africa”. Between 1883 and 1890, 37 of the 50 Jews naturalised there gave their occupation as feather buyer. About 600 Jewish families lived there from 1900 to 1914, when the market for ostrich feathers collapsed.",
+  "reading": "General background for the Kuper family, not a record of them.",
+  "label": "About this source"
  }
 }
