@@ -169,7 +169,13 @@ else:
 for f in SITE.rglob('*'):
     if f.is_file() and f.stat().st_size > 25 * 1024 * 1024:
         err(f'{f.relative_to(ROOT)} is over 25 MiB, too large for Cloudflare Pages')
-used = {im for s in S.values() for im in s.get('images', [])} | {s.get(x) for s in ST for x in ('image', 'image2')}
+for pk, v in (SITE_CFG.get('views') or {}).items():
+    if pk not in L: err(f'town view {pk}: unknown place')
+    if v.get('image') not in media: err(f'town view {pk}: image site/media/{v.get("image")}.jpg not found')
+    for f in ('title', 'date', 'credit'):
+        if not v.get(f): err(f'town view {pk}: missing {f}')
+    https(v.get('url'), f'town view {pk}')
+used = {im for s in S.values() for im in s.get('images', [])} | {s.get(x) for s in ST for x in ('image', 'image2')} | {v.get('image') for v in (SITE_CFG.get('views') or {}).values()}
 for m in sorted(media - used):
     warn(f'site/media/{m}.jpg is not used by any record or story')
 

@@ -259,7 +259,7 @@
   "aka": [
    "Janie Yente Murmelstein",
    "Jenny",
-   "Jane Moss?",
+   "Jane Moss",
    "גייני"
   ],
   "dates": "1872?–1947",
@@ -269,7 +269,7 @@
   ],
   "related": [],
   "story": "The family memoir calls her Jenny. In the tree, Janie Yente Murmelstein and Isaac Moss raised Phil (Pinchas), Esther, Ben, Joseph and David. The youngest, Dave, became a tailor and married Minnie Spiro.",
-  "notes": "The match is probable. The Cape Town burial index lists Jane Moss, age 77, on the tree’s exact death date, which suggests a birth around 1870. The tree gives 1872.",
+  "notes": "The match is now supported by her estate file. The Cape Town burial index lists Jane Moss, age 77, on the tree’s exact death date, which suggests a birth around 1870. The tree gives 1872. The Cape Town archives index lists the estate papers of “Moss, Jane. Nee Murmelstein” (KAB MOOC 6/9/15701, 1949), which joins the Cape Town Jane Moss to her maiden name.",
   "facts": [
    [
     "Birth",
@@ -289,7 +289,8 @@
    "gen",
    "tree",
    "phil",
-   "moses"
+   "moses",
+   "na-moss"
   ],
   "origin": "I500022 · Geni 23331520",
   "tentative": true,
@@ -412,7 +413,7 @@
   ],
   "related": [],
   "story": "In Vilna, Solomon repaired watches at the end of the building where his family lived. His 1937 certificate in South Africa still gives his occupation as watchmaker.",
-  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies.",
+  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies. His estate papers are in Cape Town (KAB MOOC 6/9/15857, 1949).",
   "facts": [
    [
     "Birth",
@@ -434,7 +435,8 @@
    "ram",
    "tree",
    "dates",
-   "sven"
+   "sven",
+   "na-gil"
   ],
   "origin": "I500013 · RamTree 7001780",
   "status": "Deceased"
@@ -456,7 +458,7 @@
   ],
   "related": [],
   "story": "Known in the family as Rachel, she took her sons to South Africa to join Solomon. Decades later a bowl of vegetable soup in Švenčionys reminded Ike of her cooking.",
-  "notes": "A family album gives 9 January 1893. RamTree gives 1892 and an approximate death in 1959. The UCT index lists Rachel “Gilinssky”, died 2 September 1959 aged 66, at Pinelands 1, Cape Town (ID 24230), which fits.",
+  "notes": "A family album gives 9 January 1893. RamTree gives 1892 and an approximate death in 1959. The UCT index lists Rachel “Gilinssky”, died 2 September 1959 aged 66, at Pinelands 1, Cape Town (ID 24230), which fits. Her estate papers, under “Gilinsky, Rachel (born Rabihowitz)”, were opened in Cape Town in 1959 (KAB MOOC 6/9/24842). This confirms her death in Cape Town in 1959.",
   "facts": [
    [
     "Birth",
@@ -464,7 +466,7 @@
    ],
    [
     "Death",
-    "2 Sep 1959 · Cape Town, South Africa (probable)"
+    "2 Sep 1959 · Cape Town, South Africa"
    ],
    [
     "Burial",
@@ -481,7 +483,8 @@
    "arrival",
    "ram",
    "tree",
-   "gilgraves"
+   "gilgraves",
+   "na-gil"
   ],
   "origin": "I500018 · RamTree 7001786",
   "status": "Deceased"
@@ -844,7 +847,11 @@
   "partners": [
    "mh8"
   ],
-  "related": [],
+  "related": [
+   "bella",
+   "laz",
+   "rebm"
+  ],
   "story": "Lena is Lalie in Cape Town’s cemetery index. The export gives her birthplace as Manchester. Searching for her mother’s surname there turns up a child named Lena Kanofski in Cheetham.",
   "notes": "Geni calls her mother Fanny Genofsky; one Geni extract says “born Janovsky”. An 1881 marriage pairs Fanny Genofskie and Morris Carnofskie. The 1887 birth index gives Ginofski as the mother’s maiden name (CHE/71/35). A Betsy Karnofski, mother’s maiden name Ginofski, was registered in Cheetham in 1892 (CHE/82/87), a possible younger sister.",
   "facts": [
@@ -888,7 +895,7 @@
   "partners": [],
   "related": [],
   "story": "To find Morris in the tree, follow three spellings. His own record says Karnovsky. His daughter Lena’s says Cornofsky. A promising 1881 marriage in Manchester spells it Carnofskie.",
-  "notes": "Manchester Great Synagogue marriage 512/4/188 (1881) may identify his and Fanny’s fathers. The Cape Town New Hebrew Congregation registers also contain marriages of Barron, Miller and Diamond to Cornofski brides (1908–1913), which fit his daughters in Geni. One Geni extract gives Vilkija, near Kaunas, as the birthplace of his brother Barnet.",
+  "notes": "Manchester Great Synagogue marriage 512/4/188 (1881) may identify his and Fanny’s fathers. The Cape Town New Hebrew Congregation registers also contain marriages of Barron, Miller and Diamond to Cornofski brides (1908–1913), which fit his daughters in Geni. One Geni extract gives Vilkija, near Kaunas, as the birthplace of his brother Barnet. His estate papers, as Morris Cornofsky, were opened in Cape Town in 1930 (KAB MOOC 6/9/3682).",
   "facts": [
    [
     "Birth",
@@ -908,7 +915,8 @@
    "extra",
    "lancs",
    "lancs2",
-   "capewed"
+   "capewed",
+   "na-corn"
   ],
   "origin": "I500010 · Stoch 4000706",
   "status": "Deceased"
@@ -1295,7 +1303,7 @@
   ],
   "related": [],
   "story": "Jack appears in the family tree as a son of David Moses and Rebecca Urbach. The next generation includes William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617.",
+  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617. A Johannesburg estate file for Jacob Moss, 1948 (TAB MHG 30/49), probably belongs to him.",
   "facts": [
    [
     "Birth",
@@ -1316,7 +1324,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "na-moss"
   ],
   "origin": "I500031 · Geni 30408945",
   "status": "Deceased"
@@ -1501,7 +1510,7 @@
   ],
   "related": [],
   "story": "Rosie appears in the family tree as a daughter of Max Fleischer and Leah Fleischer. The next generation includes Ethel Gonski Moss, Edna Sarah Jaffe, Golda Rebecca Hotz, Max Kuper and Solomon Israel Kuper.",
-  "notes": "",
+  "notes": "Her estate file reads “Kuper, Rassa. Born Fleischer. Also known as Rosie Kuper” (TAB MHG 3427/66, 1966).",
   "facts": [
    [
     "Birth",
@@ -1522,7 +1531,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "na-kuper"
   ],
   "origin": "I500037 · Geni 22790255",
   "status": "Deceased"
@@ -1531,7 +1541,9 @@
   "name": "Jack Wolf Gonski",
   "sex": "M",
   "family": "kuper",
-  "aka": [],
+  "aka": [
+   "Jacob Wolf Gonski"
+  ],
   "dates": "1912–1964",
   "parents": [
    "mh71",
@@ -1542,7 +1554,7 @@
   ],
   "related": [],
   "story": "Jack appears in the family tree as a son of Max Gonski and Cypra Cecylja Gonski. The next generation includes Linda Gonski.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 53859.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 53859. A 1959 Johannesburg court file names him Jacob Wolf Gonski.",
   "facts": [
    [
     "Birth",
@@ -1560,7 +1572,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "na-gonski"
   ],
   "origin": "I500038 · Geni 24861194",
   "status": "Deceased"
@@ -1707,7 +1720,9 @@
   "name": "Tilly Moss",
   "sex": "F",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Tilly Broll"
+  ],
   "dates": "1896–1945",
   "parents": [],
   "partners": [
@@ -1715,7 +1730,7 @@
   ],
   "related": [],
   "story": "Tilly appears in the family tree as the mother of Beryl Hanna Moss.",
-  "notes": "",
+  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked.",
   "facts": [
    [
     "Birth",
@@ -1729,7 +1744,9 @@
   "sources": [
    "tree",
    "gen",
-   "phil"
+   "phil",
+   "na-moss",
+   "uctbroll"
   ],
   "origin": "I500045 · Geni 54998865",
   "status": "Deceased"
@@ -2089,7 +2106,7 @@
   ],
   "related": [],
   "story": "Fanny appears in the family tree as the mother of William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889. A Johannesburg estate file for Fanny Moss, 1965 (TAB MHG 4110/1965), fits her death in May 1965.",
   "facts": [
    [
     "Birth",
@@ -2107,7 +2124,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "na-moss"
   ],
   "origin": "I500058 · Geni 30408963",
   "status": "Deceased"
@@ -2304,7 +2322,8 @@
   "sex": "F",
   "family": "kuper",
   "aka": [
-   "Golde Levin?"
+   "Golde Levin",
+   "Golda Lewin"
   ],
   "dates": "c. 1856–1899",
   "parents": [],
@@ -2313,7 +2332,7 @@
   ],
   "related": [],
   "story": "Golda appears in the family tree as the mother of Ruben Kuper.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 42636, under Golde Kuper, née Levin, age 44. The file dates her death seven days after the recorded burial. The cemetery lists 16 December 1899. Only the month and year are carried into the event fields.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 42636, under Golde Kuper, née Levin, age 44. The file dates her death seven days after the recorded burial. The cemetery lists 16 December 1899. Only the month and year are carried into the event fields. Her death notice, filed as “Kuper, Golda. Nee Lewin”, is in the Cape Town archives (KAB MOOC 6/9/399, 1900). It agrees with the cemetery’s maiden name.",
   "facts": [
    [
     "Birth",
@@ -2335,7 +2354,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "na-kuper"
   ],
   "origin": "I500064 · Geni 29757855",
   "status": "Deceased"
@@ -2465,7 +2485,7 @@
   ],
   "related": [],
   "story": "Max appears in the family tree as the father of Rosie Kuper.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 38354.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 38354. His death notice is in the Cape Town archives (KAB MOOC 6/9/371, 1897). It should list his children.",
   "facts": [
    [
     "Birth",
@@ -2487,7 +2507,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "na-kuper"
   ],
   "origin": "I500069 · Geni 695748529",
   "status": "Deceased"
@@ -2526,7 +2547,7 @@
   ],
   "related": [],
   "story": "Max appears in the family tree as the father of Jack Wolf Gonski.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 84302.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 84302. His estate file is TAB MHG 7605/76. Court files of 1947–1959 name his firm Max Gonski and Sons.",
   "facts": [
    [
     "Birth",
@@ -2544,7 +2565,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "na-gonski"
   ],
   "origin": "I500071 · Geni 364604513",
   "status": "Deceased"
@@ -2710,22 +2732,29 @@
   "sex": "M",
   "family": "spiro",
   "aka": [],
-  "dates": "b. 1893",
+  "dates": "1893–1972",
   "parents": [
    "beil"
   ],
   "partners": [],
   "related": [],
   "story": "Morris appears in a birth event on Beile Gritzmacher’s timeline. The proposed link would make Morris a first cousin of Minnie, Molly and Sidney.",
-  "notes": "The public timeline supplies this name. The parent link remains provisional. A West Park index entry for a Morris born in 1893 has the same name and year. It names no parents.",
-  "facts": [],
+  "notes": "The public timeline supplies this name. The parent link remains provisional. A West Park index entry for a Morris born in 1893 has the same name and year. It names no parents. The West Park index gives his death on 25 May 1972 aged 79, and his estate file is TAB MHG 3802/73.",
+  "facts": [
+   [
+    "Death",
+    "25 May 1972 · Johannesburg (West Park)"
+   ]
+  ],
   "sources": [
    "beile",
-   "sacross"
+   "sacross",
+   "uctbroll",
+   "na-gonski"
   ],
   "origin": "",
   "tentative": true,
-  "status": "Presumed deceased (born more than 100 years ago)"
+  "status": "Deceased"
  },
  "jackg": {
   "name": "Isaac Jacob Gritzman",
@@ -2734,22 +2763,33 @@
   "aka": [
    "Jack Gritzman"
   ],
-  "dates": "b. c. 1905",
+  "dates": "1906–1989",
   "parents": [
    "beil"
   ],
   "partners": [],
   "related": [],
   "story": "Isaac appears in a birth event on Beile Gritzmacher’s timeline. The proposed link would make Isaac a first cousin of Minnie, Molly and Sidney.",
-  "notes": "The public timeline supplies this name. The parent link remains provisional. South African entries for an Isaac Jacob known as Jack give 1906. The family link remains open.",
-  "facts": [],
+  "notes": "The public timeline supplies this name. The parent link remains provisional. South African entries for an Isaac Jacob known as Jack give 1906. The family link remains open. Two cemetery entries give 15 March 1906 to 21 May 1989, one in Bloemfontein and one in Johannesburg, probably for the same man.",
+  "facts": [
+   [
+    "Birth",
+    "15 Mar 1906"
+   ],
+   [
+    "Death",
+    "21 May 1989"
+   ]
+  ],
   "sources": [
    "beile",
-   "sacross"
+   "sacross",
+   "uctbroll",
+   "na-gonski"
   ],
   "origin": "",
   "tentative": true,
-  "status": "Presumed deceased (born more than 100 years ago)"
+  "status": "Deceased"
  },
  "hymg": {
   "name": "Hyman Gritzman",
@@ -2758,22 +2798,29 @@
   "aka": [
    "Hyman (Chaim) Hyman Gritzman"
   ],
-  "dates": "b. 1910",
+  "dates": "1908–1995",
   "parents": [
    "beil"
   ],
   "partners": [],
   "related": [],
   "story": "Hyman appears in a birth event on Beile Gritzmacher’s timeline. The proposed link would make Hyman a first cousin of Minnie, Molly and Sidney.",
-  "notes": "The public timeline supplies this name. The parent link remains provisional. The public timeline repeats Hyman within the name. The 1908 Hyman and 1910 Abraham Harold in the cemetery index need to be distinguished.",
-  "facts": [],
+  "notes": "The public timeline supplies this name. The parent link remains provisional. The public timeline repeats Hyman within the name. The 1908 Hyman and 1910 Abraham Harold in the cemetery index need to be distinguished. The West Park index gives Hyman, born 1908, died 14 September 1995 aged 87. Abraham Harold, born 1910, is a different man.",
+  "facts": [
+   [
+    "Death",
+    "14 Sep 1995 · Johannesburg (West Park)"
+   ]
+  ],
   "sources": [
    "beile",
-   "sacross"
+   "sacross",
+   "uctbroll",
+   "na-gonski"
   ],
   "origin": "",
   "tentative": true,
-  "status": "Presumed deceased (born more than 100 years ago)"
+  "status": "Deceased"
  },
  "chay": {
   "name": "Chaya Muttermilch",
@@ -2869,24 +2916,30 @@
   "sex": "M",
   "family": "spiro",
   "aka": [],
-  "dates": "",
+  "dates": "1910–1962",
   "parents": [
    "beil"
   ],
   "partners": [],
   "related": [],
   "story": "Harold appears in a birth event on Beile Gritzmacher’s timeline. The proposed link would make Harold a first cousin of Minnie, Molly and Sidney.",
-  "notes": "The public timeline supplies this name. The parent link remains provisional. Articles of clerkship for a Harold Gritzman are indexed in the Free State archives, 1940 (VAB HG 7/5/1/82, possible).",
-  "facts": [],
+  "notes": "The public timeline supplies this name. The parent link remains provisional. Articles of clerkship for a Harold Gritzman are indexed in the Free State archives, 1940 (VAB HG 7/5/1/82, possible). Probably Abraham Harold Gritzman, who died on 2 April 1962 aged 52; his estate file reads “Abraham Herold” (TAB MHG 2642/62). Harold Gritzman served articles of clerkship in Bloemfontein in 1940.",
+  "facts": [
+   [
+    "Death",
+    "2 Apr 1962 · Johannesburg (West Park)"
+   ]
+  ],
   "sources": [
    "beile",
    "sacross",
-   "naairs"
+   "naairs",
+   "uctbroll",
+   "na-gonski"
   ],
   "origin": "",
   "tentative": true,
-  "status": "Presumed deceased: Son of Beile Gritzmacher, whose children were born 1893–1910.",
-  "deceasedNote": "Son of Beile Gritzmacher, whose children were born 1893–1910."
+  "status": "Deceased"
  },
  "minna": {
   "name": "Minna",
@@ -3538,5 +3591,95 @@
   ],
   "living": true,
   "status": "Living, or dates not yet known"
+ },
+ "rebm": {
+  "sex": "F",
+  "family": "barron",
+  "aka": [
+   "Rebecca Cornofsky",
+   "Rebecca Cornofski"
+  ],
+  "dates": "",
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Marriage",
+    "Miller · 9 Aug 1908 · Cape Town"
+   ]
+  ],
+  "status": "Deceased (estate papers 1952)",
+  "name": "Rebecca Bertha Miller",
+  "parents": [
+   "mh10",
+   ""
+  ],
+  "sources": [
+   "capewed",
+   "na-corn",
+   "gen"
+  ],
+  "notes": "Born Cornofsky. Geni lists Rebecca Miller as a daughter of Morris and Fanny. A Miller–Cornofski wedding was registered in Cape Town on 9 August 1908, and her estate papers, “Miller, Rebecca Bertha. Born Cornofsky”, were opened there in 1952. Probable sister of Lena Barron.",
+  "deceasedNote": "Married in 1908; estate papers filed in 1952."
+ },
+ "laz": {
+  "sex": "M",
+  "family": "barron",
+  "aka": [
+   "Lazarus Cornofski"
+  ],
+  "dates": "",
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Marriage",
+    "Dermake · 19 Feb 1911 · Cape Town"
+   ]
+  ],
+  "status": "Presumed deceased: married in 1911",
+  "name": "Lazarus Cornofsky",
+  "parents": [
+   "mh10",
+   ""
+  ],
+  "sources": [
+   "capewed",
+   "na-corn",
+   "gen"
+  ],
+  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron.",
+  "deceasedNote": "Married in 1911, so born before about 1890."
+ },
+ "bella": {
+  "sex": "F",
+  "family": "barron",
+  "aka": [
+   "Bella Cornofski"
+  ],
+  "dates": "",
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [
+   [
+    "Marriage",
+    "Diamond · 21 Dec 1913 · Cape Town"
+   ]
+  ],
+  "status": "Presumed deceased: married in 1913",
+  "name": "Bella Diamond",
+  "parents": [
+   "mh10",
+   ""
+  ],
+  "sources": [
+   "capewed",
+   "gen"
+  ],
+  "notes": "Born Cornofski. Geni lists Bella Diamond as a daughter of Morris and Fanny. A Diamond–Cornofski wedding was registered in Cape Town on 21 December 1913. Probable sister of Lena Barron.",
+  "deceasedNote": "Married in 1913, so born before about 1895."
  }
 }

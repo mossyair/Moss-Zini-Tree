@@ -564,8 +564,74 @@
   "evidence": "catalogue",
   "images": [],
   "credit": "National Archives of South Africa, NAAIRS index: Free State Archives Repository (VAB) and Cape Town Archives Repository (KAB). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
-  "desc": "Estate files for Marcus Spiro (VAB MHG 22595, 1930, “eggenote Clara (gebore Sher)”) and Clara Spiro, born Sher (VAB MHG 18528, 1926). Estate papers of Hyman Spiro (KAB MOOC 6/9/24579, 3620/58, 1958) and his 1902 naturalisation application (KAB CO 8584/22). Free State court files for a Spiro Brothers firm (1914) and for Selig Spiro (1914, 1928, 1929, 1932). An estate file for Lena Goldblatt, born Spiro, wife of Lewis Goldblatt (VAB MHG G1445, 1918). Articles of clerkship for Harold Gritzman (VAB HG 7/5/1/82, 301/1940).",
+  "desc": "Estate files for Marcus Spiro (VAB MHG 22595, 1930, “eggenote Clara (gebore Sher)”) and Clara Spiro, born Sher (VAB MHG 18528, 1926). Estate papers of Hyman Spiro (KAB MOOC 6/9/24579, 3620/58, 1958) and his 1902 naturalisation application (KAB CO 8584/22). Free State court files for a Spiro Brothers firm (1914) and for Selig Spiro (1914, 1928, 1929, 1932). An estate file for Lena Goldblatt, born Spiro, wife of Lewis Goldblatt (VAB MHG G1445, 1918). Articles of clerkship for Harold Gritzman (VAB HG 7/5/1/82, 301/1940). A second estate file for a Marcus Spiro was opened in Cape Town in 1931 (KAB MOOC 6/9/4020, ref. 32589).",
   "label": "Reading notes",
   "reading": "“Eggenote, gebore” means “spouse, born”; “nooiensvan” means “maiden name”. A South African death notice in an estate file normally names the deceased’s parents and children, so the Marcus and Hyman files could name Sabse’s wife from two more sons. The index gives no ages or parents, so Selig as Zelig, Hyman as Chaim and Lena as a Spiro daughter remain possibilities. Copies can be ordered using the source, volume and reference."
+ },
+ "na-moss": {
+  "title": "Moss estate files in the South African archives index",
+  "kind": "Archive catalogue",
+  "when": "1945–1965",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Cape Town Archives Repository (KAB) and Pretoria (TAB). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Estate papers of Jane Moss, née Murmelstein (KAB MOOC 6/9/15701, ref. 401/49, 1949). Estate papers of Tilly Moss, née Broll (KAB MOOC 6/9/12261, ref. 1576/45, 1945). Estate files of Jacob Moss (TAB MHG 30/49, 1948) and Fanny Moss (TAB MHG 4110/1965).",
+  "reading": "The Murmelstein entry ties the Cape Town Jane Moss to Janie Murmelstein, Isaac Moss’s wife, through her maiden name. The Broll entry gives Tilly’s maiden name for the first time. Jacob and Fanny fit Jack Moss (died December 1948) and his wife Fanny (died May 1965) in Johannesburg, but the index names no spouse. A death notice in each file should name parents and children.",
+  "label": "Reading notes"
+ },
+ "na-gil": {
+  "title": "Gilinsky estate files in the Cape Town archives index",
+  "kind": "Archive catalogue",
+  "when": "1942–1959",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Cape Town Archives Repository (KAB). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Estate papers of Solomon Gilinsky (KAB MOOC 6/9/15857, ref. 1328/49, 1949). Estate papers of Rachel Gilinsky, born “Rabihowitz” (KAB MOOC 6/9/24842, ref. 3841/59, 1959). Estate papers of Elish Chaim Gilinsky (KAB MOOC 6/9/9109, ref. 79594, 1942).",
+  "reading": "Solomon’s and Rachel’s files match the years of their deaths in Cape Town. “Rabihowitz” is probably a misreading of Rabinowitz in the index. Elish Chaim Gilinsky, who died about 1942, is not yet linked to the family. His death notice may show whether he was a brother or cousin of Solomon.",
+  "label": "Reading notes"
+ },
+ "na-corn": {
+  "title": "Cornofsky estate and city files in the Cape Town archives index",
+  "kind": "Archive catalogue",
+  "when": "1913–1956",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Cape Town Archives Repository (KAB), including Cape Town municipal files (3/CT). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Estate papers of Morris Cornofsky (KAB MOOC 6/9/3682, ref. 25764, 1930). Estate papers of Rebecca Bertha Miller, born Cornofsky (KAB MOOC 6/9/20470, ref. 6927/52, 1952). Estate papers of Samuel Cornofsky (KAB MOOC 6/9/24080, ref. 4517/56, 1956). A 1913 court motion against Lazarus Cornofsky (KAB CSC 2/6/1/456, 890). Building plans for M. Cornofsky in Maynard Street and Stone Street, Cape Town (3/CT, 1930–1935), and for S. Cornofsky in Upper Union Street (1949).",
+  "reading": "The 1930 estate file matches Morris Karnovsky’s death in Cape Town on 27 February 1930. Rebecca Bertha Miller fits the Miller–Cornofski wedding of 1908 and Geni’s daughter Rebecca Miller. The city building files probably belong to a younger M. Cornofsky, perhaps Mark, who died in 1979 aged 78, since Morris died early in 1930.",
+  "label": "Reading notes"
+ },
+ "na-kuper": {
+  "title": "Kuper and Fleischer death notices in the archives index",
+  "kind": "Archive catalogue",
+  "when": "1897–1966",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Cape Town (KAB) and Pretoria (TAB) Archives Repositories. Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Death notice of Golda Kuper, née Lewin (KAB MOOC 6/9/399, ref. 893, 1900), with a liquidation and distribution account (KAB MOOC 13/1/1102, ref. 42, 1901–1902). Death notice of Max Fleischer (KAB MOOC 6/9/371, ref. 3195, 1897). Estate file of “Kuper, Rassa. Born Fleischer. Also known as Rosie Kuper” (TAB MHG 3427/66, 1966).",
+  "reading": "Each entry matches a person already in the tree by name, year and region. The Rosie Kuper entry confirms both her maiden name Fleischer and the name Rassa. A Cape death notice of 1897 or 1900 usually lists the children and their ages, so Golda’s and Max’s notices could confirm Rosie’s and Ruben’s parents.",
+  "label": "Reading notes"
+ },
+ "na-gonski": {
+  "title": "Gonski and Gritzman estate files in the Transvaal archives index",
+  "kind": "Archive catalogue",
+  "when": "1962–1976",
+  "evidence": "catalogue",
+  "images": [],
+  "credit": "National Archives of South Africa, NAAIRS index: Pretoria Archives Repository (TAB). Index entries only; the files were not seen. Searchable at the National Archives of South Africa website (NAAIRS).",
+  "desc": "Estate files of Max Gonski (TAB MHG 7605/76, 1976), Abraham Herold Gritzman (TAB MHG 2642/62, 1962) and Morris Gritzman (TAB MHG 3802/73, 1972). Johannesburg court files name the firm Max Gonski and Sons (1947–1959) and Jacob Wolf Gonski (1959).",
+  "reading": "Max Gonski’s file matches his death in June 1976. The court files show that Jack Wolf Gonski’s formal name was Jacob Wolf. The two Gritzman files match West Park burials: Abraham Harold, died 2 April 1962 aged 52, and Morris, died 25 May 1972 aged 79.",
+  "label": "Reading notes"
+ },
+ "uctbroll": {
+  "title": "Cornofsky, Gritzman and Broll burials",
+  "kind": "Cemetery index",
+  "when": "1928–1995",
+  "evidence": "index",
+  "images": [],
+  "credit": "University of Cape Town, South African Jewish Rootsbank, cemetery index. Entries 2783–2784, 20477–20478, 25039, 26850–26851, 29628, 51826, 61960, 70013, 77933, 9913.",
+  "desc": "Gritzman: Morris (1893–25 May 1972), Fanny Rose (1904–1984), Isaac Jacob “Jack” (15 Mar 1906–21 May 1989), Hyman (1908–14 Sep 1995) and Abraham Harold (1910–2 Apr 1962), mostly at West Park, Johannesburg. Cornofsky at Pinelands, Cape Town: Samuel (died 31 Jul 1956 aged 57), Mark (died 1979 aged 78), Reuben (died 1981 aged 76). Broll: Fanny (1862–1937, Brixton), Issy (died 1965 aged 67, Pinelands).",
+  "reading": "The Gritzman dates fit Beile Gritzmacher’s children, born 1893–1910, and settle that Hyman (born 1908) and Abraham Harold (born 1910) are two men. Samuel, Mark and Reuben Cornofsky were born about 1899–1905 and could be Morris’s younger children. Issy Broll, born about 1898, could be Tilly’s brother. None of these entries names parents.",
+  "label": "Reading notes"
  }
 }

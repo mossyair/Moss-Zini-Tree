@@ -703,6 +703,23 @@
   "body": "The Hebrew account calls the Lithuanian town Shavl. A photograph shows the family business in South Africa."
  },
  {
+  "year": 1900,
+  "date": "1900",
+  "places": [
+   "cape",
+   "out"
+  ],
+  "people": [
+   "mh64",
+   "mh63"
+  ],
+  "sources": [
+   "na-kuper"
+  ],
+  "title": "Golda Kuper’s death notice",
+  "body": "The death notice of Golda Kuper, née Lewin, was filed with the Master of the Supreme Court in Cape Town. A distribution account followed in 1901–1902."
+ },
+ {
   "year": 1901,
   "date": "1901",
   "places": [
@@ -829,7 +846,11 @@
    "cape"
   ],
   "people": [
-   "mh10"
+   "mh10",
+   "mh9",
+   "rebm",
+   "laz",
+   "bella"
   ],
   "sources": [
    "capewed"
@@ -929,6 +950,21 @@
   "body": "The Geni tree gives Johannesburg, South Africa."
  },
  {
+  "year": 1911,
+  "date": "19 Feb 1911",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "laz"
+  ],
+  "sources": [
+   "capewed"
+  ],
+  "title": "Lazarus Cornofsky marries",
+  "body": "The New Hebrew Congregation registered a Cornofsky–Dermake wedding."
+ },
+ {
   "year": 1912,
   "date": "12 Feb 1912",
   "places": [
@@ -970,6 +1006,21 @@
   ],
   "title": "Birth of William Bernard Moss",
   "body": "The Geni tree gives Germiston, South Africa."
+ },
+ {
+  "year": 1913,
+  "date": "21 Dec 1913",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "bella"
+  ],
+  "sources": [
+   "capewed"
+  ],
+  "title": "Bella Cornofski marries Diamond",
+  "body": "The last of the four Cornofski weddings in the New Hebrew Congregation registers."
  },
  {
   "year": 1915,
@@ -1333,6 +1384,21 @@
   "body": "The card was issued in Pretoria. It does not place the boy there."
  },
  {
+  "year": 1930,
+  "date": "1930",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "mh10"
+  ],
+  "sources": [
+   "na-corn"
+  ],
+  "title": "Morris Cornofsky’s estate",
+  "body": "His estate papers were opened in Cape Town after his death on 27 February 1930."
+ },
+ {
   "year": 1932,
   "date": "25 Jun 1932",
   "places": [
@@ -1501,6 +1567,22 @@
   "body": "The Geni tree gives Cape Town, South Africa."
  },
  {
+  "year": 1945,
+  "date": "1945",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "mh45",
+   "pin"
+  ],
+  "sources": [
+   "na-moss"
+  ],
+  "title": "Tilly Moss, born Broll",
+  "body": "Her estate file gives her maiden name, Broll."
+ },
+ {
   "year": 1947,
   "date": "17 Sep 1947",
   "places": [
@@ -1545,6 +1627,21 @@
   ],
   "title": "Death of Solomon Gilinsky",
   "body": "The RamTree entries gives South Africa."
+ },
+ {
+  "year": 1949,
+  "date": "1949",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "jenny"
+  ],
+  "sources": [
+   "na-moss"
+  ],
+  "title": "Estate of Jane Moss, née Murmelstein",
+  "body": "Two years after her death, her estate papers were filed under both her married and maiden names."
  },
  {
   "year": 1950,

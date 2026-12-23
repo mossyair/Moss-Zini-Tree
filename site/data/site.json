@@ -74,5 +74,49 @@
   ]
  ],
  "privacy": "This archive includes living relatives by name and family link only. Their birth dates, contact details, private letters and recent photographs are not published. Ancestors who have died appear with their records and sources. If you are named here and would like to be removed, please contact the family.",
- "centre": "tor+lili+ori"
+ "centre": "tor+lili+ori",
+ "views": {
+  "cape": {
+   "image": "town-cape",
+   "title": "Adderley Street, Cape Town, looking south from the post office",
+   "date": "About 1890–1896",
+   "credit": "Rijksmuseum, Amsterdam, via Europeana. Public domain. RP-F-F01156-E.",
+   "url": "https://hdl.handle.net/10934/RM0001.COLLECT.277419"
+  },
+  "joh": {
+   "image": "town-joh",
+   "title": "Pritchard Street, Johannesburg",
+   "date": "About 1890–1896",
+   "credit": "Rijksmuseum, Amsterdam, via Europeana. Public domain. RP-F-F01156-AW.",
+   "url": "https://hdl.handle.net/10934/RM0001.COLLECT.277461"
+  },
+  "kim": {
+   "image": "town-kim",
+   "title": "Main Street, Kimberley",
+   "date": "About 1890–1896",
+   "credit": "Rijksmuseum, Amsterdam, via Europeana. Public domain. RP-F-F01156-BD.",
+   "url": "https://hdl.handle.net/10934/RM0001.COLLECT.277467"
+  },
+  "bloem": {
+   "image": "town-bloem",
+   "title": "Ox wagons in a street in Bloemfontein",
+   "date": "About 1880–1900",
+   "credit": "Rijksmuseum, Amsterdam, via Europeana. Public domain. RP-F-F01147-26-1.",
+   "url": "https://hdl.handle.net/10934/RM0001.COLLECT.606748"
+  },
+  "pret": {
+   "image": "town-pret",
+   "title": "Church Street, looking west toward the public square, Pretoria",
+   "date": "1901",
+   "credit": "Rijksmuseum, Amsterdam, via Europeana. Public domain. Stereograph by Underwood & Underwood, RP-F-F09025 (left half shown).",
+   "url": "https://hdl.handle.net/10934/RM0001.COLLECT.288256"
+  },
+  "shavl": {
+   "image": "town-shavl",
+   "title": "Šiauliai: the post office",
+   "date": "Early 1900s",
+   "credit": "Kaunas County Public Library, via Europeana and epaveldas.lt. Public domain.",
+   "url": "https://www.epaveldas.lt/preview?id=C130000498452"
+  }
+ }
 }
