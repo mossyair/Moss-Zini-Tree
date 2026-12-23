@@ -1,0 +1,4 @@
+private/
+*.ged
+__pycache__/
+.DS_Store

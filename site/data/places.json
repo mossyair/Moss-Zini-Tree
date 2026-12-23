@@ -1,0 +1,188 @@
+{
+ "lodz": [
+  "Łódź",
+  "Poland",
+  51.76,
+  19.46
+ ],
+ "hamburg": [
+  "Hamburg",
+  "Germany",
+  53.55,
+  9.99
+ ],
+ "london": [
+  "London",
+  "England",
+  51.51,
+  -0.13
+ ],
+ "ny": [
+  "New York",
+  "United States",
+  40.71,
+  -74.01
+ ],
+ "shavl": [
+  "Šiauliai",
+  "Lithuania",
+  55.93,
+  23.32
+ ],
+ "bult": [
+  "Bultfontein",
+  "South Africa",
+  -28.29,
+  26.15
+ ],
+ "vil": [
+  "Vilnius",
+  "Lithuania",
+  54.69,
+  25.28
+ ],
+ "cape": [
+  "Cape Town",
+  "South Africa",
+  -33.92,
+  18.42
+ ],
+ "pret": [
+  "Pretoria",
+  "South Africa",
+  -25.75,
+  28.19
+ ],
+ "sa": [
+  "South Africa",
+  "Country-level location",
+  -30.55,
+  22.94
+ ],
+ "ta": [
+  "Tel Aviv",
+  "Israel",
+  32.08,
+  34.78
+ ],
+ "kaun": [
+  "Vilijampolė",
+  "Kaunas, Lithuania",
+  54.91,
+  23.88
+ ],
+ "man": [
+  "Manchester",
+  "England",
+  53.48,
+  -2.24
+ ],
+ "riga": [
+  "Riga",
+  "Latvia",
+  56.95,
+  24.11
+ ],
+ "war": [
+  "Warsaw",
+  "Poland",
+  52.23,
+  21.01
+ ],
+ "brand": [
+  "Brandfort",
+  "South Africa",
+  -28.7,
+  26.46
+ ],
+ "joh": [
+  "Johannesburg",
+  "South Africa",
+  -26.2,
+  28.05
+ ],
+ "kim": [
+  "Kimberley",
+  "South Africa",
+  -28.73,
+  24.76
+ ],
+ "out": [
+  "Oudtshoorn",
+  "South Africa",
+  -33.59,
+  22.2
+ ],
+ "ger": [
+  "Germiston",
+  "South Africa",
+  -26.22,
+  28.17
+ ],
+ "jon": [
+  "Jonava",
+  "Lithuania",
+  55.07,
+  24.28
+ ],
+ "ozo": [
+  "Ozorków",
+  "Poland",
+  51.96,
+  19.29
+ ],
+ "sed": [
+  "Šeduva",
+  "Lithuania",
+  55.75,
+  23.76
+ ],
+ "lanc": [
+  "Lancashire",
+  "England · County",
+  53.82,
+  -2.65
+ ],
+ "lt": [
+  "Lithuania",
+  "Country-level location",
+  55.3,
+  23.89
+ ],
+ "lv": [
+  "Latvia",
+  "Country-level location",
+  56.8,
+  24.7
+ ],
+ "bloem": [
+  "Bloemfontein",
+  "South Africa",
+  -29.12,
+  26.22
+ ],
+ "gruzd": [
+  "Gruzdžiai",
+  "Lithuania",
+  55.97,
+  23.25
+ ],
+ "dublin": [
+  "Dublin",
+  "Ireland",
+  53.34,
+  -6.27
+ ],
+ "kroon": [
+  "Kroonstad",
+  "South Africa",
+  -27.65,
+  27.23
+ ],
+ "willes": [
+  "Willesden",
+  "London, England",
+  51.55,
+  -0.23
+ ]
+}

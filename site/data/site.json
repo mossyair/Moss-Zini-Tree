@@ -1,0 +1,73 @@
+{
+ "title": "The Moss–Zini Family",
+ "subtitle": "Ancestors, records and places of the Moss, Spiro, Gilinsky, Barron, Kuper and Argamani families",
+ "families": {
+  "moss": [
+   "Moss & Moses",
+   "#7a5a3a"
+  ],
+  "spiro": [
+   "Spiro, Sher & Gritzman",
+   "#405d51"
+  ],
+  "gilinsky": [
+   "Gilinsky & Rabinowitz",
+   "#5b5f8a"
+  ],
+  "barron": [
+   "Barron & Karnovsky",
+   "#8a5b5b"
+  ],
+  "kuper": [
+   "Kuper, Fleischer & Gonski",
+   "#6f7a3a"
+  ],
+  "argamani": [
+   "Argamani",
+   "#8a6f2e"
+  ]
+ },
+ "roots": [
+  [
+   "mh47",
+   "Sabse Spiro"
+  ],
+  [
+   "mh20",
+   "David Moses & Rebecca Urbach"
+  ],
+  [
+   "mh11",
+   "Samuel Isaac Karnovsky & Sarah Taube"
+  ],
+  [
+   "mh15",
+   "Abraham Gilinsky"
+  ],
+  [
+   "mh63",
+   "Meir & Golda Kuper"
+  ],
+  [
+   "mh69",
+   "Max & Leah Fleischer"
+  ],
+  [
+   "mh71",
+   "Max & Cypra Gonski"
+  ],
+  [
+   "mh50",
+   "Hessil & Malke Sher"
+  ],
+  [
+   "noch",
+   "Nochum"
+  ],
+  [
+   "mh8",
+   "Adolph Edward Barron"
+  ]
+ ],
+ "privacy": "This site shows only people who have died, or who were born more than 100 years ago, and historical records about them. Living relatives are not included."
+}
