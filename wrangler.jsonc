@@ -1,0 +1,10 @@
+// Cloudflare Workers configuration: serve the static site in ./site.
+// Build command (dashboard → Settings → Build): python3 tools/check.py
+// Deploy command: npx wrangler deploy
+{
+  "name": "moss-zini-tree",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
