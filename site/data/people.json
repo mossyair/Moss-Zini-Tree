@@ -1143,7 +1143,8 @@
    "gen",
    "memo",
    "braam",
-   "egreb"
+   "egreb",
+   "uctcem"
   ],
   "origin": "I500021 · Geni 23333596",
   "tentative": true,
@@ -1505,7 +1506,7 @@
   "partners": [],
   "related": [],
   "story": "Joseph appears in the family tree as a son of David Moses and Rebecca Urbach.",
-  "notes": "",
+  "notes": "The Rootsbank cemetery index gives the same death date, 10 December 1945, with burial at West Park and an age of 69. That suggests birth around 1876, two years earlier than the family file.",
   "facts": [
    [
     "Birth",
@@ -1514,11 +1515,16 @@
    [
     "Death",
     "10 Dec 1945"
+   ],
+   [
+    "Burial",
+    "West Park Cemetery, Johannesburg (cemetery index 93338; age 69 at death)"
    ]
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "uctcem"
   ],
   "origin": "I500035 · Geni 52880473",
   "status": "Deceased"

@@ -797,5 +797,18 @@
   "label": "Read from the photograph",
   "url": "https://chol.website/cemeteries.htm#brandfort",
   "linkTitle": "Open the Brandfort table"
+ },
+ "uctcem": {
+  "title": "Moss burials in the Rootsbank cemetery index",
+  "kind": "Cemetery index",
+  "when": "1915–1945",
+  "evidence": "index",
+  "images": [],
+  "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx",
+  "linkTitle": "Search the cemetery index",
+  "credit": "South African Jewish Rootsbank, Kaplan Centre, University of Cape Town, cemetery index. Searched 23 December 2026.",
+  "desc": "Entry 93338: Moss, Joseph, born 1876, died 10/12/1945, age 69, Johannesburg, West Park. Entry 3712: Moss, Rebecca, born 1841, died 1918/07/10, age 77, Braamfontein.",
+  "reading": "Joseph’s death date matches the family file, but the index gives his age as 69, which implies birth around 1876, not 1878. The entry places his burial in West Park. Rebecca’s entry matches her gravestone. Other Moss entries in Johannesburg (an Isaac who died in 1920 aged 40, a David who died in 1926 aged 67) do not fit this family’s dates.",
+  "label": "Reading notes"
  }
 }
