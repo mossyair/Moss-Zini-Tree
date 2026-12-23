@@ -1104,13 +1104,16 @@
    "Rebecca Moses"
   ],
   "dates": "1841–1918",
-  "parents": [],
+  "parents": [
+   "zeev",
+   ""
+  ],
   "partners": [
    "mh20"
   ],
   "related": [],
   "story": "Rebecca appears in the family tree as the mother of Isaac Moss, Annie Nathan, Jack Moss, Leah Levin, Esther Nyman, Sarah Moss and Joseph Moss.",
-  "notes": "Tree account. The family memoir calls Isaac’s mother Rosa. The UCT index lists Rebecca Moss, born 1841, died 10 July 1918 aged 77, at Braamfontein, Johannesburg (ID 3712). The day and birth year match this profile, and the memoir says Isaac’s mother went on to South Africa, so Rosa and Rebecca may be one woman.",
+  "notes": "Tree account. The family memoir calls Isaac’s mother Rosa. The UCT index lists Rebecca Moss, born 1841, died 10 July 1918 aged 77, at Braamfontein, Johannesburg (ID 3712). The day and birth year match this profile, and the memoir says Isaac’s mother went on to South Africa, so Rosa and Rebecca may be one woman. Her gravestone at Braamfontein reads “Mrs Rivka daughter of Reb Zeev”, died Rosh Chodesh Av 5678 (10 July 1918) aged 77, mourned by sons, daughters, grandchildren and great-grandchildren. It names her father but not her husband.",
   "facts": [
    [
     "Birth",
@@ -1123,13 +1126,18 @@
    [
     "Burial",
     "Braamfontein, Johannesburg (UCT 3712)"
+   ],
+   [
+    "Hebrew name",
+    "Rivka bat Zeev (gravestone)"
    ]
   ],
   "sources": [
    "tree",
    "gen",
    "memo",
-   "braam"
+   "braam",
+   "egreb"
   ],
   "origin": "I500021 · Geni 23333596",
   "tentative": true,
@@ -3956,5 +3964,26 @@
   ],
   "status": "Deceased (estate account 1923)",
   "deceasedNote": "Estate account filed in 1923."
+ },
+ "zeev": {
+  "name": "Zeev",
+  "sex": "M",
+  "family": "moss",
+  "aka": [
+   "Wolf",
+   "Zeev Urbach?"
+  ],
+  "dates": "",
+  "parents": [],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "facts": [],
+  "notes": "Known only from his daughter’s gravestone: Rebecca Moss is “Rivka daughter of Reb Zeev”. Zeev is usually paired with the Yiddish Wolf. The family tree gives Rebecca’s maiden name as Urbach, so he may have been Zeev (Wolf) Urbach, but no record yet shows his surname. Probable as her father; surname open.",
+  "sources": [
+   "egreb"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Father of a woman born about 1841."
  }
 }
