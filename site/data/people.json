@@ -3792,7 +3792,7 @@
    "gen",
    "egcorn"
   ],
-  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky. His gravestone at Maitland reads “Eliezer bar Moshe Karnofsky”, son of Moshe (Morris), and says he was mourned by his wife and sons, his parents, and his sisters and brothers. That makes his link to Morris and Fanny supported. His only daughter died in 1921, aged nine. The 1926 court file under his name was opened after his death. His widow was very probably Ethel, born Dermake, who later remarried as Ethel Gawronsky and died in 1959.",
+  "notes": "Geni lists Lazarus as a son of Morris and Fanny. A Cornofsky–Dermake wedding was registered in Cape Town on 19 February 1911. Fanny’s possible sister Mary married a Simon Darkmake in Manchester in 1887, so the bride may have been a cousin. A court motion was brought against him in Cape Town in 1913. Probable brother of Lena Barron. A 1926 Cape Town court file names him Eli Lazarus Cornofsky. His gravestone at Maitland reads “Eliezer bar Moshe Karnofsky”, son of Moshe (Morris), and says he was mourned by his wife and sons, his parents, and his sisters and brothers. That makes his link to Morris and Fanny supported. His only daughter died in 1921, aged nine. The 1926 court file under his name was opened after his death. His widow was very probably Ethel, born Dermake, who later remarried as Ethel Gawronsky and died in 1959. A son, Sidney (Shmuel bar Eliezer), died in 1956 and is buried at Pinelands.",
   "deceasedNote": "Married in 1911, so born before about 1890."
  },
  "bella": {
@@ -4049,5 +4049,48 @@
    "capewed"
   ],
   "status": "Deceased (estate papers 1959)"
+ },
+ "sidc": {
+  "name": "Sidney Cornofsky",
+  "sex": "M",
+  "family": "barron",
+  "aka": [
+   "Sidney Conn",
+   "Barney Cornofsky",
+   "Shmuel bar Eliezer"
+  ],
+  "dates": "c. 1921–1956",
+  "parents": [
+   "laz",
+   ""
+  ],
+  "partners": [],
+  "related": [
+   "ethd"
+  ],
+  "story": "",
+  "facts": [
+   [
+    "Birth",
+    "about 1921 · Cape Town?"
+   ],
+   [
+    "Death",
+    "20 Jun 1956 · Cape Town"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ],
+   [
+    "Hebrew name",
+    "Shmuel bar Eliezer (gravestone)"
+   ]
+  ],
+  "notes": "His gravestone reads “Reb Shmuel son of Reb Eliezer” and “Sidney Cornofsky (Conn)”. Eliezer was Lazarus Cornofsky’s Hebrew name, and Lazarus’s stone says he left sons. The Rootsbank cemetery index lists the same burial as Barney Cornofsky, aged 35. Probable son of Lazarus. His mother was probably Ethel, born Dermake, but no record yet names her as his mother.",
+  "sources": [
+   "egsid"
+  ],
+  "status": "Deceased (gravestone 1956)"
  }
 }
