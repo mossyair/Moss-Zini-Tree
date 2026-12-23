@@ -117,6 +117,27 @@
    "date": "Early 1900s",
    "credit": "Kaunas County Public Library, via Europeana and epaveldas.lt. Public domain.",
    "url": "https://www.epaveldas.lt/preview?id=C130000498452"
+  },
+  "hamburg": {
+   "image": "town-hamburg",
+   "title": "The emigrant halls on the Veddel, Hamburg, where emigrants waited for their ships",
+   "date": "1909",
+   "credit": "Photograph by Johann Hinrich W. Hamann. Museum für Kunst und Gewerbe Hamburg, P1994.1394, via Europeana. CC0.",
+   "url": "https://sammlungonline.mkg-hamburg.de/de/object/Auswandererhallen+auf+der+Veddel/P1994.1394/mkg-e00138172"
+  },
+  "london": {
+   "image": "town-london",
+   "title": "Wentworth Street, Whitechapel, in the heart of the Jewish East End",
+   "date": "19th century (engraving)",
+   "credit": "Wellcome Collection, L0000878, via Europeana. CC BY 4.0.",
+   "url": "https://wellcomecollection.org/works/hw56vnvj"
+  },
+  "kaun": {
+   "image": "town-kaun",
+   "title": "Kaunas (Kowno): a main street, on a German-language postcard",
+   "date": "Early 1900s",
+   "credit": "Kaunas County Public Library, via Europeana and epaveldas.lt. Public domain.",
+   "url": "https://www.epaveldas.lt/preview?id=C130000499454"
   }
  }
 }
