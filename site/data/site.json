@@ -1,6 +1,6 @@
 {
  "title": "The Moss–Zini Family",
- "subtitle": "Ancestors, records and places of the Moss, Spiro, Gilinsky, Barron, Kuper and Argamani families",
+ "subtitle": "Ancestors, records and places of the Moss, Spiro, Gilinsky, Barron, Kuper, Argamani and Zini families",
  "families": {
   "moss": [
    "Moss & Moses",
@@ -25,6 +25,10 @@
   "argamani": [
    "Argamani",
    "#8a6f2e"
+  ],
+  "zini": [
+   "Zini",
+   "#3f6f86"
   ]
  },
  "roots": [
@@ -69,5 +73,6 @@
    "Adolph Edward Barron"
   ]
  ],
- "privacy": "This site shows only people who have died, or who were born more than 100 years ago, and historical records about them. Living relatives are not included."
+ "privacy": "This archive includes living relatives by name and family link only. Their birth dates, contact details, private letters and recent photographs are not published. Ancestors who have died appear with their records and sources. If you are named here and would like to be removed, please contact the family.",
+ "centre": "tor+lili+ori"
 }

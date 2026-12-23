@@ -1137,7 +1137,9 @@
    "isa",
    "jenny"
   ],
-  "partners": [],
+  "partners": [
+   "mh40"
+  ],
   "related": [],
   "story": "Joseph appears in the family tree as a son of Isaac Moss and Jenny.",
   "notes": "",
@@ -3012,5 +3014,529 @@
   ],
   "origin": "",
   "status": "Deceased"
+ },
+ "tor": {
+  "name": "Tor",
+  "sex": "",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "lili": {
+  "name": "Lillian",
+  "sex": "",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "ori": {
+  "name": "Oriyan",
+  "sex": "",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "yair": {
+  "name": "Yair Moss",
+  "sex": "M",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "max",
+   "nola"
+  ],
+  "partners": [
+   "dan"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "max": {
+  "name": "Max Moss",
+  "sex": "M",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "dave",
+   "min"
+  ],
+  "partners": [
+   "nola"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "orli": {
+  "name": "Orli Moss",
+  "sex": "F",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "max",
+   "nola"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "keren": {
+  "name": "Keren Moss",
+  "sex": "F",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "max",
+   "nola"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "mh40": {
+  "name": "Esther Moss",
+  "sex": "F",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "mh24"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
+ },
+ "mh44": {
+  "name": "Betty Shapin",
+  "sex": "F",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "mh42",
+   "mh26"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
+ },
+ "dan": {
+  "name": "Danielle Zini",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "levi",
+   "liora"
+  ],
+  "partners": [
+   "yair"
+  ],
+  "related": [
+   "roi",
+   "ido",
+   "tom"
+  ],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "levi": {
+  "name": "Levi Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yed",
+   "sara"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "yed": {
+  "name": "Yedidya",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
+ },
+ "sara": {
+  "name": "Sara",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
+ },
+ "tom": {
+  "name": "Tom Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [
+   "dan"
+  ],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "roi": {
+  "name": "Ro’i Katziri",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [
+   "dan"
+  ],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "ido": {
+  "name": "Ido Katziri",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [
+   "dan"
+  ],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "liora": {
+  "name": "Liora Argamani",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "david",
+   "rachel"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "nola": {
+  "name": "Nola Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "ike",
+   "nat"
+  ],
+  "partners": [
+   "max"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "michael": {
+  "name": "Michael Gilinsky",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "ike",
+   "nat"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "claire": {
+  "name": "Claire Jankelson",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "ike",
+   "nat"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "ari": {
+  "name": "Ariel Jankelson",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   "claire"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "jaron": {
+  "name": "Jaron Gilinsky",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "michael",
+   ""
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "morris": {
+  "name": "Morris Gilinsky",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "sol",
+   "rach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
+ },
+ "mh68": {
+  "name": "Solomon Israel Kuper",
+  "sex": "M",
+  "family": "kuper",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "mh36",
+   "mh37"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "famnotes"
+  ],
+  "living": true,
+  "status": "Living, or dates not yet known"
  }
 }

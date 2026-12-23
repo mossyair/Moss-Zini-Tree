@@ -1,8 +1,8 @@
 # The Moss–Zini Family
 
-A public family-history website for the Moss, Spiro, Gilinsky, Barron, Kuper and Argamani families. It has a family tree, people directory, document viewer, stories, timeline, migration map and research notes.
+A public family-history website for the Moss, Spiro, Gilinsky, Barron, Kuper, Argamani and Zini families. It has a family tree, people directory, document viewer, stories, timeline, migration map and research notes.
 
-It shows **only people who have died, or who were born more than 100 years ago**, and historical records about them. Living relatives, children and recent private material are kept out of this repository, because the repository is public and git history is permanent.
+Ancestors who have died appear with their records and sources. Living relatives appear **by name and family link only**, so the fan chart can be centred on anyone in the family. Their birth dates, notes, contact details, private letters and recent photographs are kept out of this repository, because the repository is public and git history is permanent.
 
 ## How it works
 
@@ -28,7 +28,7 @@ There is no framework and nothing to install. All content is in the JSON files, 
    - **Framework preset:** None
    - **Build command:** `python3 tools/check.py`
    - **Build output directory:** `site`
-3. Under **Environment variables**, add `PRIVACY_BLOCKLIST` with a comma-separated list of living relatives' names. The check fails the deploy if any of these names appears on the site. The list stays in Cloudflare, not in the repository.
+3. Under **Environment variables**, add `PRIVACY_BLOCKLIST` with a comma-separated list of names that must never appear on the site (for example private correspondents). Do not list relatives who are on the site. The check fails the deploy if a blocked name appears. The list stays in Cloudflare, not in the repository.
 4. Save and deploy. Every later push to `main` goes live automatically. Pushes to other branches get their own preview link.
 
 If the check fails, Cloudflare stops the deploy and the live site stays as it was. The build log lists each problem.

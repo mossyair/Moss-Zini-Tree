@@ -4,9 +4,9 @@ The easiest way is to give Claude the new record (a scan, a link or a transcript
 
 ## The privacy rule
 
-Only add people who have **died**, or who were **born more than 100 years ago**. If neither date is known, add a `deceasedNote` explaining why, for example "Mother of Clara Sher (born 1889)". The check refuses anyone without one of these.
+Ancestors who have died, or who were born more than 100 years ago, can have full details. If neither date is known, add a `deceasedNote` explaining why, for example "Mother of Clara Sher (born 1889)".
 
-Never add living relatives, children, current addresses, or private letters and photographs of living people. Keep those in the private offline archive.
+Living relatives are added with `"living": true` and only their name, sex, family, parents, partners and related people. The check refuses a living entry with dates, facts, notes, a story or other names. Never add addresses, contact details, or private letters and photographs of living people.
 
 ## Add a record (source)
 
