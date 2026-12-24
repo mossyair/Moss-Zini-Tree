@@ -875,5 +875,17 @@
   "desc": "“In 1880 the Jewish population increased to 2,386 (63%) out of a total population of 3,783.” “The great fire of 1871 destroyed 150 houses, and 300 Jewish families became homeless and destitute. In 1884 another fire affected 200 Jewish families.” The appendices transcribe donor lists from the Hebrew press; a list of 1900 marks two Shadeve men as “returned from Africa”.",
   "reading": "Background only. No Lewin and no Shimon Shalom appear in the transcribed lists of 1871–1872 and 1897–1900.",
   "label": "Reading notes"
+ },
+ "fbmd": {
+  "title": "FreeBMD death index, England and Wales, March quarter 1934",
+  "kind": "Civil registration index",
+  "when": "1934",
+  "evidence": "Index (transcription of the GRO quarterly index)",
+  "credit": "FreeBMD",
+  "desc": "Deaths, Jan–Mar 1934: Moss, Isaac, age 66, Bournemouth district, volume 2b, page 1086. It is the only Isaac Moss death indexed for 1934.",
+  "reading": "Age 66 early in 1934 points to a birth about 1867–68, which fits the 1868 birth year in the family file. The family file places the death in London; this entry was registered at Bournemouth, so he probably died there, perhaps on a seaside stay, and may still have been buried in London. Name and age match, but the index gives no parents or address, so the link is probable rather than proved.",
+  "label": "FreeBMD 1934",
+  "url": "https://www.freebmd.org.uk/cgi/search.pl",
+  "linkTitle": "FreeBMD search (deaths, Moss, Isaac, 1934)"
  }
 }

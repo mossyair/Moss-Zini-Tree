@@ -227,7 +227,7 @@
    "davis"
   ],
   "story": "Isaac and a brother found work as tailors in London. Isaac later changed the family name from Moses to Moss. He and Jenny had five children.",
-  "notes": "Two accounts name his parents. The family memoir calls them Davis and Rosa. The export links Isaac to David Moses and Rebecca Urbach, with six siblings. This site follows the export provisionally and keeps the memoir names as separate entries.",
+  "notes": "Two accounts name his parents. The family memoir calls them Davis and Rosa. The export links Isaac to David Moses and Rebecca Urbach, with six siblings. This site follows the export provisionally and keeps the memoir names as separate entries. The England and Wales death index has one Isaac Moss in 1934: age 66, registered at Bournemouth (2b 1086), March quarter. The age fits his 1868 birth, so this is probably him; the family file’s “London” may be his home or burial place.",
   "facts": [
    [
     "Birth",
@@ -235,7 +235,7 @@
    ],
    [
     "Death",
-    "18 Mar 1934 · London, England"
+    "18 Mar 1934 · Bournemouth, England (registered; family file says London)"
    ],
    [
     "Marriage",
@@ -247,7 +247,8 @@
    "gen",
    "tree",
    "phil",
-   "moses"
+   "moses",
+   "fbmd"
   ],
   "origin": "I500019 · Geni 21453085",
   "status": "Deceased"
