@@ -104,7 +104,7 @@
   ],
   "related": [],
   "story": "Izaak, later Isaac and Ike, was born in Wilno (Vilnius) in 1920. He sailed to Cape Town with his mother and brother in May 1931, six days before his eleventh birthday. He studied engineering, served as a flight engineer, and met Natalie Barron through the youth movements.",
-  "notes": "His card records 1931, though a later letter says 1933. The family gives both 2002 and 2003 for his move to Israel.",
+  "notes": "His card records 1931, though a later letter says 1933. The family gives both 2002 and 2003 for his move to Israel. The memoir says he became a civil engineer and director of a steel company, was the keeper of Gilinsky family history, and revisited Vilnius in 2006, where only a plaque marked his Tarbut school.",
   "facts": [
    [
     "Birth",
@@ -120,7 +120,8 @@
    "arrival",
    "cert",
    "ram",
-   "tree"
+   "tree",
+   "memo2"
   ],
   "origin": "I500005 · RamTree 7001787",
   "status": "Deceased"
@@ -158,7 +159,8 @@
   "sources": [
    "gen",
    "tree",
-   "barron"
+   "barron",
+   "memo2"
   ],
   "origin": "I500004 · Geni 65353274",
   "status": "Deceased"
@@ -424,13 +426,9 @@
    "rach"
   ],
   "related": [],
-  "story": "In Vilna, Solomon repaired watches at the end of the building where his family lived. His 1937 certificate in South Africa still gives his occupation as watchmaker.",
-  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies. His estate papers are in Cape Town (KAB MOOC 6/9/15857, 1949). An Elias Chaim Gilinsky, “Eliyahu Chaim son of Yitzchak”, died in Cape Town on 8 June 1942 aged 42 and is buried at Pinelands. His father’s name matches Solomon’s father, Isaac, so he may have been a brother. Possible.",
+  "story": "In Vilna, Solomon repaired watches at the end of the building where his family lived. His 1937 certificate in South Africa still gives his occupation as watchmaker. One of seven children, he was conscripted into the Russian army in 1913, served in Turkestan and in the trenches, and was wounded by a shell splinter. When the Polish army took Wilno in 1919 he was arrested as a suspected Bolshevik and sentenced to death, until the janitor of his building vouched for him. Made a sergeant in the Polish reserve, he was called up for thirty days every year, and in 1929 he sold his business and joined his brother Chaim in Cape Town, repairing watches for the American Swiss Watch Company.",
+  "notes": "The 1937 certificate and family album agree on 12 January 1891. RamTree gives 1890 and calls his mother Naomi. The certificate names Nachama Zalkind. A likely Pinelands entry gives 11 March 1949 at age 56, a younger age than the certificate implies. His estate papers are in Cape Town (KAB MOOC 6/9/15857, 1949). An Elias Chaim Gilinsky, “Eliyahu Chaim son of Yitzchak”, died in Cape Town on 8 June 1942 aged 42 and is buried at Pinelands. The family memoir names Chaim, a watchmaker in Cape Town, as Solomon’s brother, so this is probably him. The memoir says he died suddenly about a month after his grandson’s birth, early in 1949, after writing to his son Isaac in February 1949; this fits the Pinelands date of 11 March 1949. In 1948 he and Rachel adopted Rachel’s great-niece Talma.",
   "facts": [
-   [
-    "Birth",
-    "1890"
-   ],
    [
     "Death",
     "1949 · South Africa"
@@ -441,7 +439,27 @@
    ],
    [
     "Burial",
-    "Pinelands Jewish Cemetery No. 1, Cape Town (probable; cemetery index 22267)"
+    "Pinelands Jewish Cemetery No. 1, Cape Town (cemetery index 22267)"
+   ],
+   [
+    "Birth",
+    "12 Jan 1891 · Švenčionys (Swenciany)"
+   ],
+   [
+    "Military",
+    "Russian army from 1913; wounded; left the army in 1917"
+   ],
+   [
+    "Directory",
+    "1929 · “Gilinski, Salomon, Wilenska 39”, watchmakers, Wilno"
+   ],
+   [
+    "Emigration",
+    "1929 · Wilno to Cape Town"
+   ],
+   [
+    "Naturalisation",
+    "1937 · South Africa"
    ]
   ],
   "sources": [
@@ -454,7 +472,8 @@
    "sven",
    "na-gil",
    "eggil",
-   "uctcem"
+   "uctcem",
+   "memo2"
   ],
   "origin": "I500013 · RamTree 7001780",
   "status": "Deceased"
@@ -469,13 +488,14 @@
   ],
   "dates": "1892/93–1959",
   "parents": [
-   "noch"
+   "noch",
+   "sharr"
   ],
   "partners": [
    "sol"
   ],
   "related": [],
-  "story": "Known in the family as Rachel, she took her sons to South Africa to join Solomon. Decades later a bowl of vegetable soup in Švenčionys reminded Ike of her cooking.",
+  "story": "Known in the family as Rachel, she took her sons to South Africa to join Solomon. Decades later a bowl of vegetable soup in Švenčionys reminded Ike of her cooking. Born in Vilna, the daughter of a successful baker, she ran Solomon’s watch business while he served in the reserve. In April 1931 she left Wilno with her sons by train to Ostend, crossed to Dover, spent three days at the Jews’ Temporary Shelter in London and sailed on the Dunluce Castle. In 1948 she and Solomon adopted her great-niece Talma, a war orphan. In 1951 she travelled to see her surviving family in Paris, the United States, Canada and Israel. She lived in Sea Point and died in 1959, after a stroke suffered on a visit to Toronto.",
   "notes": "A family album gives 9 January 1893. RamTree gives 1892 and an approximate death in 1959. The UCT index lists Rachel “Gilinssky”, died 2 September 1959 aged 66, at Pinelands 1, Cape Town (ID 24230), which fits. Her estate papers, under “Gilinsky, Rachel (born Rabihowitz)”, were opened in Cape Town in 1959 (KAB MOOC 6/9/24842). This confirms her death in Cape Town in 1959. Her gravestone at Pinelands reads “Rachel daughter of Reb Nachum”, which agrees with the 1920 birth extract.",
   "facts": [
    [
@@ -497,6 +517,10 @@
    [
     "Hebrew name",
     "Rachel bat Nachum (gravestone)"
+   ],
+   [
+    "Journey",
+    "1951 · Paris, Switzerland, United States, Canada and Israel (passport, memoir)"
    ]
   ],
   "sources": [
@@ -507,7 +531,8 @@
    "tree",
    "gilgraves",
    "na-gil",
-   "eggil"
+   "eggil",
+   "memo2"
   ],
   "origin": "I500018 · RamTree 7001786",
   "status": "Deceased"
@@ -579,7 +604,7 @@
   ],
   "related": [],
   "story": "The elder Isaac was Solomon’s father. His grandson’s birth extract calls Solomon the son of Izaak. The same link appears on the South African certificate.",
-  "notes": "The dates, Vilna and his father Abraham come from RamTree. Record I500016 is a mother with no given name. The brackets around Gilinsky do not identify her birth surname.",
+  "notes": "The dates, Vilna and his father Abraham come from RamTree. Record I500016 is a mother with no given name. The brackets around Gilinsky do not identify her birth surname. The memoir names seven children of Isaac and Nechama: Solomon, Chaia, Lisa, Clara, Rachel, Riva and Chaim. It reproduces a portrait of the couple seated among five adult children; if that photograph is later than 1919, the RamTree death year would need revisiting.",
   "facts": [
    [
     "Birth",
@@ -595,7 +620,8 @@
    "birth",
    "ram",
    "tree",
-   "sven"
+   "sven",
+   "memo2"
   ],
   "origin": "I500014 · RamTree 7001758",
   "status": "Deceased"
@@ -614,11 +640,12 @@
   ],
   "related": [],
   "story": "Solomon’s naturalization certificate preserves his mother’s name in the last visible line of the family scan.",
-  "notes": "RamTree’s I500017 calls Solomon’s mother Naomi [Gilinsky] and places her death before 1940 in Vilna. The certificate’s name takes precedence. The Naomi entry remains a competing account and its death details have not been assigned to Nachama.",
+  "notes": "RamTree’s I500017 calls Solomon’s mother Naomi [Gilinsky] and places her death before 1940 in Vilna. The certificate’s name takes precedence. The Naomi entry remains a competing account and its death details have not been assigned to Nachama. The memoir writes her name as Nechamah.",
   "facts": [],
   "sources": [
    "cert",
-   "ram"
+   "ram",
+   "memo2"
   ],
   "origin": "",
   "status": "Presumed deceased: Mother of Solomon Gilinsky (born 1891).",
@@ -634,14 +661,17 @@
   ],
   "dates": "",
   "parents": [],
-  "partners": [],
+  "partners": [
+   "sharr"
+  ],
   "related": [],
   "story": "Isaac (Ike) Gilinsky’s 1920 birth extract names his maternal grandfather. The Polish text reads “córka Nochuma”, daughter of Nochum.",
-  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed. His daughter Rachel’s gravestone in Cape Town also reads “Rachel daughter of Reb Nachum”: a second, independent source.",
+  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed. His daughter Rachel’s gravestone in Cape Town also reads “Rachel daughter of Reb Nachum”: a second, independent source. The memoir calls him Nahum Rabinowitz, a successful baker in Vilna, married to Sharon.",
   "facts": [],
   "sources": [
    "birth",
-   "eggil"
+   "eggil",
+   "memo2"
   ],
   "origin": "",
   "status": "Presumed deceased: Father of Rachil Rabinowitz (born 1892/93).",
@@ -3702,22 +3732,36 @@
   "name": "Morris Gilinsky",
   "sex": "M",
   "family": "gilinsky",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "Mojzes Gilinski",
+   "Moses Gilinsky"
+  ],
+  "dates": "b. 1925",
   "parents": [
    "sol",
    "rach"
   ],
   "partners": [],
   "related": [],
-  "story": "",
-  "notes": "",
-  "facts": [],
-  "sources": [
-   "famnotes"
+  "story": "Born in Wilno, Morris was almost six when he left with his mother and brother on 9 April 1931; in Berlin his aunt Clara gave him a slab of chocolate. He grew up in Cape Town and remembered little of Vilna.",
+  "notes": "The memoir records his death but not its date; it occurred before that of his brother Isaac (died 2014). His wife’s Moss family was not related to the Moss line of this tree, according to a note on the memoir’s chart.",
+  "facts": [
+   [
+    "Birth",
+    "1925 · Wilno (Vilnius)"
+   ],
+   [
+    "Arrival",
+    "May 1931 · Cape Town, Dunluce Castle"
+   ]
   ],
-  "living": true,
-  "status": "Living, or dates not yet known"
+  "sources": [
+   "famnotes",
+   "memo2"
+  ],
+  "living": false,
+  "status": "Deceased (family memoir)",
+  "deceasedNote": "Died before his brother Isaac, who died in 2014 (family memoir)."
  },
  "mh68": {
   "name": "Solomon Israel Kuper",
@@ -4119,5 +4163,661 @@
    "egsid"
   ],
   "status": "Deceased (gravestone 1956)"
+ },
+ "chaimg": {
+  "name": "Chaim Gilinsky",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [
+   "Elias Chaim Gilinsky",
+   "Eljasz Gilinsky",
+   "Eliyahu Chaim bar Yitzchak"
+  ],
+  "dates": "c. 1900–1942",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [
+   "bertg"
+  ],
+  "related": [],
+  "story": "Solomon’s younger brother, also a watchmaker, was already settled in Cape Town when Solomon decided to leave Wilno in 1928. The two brothers worked together repairing watches.",
+  "notes": "The memoir names Chaim as the youngest of Isaac and Nechama’s seven children, a watchmaker who settled in Cape Town and died there, married to Bertha, with four children. The Pinelands gravestone of Elias Chaim Gilinsky, “Eliyahu Chaim son of Yitzchak”, died 8 June 1942 aged 42, gives a father’s name that matches Isaac. The Rootsbank emigrants list has a watchmaker Eljasz Gilinsky, and the Cape Town archives hold the estate of “Elish Chaim Gilinsky” (KAB MOOC 6/9/9109, 1942). A 1929 Wilno trades directory, as quoted in the memoir, also lists a watchmaker “Gilinski Chaim, Kalwaryjska 84”.",
+  "facts": [
+   [
+    "Birth",
+    "about 1900"
+   ],
+   [
+    "Occupation",
+    "Watchmaker, Wilno and Cape Town"
+   ],
+   [
+    "Death",
+    "8 Jun 1942 · Cape Town, aged 42 (gravestone)"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ],
+   [
+    "Hebrew name",
+    "Eliyahu Chaim bar Yitzchak (gravestone)"
+   ]
+  ],
+  "sources": [
+   "memo2",
+   "eggil",
+   "na-gil"
+  ],
+  "status": "Probable: the memoir’s brother Chaim matched to the Cape Town gravestone and estate file of Elias Chaim, son of Yitzchak"
+ },
+ "bertg": {
+  "name": "Bertha Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "d. 1972",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "chaimg"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "The memoir names Chaim’s wife as Bertha. The eGGSA index lists a gravestone for Bertha Gilinsky, died 1972, at Pinelands No. 1, Cape Town, in the same section as Elias Chaim’s. The photograph has not yet been read.",
+  "facts": [
+   [
+    "Death",
+    "1972 · Cape Town (gravestone index)"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town"
+   ]
+  ],
+  "sources": [
+   "memo2",
+   "eggil"
+  ],
+  "status": "Probable: name from the memoir, matched to the Pinelands gravestone index"
+ },
+ "chaiag": {
+  "name": "Chaia Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Chaia Weinberg"
+  ],
+  "dates": "",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Left earlier for Palestine, where she died in 1950. Her married name was Weinberg, and her descendants live in Israel.",
+  "notes": "She stands beside her parents in the family portrait reproduced in the memoir.",
+  "facts": [
+   [
+    "Death",
+    "1950 · Palestine/Israel (memoir)"
+   ],
+   [
+    "Marriage",
+    "Weinberg (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Daughter of Isaac Gilinsky (born 1860); she died in 1950 (family memoir)."
+ },
+ "lisag": {
+  "name": "Lisa Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Murdered in the Holocaust in Kharkov, USSR, according to the memoir.",
+  "notes": "Absent from the family portrait; the caption says she and her sister Rachel were murdered in Kharkov.",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Perished in the Holocaust (family memoir)."
+ },
+ "rachg2": {
+  "name": "Rachel Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Solomon’s sister, not to be confused with his wife Rachel. Murdered in the Holocaust in Kharkov, USSR, according to the memoir.",
+  "notes": "The memoir separates her explicitly from Rachel Rabinowitz, Solomon’s wife.",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Perished in the Holocaust (family memoir)."
+ },
+ "rivag": {
+  "name": "Riva Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Riva Doctorowich"
+  ],
+  "dates": "",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Married a Doctorowich and had four children. The whole family perished in the Holocaust.",
+  "notes": "Shown in the family portrait as Riva Doctorowich.",
+  "facts": [
+   [
+    "Marriage",
+    "Doctorowich (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Perished in the Holocaust with her family (family memoir)."
+ },
+ "clarag": {
+  "name": "Clara Gilinsky",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Klara Goldschmidt",
+   "Clara Goldschmidt"
+  ],
+  "dates": "",
+  "parents": [
+   "elder",
+   "nach"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Married a Goldschmidt and lived in Germany. In 1931 she met Rachel and the boys briefly on a Berlin station platform, with a slab of chocolate for her nephew Morris. Her family reached Santiago, Chile, in 1938, and she visited Cape Town in the early 1960s, speaking Yiddish with Morris.",
+  "notes": "Also written Klara Goldschmidt. Her descendants live in Santiago.",
+  "facts": [
+   [
+    "Marriage",
+    "Goldschmidt (memoir)"
+   ],
+   [
+    "Emigration",
+    "1938 · Germany to Santiago, Chile"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Died in Chile (family memoir)."
+ },
+ "sharr": {
+  "name": "Sharon Rabinowitz",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "noch"
+  ],
+  "related": [],
+  "story": "Wife of Nachum Rabinowitz, a successful baker in Vilna, and mother of eight children.",
+  "notes": "The memoir’s Rabinowitz chart is headed “Sharon & Nahum Rabinowitz”. No other record of her name has been found.",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Name from the family memoir only",
+  "deceasedNote": "Mother of Rachel Rabinowitz (born 1893)."
+ },
+ "gitelr": {
+  "name": "Gitel Rabinowitz",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Gitel Green"
+  ],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Married a Green. Her children Simon and Hasia (Harriet) Green spent summers with their cousins at the family dacha in the Panary forest.",
+  "notes": "",
+  "facts": [
+   [
+    "Marriage",
+    "Green (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+ },
+ "paulr": {
+  "name": "Paul Rabinowitz",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Named in the memoir’s Rabinowitz chart. The memoir says several of Rachel’s siblings emigrated to Canada long before the war.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+ },
+ "goldar": {
+  "name": "Golda Rabinowitz",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Golda Milchikier"
+  ],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Married a Milchikier; she appears in the photograph of the five sisters on 9 April 1931.",
+  "notes": "",
+  "facts": [
+   [
+    "Marriage",
+    "Milchikier (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+ },
+ "minar": {
+  "name": "Mina Rabinowitz",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Mina Arkuski"
+  ],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Married an Arkuski. She was murdered during the Holocaust, with a niece she was caring for, at the hands of Lithuanian collaborators.",
+  "notes": "",
+  "facts": [
+   [
+    "Marriage",
+    "Arkuski (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Murdered in the Holocaust (family memoir)."
+ },
+ "jackr": {
+  "name": "Jack Rabinowitz",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Named in the memoir’s Rabinowitz chart; probably among the siblings who went to Canada.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+ },
+ "eddier": {
+  "name": "Eddie Rabinowitz",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Named in the memoir’s Rabinowitz chart; probably among the siblings who went to Canada.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+ },
+ "rievel": {
+  "name": "Rievel Rabinowitz",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Rivel Szymson"
+  ],
+  "dates": "",
+  "parents": [
+   "noch",
+   "sharr"
+  ],
+  "partners": [
+   "chszy"
+  ],
+  "related": [],
+  "story": "Rachel’s eldest sister. She married Chaim Szymson and had three sons, Bernard, Salomon and Lol. She and her husband were murdered in the Holocaust; their son Lol last heard from them in June 1941.",
+  "notes": "",
+  "facts": [
+   [
+    "Marriage",
+    "Chaim Szymson (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Murdered in the Holocaust (family memoir)."
+ },
+ "chszy": {
+  "name": "Chaim Szymson",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "rievel"
+  ],
+  "related": [],
+  "story": "Worked in the textile trade in Poland. He and Rievel sent their three sons to study in France because of the antisemitic quota at the local university.",
+  "notes": "Murdered in the Holocaust with his wife, according to the memoir.",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Murdered in the Holocaust (family memoir)."
+ },
+ "bersz": {
+  "name": "Bernard Szymson",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [
+   "Boris Szymson"
+  ],
+  "dates": "",
+  "parents": [
+   "chszy",
+   "rievel"
+  ],
+  "partners": [
+   "rivan"
+  ],
+  "related": [],
+  "story": "The eldest of the three Szymson brothers studied chemistry at Nancy and the Sorbonne. He fought for France in 1940, was captured on the Maginot Line and fell ill in a German prisoner-of-war camp. Repatriated in 1941, he was sent for treatment to a sanatorium at Leysin in Switzerland, from where he wrote to his aunt Rachel in Cape Town on 7 January 1943. After the war he took in his orphaned niece Talma in Paris.",
+  "notes": "Photographed with his brothers in Wilno in 1916. His letter of 7 January 1943 from the Mont-Riant sanatorium, Leysin, survives among Rachel Gilinsky’s papers. Rachel visited him in Paris in 1951.",
+  "facts": [
+   [
+    "Education",
+    "Chemistry, Nancy; further study at the Sorbonne"
+   ],
+   [
+    "Military",
+    "French army, 1940; prisoner of war"
+   ],
+   [
+    "Letter",
+    "7 Jan 1943 · Mont-Riant, Leysin, Switzerland"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "Photographed as a boy in 1916; born more than a century ago."
+ },
+ "rivan": {
+  "name": "Riva Nadel",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Rebecca Nadel",
+   "Riva Szymson"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "bersz"
+  ],
+  "related": [],
+  "story": "A fellow chemistry student from Vilna whom Bernard met at Nancy. During the occupation she hid with their small daughter at Lucq-de-Béarn, near the Spanish border, and returned to Paris after the liberation.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only",
+  "deceasedNote": "A student in the 1930s; born more than a century ago."
+ },
+ "salsz": {
+  "name": "Salomon Szymson",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "d. 1943",
+  "parents": [
+   "chszy",
+   "rievel"
+  ],
+  "partners": [
+   "asia"
+  ],
+  "related": [],
+  "story": "Graduated as a doctor from Lyon and later became an engineer, taking his PhD at Lyon in 1934. He and his wife were confined in the Warsaw ghetto, where both died in 1943.",
+  "notes": "",
+  "facts": [
+   [
+    "Education",
+    "Medicine and PhD, Lyon, 1934"
+   ],
+   [
+    "Death",
+    "1943 · Warsaw ghetto (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only"
+ },
+ "asia": {
+  "name": "Asia Rudzka",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Asia Szymson"
+  ],
+  "dates": "d. 1943",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "salsz"
+  ],
+  "related": [],
+  "story": "A pediatrician from Łódź, whose family ran a chemical factory. She took her PhD at Lyon in 1934, the same year as her husband. She died in the Warsaw ghetto in 1943, apparently on the day her daughter reached safety.",
+  "notes": "Her brother Chaim (Henryk) Rudzki, living outside the ghetto under a Polish name, arranged for Talma to be smuggled out.",
+  "facts": [
+   [
+    "Education",
+    "PhD, Lyon, 1934"
+   ],
+   [
+    "Death",
+    "1943 · Warsaw ghetto (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only"
+ },
+ "lolsz": {
+  "name": "Jacques Szymson",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [
+   "Lol Szymson",
+   "Jacques Simson",
+   "Lee Simpson"
+  ],
+  "dates": "d. 1992",
+  "parents": [
+   "chszy",
+   "rievel"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Lol had a gift for photography: the studio stamp “Szymson” is on the portrait of Solomon, Rachel and their sons taken in Vilna. In Paris, as Jacques Simson, he opened a small portrait studio. Hidden during the occupation, he was smuggled over the Pyrenees in 1944, cabled his aunt Rachel from Lisbon for £60, and reached Baltimore on 14 October 1944. He became a fashion and commercial photographer in the United States and France.",
+  "notes": "His letter to Rachel from Chicago, dated 21 November 1944, survives among the family papers. The memoir says a short obituary appeared in the New York Times in September 1992; this site could not confirm it.",
+  "facts": [
+   [
+    "Occupation",
+    "Photographer, Wilno, Paris and the United States"
+   ],
+   [
+    "Arrival",
+    "14 Oct 1944 · Baltimore, from Lisbon"
+   ],
+   [
+    "Letter",
+    "21 Nov 1944 · Chicago"
+   ],
+   [
+    "Death",
+    "1992 (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only"
+ },
+ "talma": {
+  "name": "Talma Szymson",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Thelma Gilinsky",
+   "Thelma Koorland",
+   "Talma Simson"
+  ],
+  "dates": "1936–2018",
+  "parents": [
+   "salsz",
+   "asia"
+  ],
+  "partners": [],
+  "related": [
+   "sol",
+   "rach"
+  ],
+  "story": "Born in Łódź, Talma was seven when she was smuggled out of the Warsaw ghetto in a workers’ cart and hidden near Warsaw under another name. After the war she lived with her uncle Bernard in Paris, and in May 1948, aged twelve, she came to Cape Town as one of two war orphans released to relatives. Solomon and Rachel Gilinsky adopted her as Thelma Gilinsky. She later built a celebrated catering business in Cape Town and, from 1977, in London.",
+  "notes": "Rachel’s great-niece. The South African government required proof of age; the Gilinskys produced the birth announcement her parents had sent to relatives. The memoir cites the American Jewish Joint Distribution Committee archives, South African orphan project, where she is recorded as “Talma Simson”.",
+  "facts": [
+   [
+    "Birth",
+    "Feb 1936 · Łódź, Poland"
+   ],
+   [
+    "Hidden",
+    "1943–1945 · Otrębusy, near Warsaw"
+   ],
+   [
+    "Arrival",
+    "May 1948 · Cape Town; Oranje Orphanage"
+   ],
+   [
+    "Adoption",
+    "Solomon and Rachel Gilinsky, 1948"
+   ],
+   [
+    "Death",
+    "2018 · London (memoir)"
+   ]
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "status": "Supported by the family memoir only"
  }
 }

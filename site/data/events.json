@@ -534,6 +534,22 @@
   "body": "The Geni tree supplies the date. No place is given."
  },
  {
+  "year": 1891,
+  "date": "12 Jan 1891",
+  "places": [
+   "svenc"
+  ],
+  "people": [
+   "sol"
+  ],
+  "sources": [
+   "memo2",
+   "cert"
+  ],
+  "title": "A watchmaker’s son in Švenčionys",
+  "body": "Solomon is born in Swenciany, one of seven children of Isaac and Nechama Gilinsky. Like his father before him, he becomes a watchmaker."
+ },
+ {
   "year": 1893,
   "date": "1893",
   "places": [],
@@ -1072,6 +1088,21 @@
   "body": "The last of the four Cornofski weddings in the New Hebrew Congregation registers."
  },
  {
+  "year": 1913,
+  "date": "1913",
+  "places": [
+   "vil"
+  ],
+  "people": [
+   "sol"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Conscripted into the Russian army",
+  "body": "Solomon is called up and sent to Turkestan. He spends three years in the trenches against the Germans until a shell splinter wounds his shoulder."
+ },
+ {
   "year": 1915,
   "date": "about 1915",
   "places": [
@@ -1257,6 +1288,21 @@
   "body": "His profile uses both Gritzmacher and Gritzman. A town is still missing."
  },
  {
+  "year": 1919,
+  "date": "1919",
+  "places": [
+   "vil"
+  ],
+  "people": [
+   "sol"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "A death sentence in Wilno",
+  "body": "After the Polish army takes Wilno, Solomon, who left the Russian army without papers, is arrested as a suspected Bolshevik and sentenced to death. The Polish janitor of his building testifies that he is no communist."
+ },
+ {
   "year": 1920,
   "date": "14 May 1920",
   "places": [
@@ -1367,6 +1413,23 @@
   ],
   "title": "Phil and Tilly in the yearbook",
   "body": "A Cape Town entry records Phil Moss, born in 1891, with London as his place of origin. His wife is Tilly. In the family memoir, Dave’s older brother is Pinchas."
+ },
+ {
+  "year": 1929,
+  "date": "1929",
+  "places": [
+   "vil",
+   "cape"
+  ],
+  "people": [
+   "sol",
+   "chaimg"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Solomon follows his brother to Cape Town",
+  "body": "Tired of the yearly call-ups to the Polish reserve, Solomon sells his business at Wilenska 39 and joins his brother Chaim, a watchmaker in Cape Town."
  },
  {
   "year": 1930,
@@ -1482,6 +1545,32 @@
   "body": "After Max Spiro’s death the children needed a home. The family memoir says their uncle Chaim and aunt Miriam took in all three; the Brandfort community history says a Brandfort couple took Minnie in, perhaps for a time."
  },
  {
+  "year": 1931,
+  "date": "9 Apr 1931",
+  "places": [
+   "vil",
+   "london",
+   "cape"
+  ],
+  "people": [
+   "rach",
+   "ike",
+   "morris",
+   "gitelr",
+   "goldar",
+   "minar",
+   "rievel",
+   "lolsz",
+   "clarag"
+  ],
+  "sources": [
+   "memo2",
+   "arrival"
+  ],
+  "title": "The last day in Wilno",
+  "body": "Rachel is photographed with her four sisters and her two sons. The three travel by train to Ostend, by boat to Dover, and stay three days at the Jews’ Temporary Shelter in London before boarding the Dunluce Castle. In Berlin, Solomon’s sister Clara meets them on the platform."
+ },
+ {
   "year": 1932,
   "date": "25 Jun 1932",
   "places": [
@@ -1543,6 +1632,23 @@
   "body": "After recovering from illness he joined his brother’s menswear business."
  },
  {
+  "year": 1936,
+  "date": "Feb 1936",
+  "places": [
+   "lodz"
+  ],
+  "people": [
+   "talma",
+   "salsz",
+   "asia"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Talma is born in Łódź",
+  "body": "A daughter is born to Salomon Szymson and Asia Rudzka; her parents send birth announcements to relatives abroad."
+ },
+ {
   "year": 1937,
   "date": "1937",
   "places": [
@@ -1558,6 +1664,21 @@
   ],
   "title": "Minnie makes herself a promise",
   "body": "She would support her own children if they asked to make the journey she had hoped to take."
+ },
+ {
+  "year": 1938,
+  "date": "1938",
+  "places": [
+   "santiago"
+  ],
+  "people": [
+   "clarag"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Clara reaches Chile",
+  "body": "Clara Goldschmidt and her family leave Germany for Santiago."
  },
  {
   "year": 1939,
@@ -1638,6 +1759,71 @@
   "body": ""
  },
  {
+  "year": 1942,
+  "date": "8 Jun 1942",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "chaimg"
+  ],
+  "sources": [
+   "eggil",
+   "memo2"
+  ],
+  "title": "Death of Chaim Gilinsky",
+  "body": "Eliyahu Chaim son of Yitzchak, Solomon’s watchmaker brother, dies in Cape Town aged 42."
+ },
+ {
+  "year": 1943,
+  "date": "7 Jan 1943",
+  "places": [
+   "leysin"
+  ],
+  "people": [
+   "bersz",
+   "rach"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "A letter from Leysin",
+  "body": "From the Mont-Riant sanatorium, Bernard Szymson writes to his aunt Rachel in Cape Town. He is improving but lonely, and asks for money to supplement his diet."
+ },
+ {
+  "year": 1943,
+  "date": "1943",
+  "places": [
+   "war"
+  ],
+  "people": [
+   "salsz",
+   "asia",
+   "talma"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Out of the Warsaw ghetto",
+  "body": "Talma’s parents die in the ghetto. Her uncle Henryk Rudzki has her smuggled out in a workers’ cart to a safe house near Warsaw, where she arrives hidden in a coat covered with coal dust."
+ },
+ {
+  "year": 1944,
+  "date": "14 Oct 1944",
+  "places": [
+   "balt"
+  ],
+  "people": [
+   "lolsz",
+   "rach"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Lol reaches America",
+  "body": "After crossing the Pyrenees and cabling his aunt Rachel from Lisbon, Jacques (Lol) Szymson lands at Baltimore from a Portuguese ship. On 21 November he writes to Rachel from Chicago."
+ },
+ {
   "year": 1945,
   "date": "10 Dec 1945",
   "places": [],
@@ -1713,6 +1899,25 @@
   "body": "The Geni tree gives Johannesburg, South Africa. The cemetery index for this date describes an infant, so the match is unresolved."
  },
  {
+  "year": 1948,
+  "date": "May 1948",
+  "places": [
+   "paris",
+   "cape"
+  ],
+  "people": [
+   "talma",
+   "sol",
+   "rach",
+   "bersz"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "A war orphan comes to Cape Town",
+  "body": "Talma, aged twelve, is released by the OSE in Paris to join relatives in South Africa. After six months at the Oranje Orphanage she is adopted by Solomon and Rachel Gilinsky as Thelma."
+ },
+ {
   "year": 1949,
   "date": "1949",
   "places": [
@@ -1754,6 +1959,38 @@
   ],
   "title": "Birth of Linda Gonski",
   "body": "The Geni tree supplies the date. No place is given."
+ },
+ {
+  "year": 1950,
+  "date": "1950",
+  "places": [
+   "ta"
+  ],
+  "people": [
+   "chaiag"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Death of Chaia Gilinsky",
+  "body": "Solomon’s sister Chaia, who had settled in Palestine, dies in Israel."
+ },
+ {
+  "year": 1951,
+  "date": "1951",
+  "places": [
+   "paris"
+  ],
+  "people": [
+   "rach",
+   "bersz",
+   "lolsz"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Rachel’s journey",
+  "body": "Rachel travels to her surviving family: her nephew Bernard in Paris, Lol in the United States, and her siblings in Canada and Israel."
  },
  {
   "year": 1956,
@@ -2245,5 +2482,20 @@
   ],
   "title": "Death of Dr Sabse Spiro",
   "body": "Buried at West Park, Johannesburg."
+ },
+ {
+  "year": 2018,
+  "date": "2018",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "talma"
+  ],
+  "sources": [
+   "memo2"
+  ],
+  "title": "Death of Thelma",
+  "body": "Talma Szymson, later Thelma Koorland, dies in London."
  }
 ]

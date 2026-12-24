@@ -184,5 +184,47 @@
   "London, England",
   51.55,
   -0.23
+ ],
+ "svenc": [
+  "Švenčionys (Swenciany)",
+  "Lithuania",
+  55.133,
+  26.159
+ ],
+ "paris": [
+  "Paris",
+  "France",
+  48.857,
+  2.352
+ ],
+ "santiago": [
+  "Santiago",
+  "Chile",
+  -33.45,
+  -70.667
+ ],
+ "kharkiv": [
+  "Kharkiv (Kharkov)",
+  "Ukraine",
+  49.993,
+  36.231
+ ],
+ "leysin": [
+  "Leysin",
+  "Switzerland",
+  46.343,
+  7.012
+ ],
+ "lucq": [
+  "Lucq-de-Béarn",
+  "France",
+  43.297,
+  -0.659
+ ],
+ "balt": [
+  "Baltimore",
+  "United States",
+  39.29,
+  -76.612
  ]
 }

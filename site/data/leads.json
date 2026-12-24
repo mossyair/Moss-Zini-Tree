@@ -105,16 +105,16 @@
  {
   "question": "The Gilinskys before 1891",
   "status": "Unresolved",
-  "summary": "The 1937 certificate names Isaac Gilinsky and Nachama Zalkind. RamTree names Naomi instead and gives Abraham as Isaac’s father. Isaac’s mother has no given name there. The 1858 Švenčionys lists contain both Gilinski and Zalkind. A surname alone cannot establish the link.",
+  "summary": "The 1937 certificate names Isaac Gilinsky and Nachama Zalkind. RamTree names Naomi instead and gives Abraham as Isaac’s father. Isaac’s mother has no given name there. The 1858 Švenčionys lists contain both Gilinski and Zalkind. A surname alone cannot establish the link. The memoir names seven children of Isaac and Nechama: Solomon, Chaia, Lisa, Clara, Rachel, Riva and Chaim.",
   "next": "Ask for Solomon’s Jewish birth entry near 12 January 1891, checking both calendar styles and variants Salomon, Szlomo and Shlomo. Match both parents before following their fathers’ names back through household lists.",
   "refs": "LitvakSIG, Švenčionys surname lists. The 1858 list gives 40 Gilinski and 5 Zalkind entries, Sheet2 rows 29 and 124. The town index also lists Gilinski in 1874–75 and 1899–1908, Sheet1 rows 64–65 and 280.",
   "url": "https://www.litvaksig.org/research/district-research/svencionys-district-research-group"
  },
  {
   "question": "A second watchmaker",
-  "status": "Possible",
-  "summary": "The passenger index lists Solomon Gilinsky, watchmaker, departing 31 October 1929 aboard Gloucester Castle. This fits the family account that Solomon went first. Another watchmaker, Eljasz Gilinsky, appears in the same index. No relationship between them is established.",
-  "next": "Check the original passenger manifest for age, last address or a named contact. The Solomon in the index has no age or birthplace listed. Compare against his certificate and his sons’ records.",
+  "status": "Probable",
+  "summary": "The passenger index lists Solomon Gilinsky, watchmaker, departing 31 October 1929 aboard Gloucester Castle. This fits the family account that Solomon went first. Another watchmaker, Eljasz Gilinsky, appears in the same index. No relationship between them is established. The family memoir now names Solomon’s brother Chaim, a watchmaker already settled in Cape Town before 1929. Eljasz is the Polish form of Elias, and the Pinelands gravestone of Elias Chaim Gilinsky calls him son of Yitzchak, matching Solomon’s father Isaac. Eljasz is very probably this brother.",
+  "next": "Read Elias Chaim’s death notice in his 1942 estate file (KAB MOOC 6/9/9109), which should name his parents, wife and children, and check his arrival date in the emigrants list (ID 20597).",
   "refs": "University of Cape Town, SA Jewish Rootsbank, Passenger Arrivals, List of Emigrants 1920–1930, IDs 20645 and 20597. Search Gilinsky.",
   "url": "https://www.jewishroots.uct.ac.za/Arrivals.aspx"
  },
@@ -155,5 +155,13 @@
   "status": "Father found",
   "summary": "Her estate file names her Tilly Moss, née Broll, and her gravestone calls her “Tzila daughter of Reb Yaakov”. Issie Broll, “Yisrael son of Yaakov”, was probably her brother. A Jacob Broll’s estate account was filed in Cape Town in 1923.",
   "next": "Order KAB MOOC 13/1/4691 (547) and KAB MOOC 6/9/12261 (1576/45) to confirm her father and find her mother."
+ },
+ {
+  "question": "Can the Szymson and Gilinsky Holocaust losses be documented?",
+  "status": "Memoir only",
+  "summary": "The memoir says Chaim and Rievel Szymson, Salomon Szymson and Asia Rudzka (Warsaw ghetto, 1943), Mina Arkuski, Lisa and Rachel Gilinsky (Kharkov) and Riva Doctorowich with her family were murdered. None of these deaths is yet backed by a record on this site.",
+  "next": "Search Yad Vashem’s Central Database of Shoah Victims’ Names for each, and the American Jewish Joint Distribution Committee archives for the South African orphan project file of “Talma Simson” (1948). Check the University of Lyon thesis catalogue for the 1934 doctorates of Salomon Szymson and Asia Rudzka.",
+  "refs": "Family memoir draft, pp. 27–40.",
+  "url": "https://collections.yadvashem.org/en/names"
  }
 ]
