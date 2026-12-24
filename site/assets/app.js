@@ -258,9 +258,11 @@ function placesView(focus) {
   setTitle('Places');
   const counts = Object.fromEntries(Object.keys(L).map(k => [k, E.filter(e => e.places.includes(k)).length]));
   const listed = Object.keys(L).filter(k => counts[k]).sort((a, b) => placeName(a).localeCompare(placeName(b)));
-  const detail = focus && L[focus] ? `<h2 id="placeDetail">${esc(L[focus][0])} <small>${esc(L[focus][1])}</small></h2>${E.filter(e => e.places.includes(focus)).map(evtRow).join('')}` : '<p class="muted" id="placeDetail">Select a marker or a place to see what happened there.</p>';
+  const V = SITE.views || {}, view = k => V[k] ? `<figure class="townview"><a href="media/${esc(V[k].image)}.jpg" target="_blank" rel="noopener"><img src="media/${esc(V[k].image)}.jpg" alt="${esc(V[k].title)}" loading="lazy"></a><figcaption><b>${esc(V[k].title)}</b>, ${esc(V[k].date)}. ${esc(V[k].credit)} Not a family photograph. ${V[k].url ? `<a href="${esc(V[k].url)}" target="_blank" rel="noopener">Original</a>` : ''}</figcaption></figure>` : '';
+  const detail = focus && L[focus] ? `<h2 id="placeDetail">${esc(L[focus][0])} <small>${esc(L[focus][1])}</small></h2>${view(focus)}${E.filter(e => e.places.includes(focus)).map(evtRow).join('')}` : '<p class="muted" id="placeDetail">Select a marker or a place to see what happened there.</p>';
   return `<span class="kicker">Migration</span><h1>${listed.length} places</h1><p class="muted">Modern boundaries, approximate locations. Map data: Natural Earth via world-atlas.</p>
   <div class="mapwrap" id="map"><canvas></canvas><div id="marks"></div><div class="mapctl"><button type="button" data-z="1.4" aria-label="Zoom in">+</button><button type="button" data-z="0.71" aria-label="Zoom out">−</button><button type="button" data-z="0" aria-label="Reset map">⟲</button></div></div>
+  ${!focus && Object.keys(V).length ? `<h2 style="margin-top:30px">The towns, then</h2><div class="grid towns">${Object.keys(V).filter(k => L[k]).map(k => `<a class="card" href="#/places/${k}"><div class="thumb"><img src="media/${esc(V[k].image)}.jpg" alt="" loading="lazy"></div><small>${esc(V[k].date)}</small><h3>${esc(L[k][0])}</h3></a>`).join('')}</div>` : ''}
   <div class="cols" style="margin-top:30px"><div>${detail}</div><aside class="side"><h4>All places</h4><div class="list">${listed.map(k => `<a class="entry" href="#/places/${k}"><span class="grow"><b>${esc(L[k][0])}</b><small>${esc(L[k][1])}</small></span>${counts[k]}</a>`).join('')}</div></aside></div>`;
 }
 async function setupMap(focus) {

@@ -353,6 +353,23 @@
   "body": "Manchester’s index pairs Fanny Genofskie with Morris Carnofskie. The national index places both names on Prestwich page 592 in volume 8d. They are strong candidates for Lena’s parents."
  },
  {
+  "year": 1881,
+  "date": "June quarter 1881",
+  "places": [
+   "man"
+  ],
+  "people": [
+   "mh10",
+   "fannyc"
+  ],
+  "sources": [
+   "manc",
+   "gro"
+  ],
+  "title": "Morris and Fanny marry",
+  "body": "The Manchester marriage indexes pair Morris Carnofskie with Fanny Genofskie at the Great Synagogue."
+ },
+ {
   "year": 1882,
   "date": "1882",
   "places": [],
@@ -703,6 +720,23 @@
   "body": "The Hebrew account calls the Lithuanian town Shavl. A photograph shows the family business in South Africa."
  },
  {
+  "year": 1900,
+  "date": "1900",
+  "places": [
+   "cape",
+   "out"
+  ],
+  "people": [
+   "mh64",
+   "mh63"
+  ],
+  "sources": [
+   "na-kuper"
+  ],
+  "title": "Golda Kuper’s death notice",
+  "body": "The death notice of Golda Kuper, née Lewin, was filed with the Master of the Supreme Court in Cape Town. A distribution account followed in 1901–1902."
+ },
+ {
   "year": 1901,
   "date": "1901",
   "places": [
@@ -763,6 +797,21 @@
   ],
   "title": "Birth of Esther Kaplan",
   "body": "The Geni tree gives Kimberley, Cape Province, South Africa."
+ },
+ {
+  "year": 1903,
+  "date": "1903–1908",
+  "places": [
+   "brand"
+  ],
+  "people": [
+   "spiro"
+  ],
+  "sources": [
+   "brandbook"
+  ],
+  "title": "A congregation in Brandfort",
+  "body": "The Brandfort Hebrew Congregation was founded in 1903, its synagogue built in 1907 and its cemetery laid out in 1908. Max Spiro was buried there in 1930."
  },
  {
   "year": 1905,
@@ -829,13 +878,18 @@
    "cape"
   ],
   "people": [
-   "mh10"
+   "mh10",
+   "fannyc",
+   "mh9",
+   "rebm",
+   "laz",
+   "bella"
   ],
   "sources": [
    "capewed"
   ],
-  "title": "Three Cornofski weddings",
-  "body": "The New Hebrew Congregation registers record marriages of Barron, Miller and Diamond to Cornofski brides."
+  "title": "Four Cornofski weddings",
+  "body": "The New Hebrew Congregation registers record marriages of Barron, Miller and Diamond to Cornofski brides, and of Lazarus Cornofsky to a Dermake bride."
  },
  {
   "year": 1909,
@@ -901,6 +955,22 @@
   "body": "The memoir calls Dave the youngest of five. The Addleman entry supplies the day and month and gives London as his birthplace."
  },
  {
+  "year": 1910,
+  "date": "5 Jan 1910",
+  "places": [
+   "ger"
+  ],
+  "people": [
+   "mh31",
+   "mh58"
+  ],
+  "sources": [
+   "uctmarr"
+  ],
+  "title": "Jacob Moss marries in Germiston",
+  "body": "The Germiston register records Jacob Moss and a bride surnamed Marks. This is probably Jack and Fanny Moss."
+ },
+ {
   "year": 1911,
   "date": "1911",
   "places": [],
@@ -927,6 +997,21 @@
   ],
   "title": "Birth of Henry David Moss",
   "body": "The Geni tree gives Johannesburg, South Africa."
+ },
+ {
+  "year": 1911,
+  "date": "19 Feb 1911",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "laz"
+  ],
+  "sources": [
+   "capewed"
+  ],
+  "title": "Lazarus Cornofsky marries",
+  "body": "The New Hebrew Congregation registered a Cornofsky–Dermake wedding."
  },
  {
   "year": 1912,
@@ -970,6 +1055,21 @@
   ],
   "title": "Birth of William Bernard Moss",
   "body": "The Geni tree gives Germiston, South Africa."
+ },
+ {
+  "year": 1913,
+  "date": "21 Dec 1913",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "bella"
+  ],
+  "sources": [
+   "capewed"
+  ],
+  "title": "Bella Cornofski marries Diamond",
+  "body": "The last of the four Cornofski weddings in the New Hebrew Congregation registers."
  },
  {
   "year": 1915,
@@ -1190,6 +1290,23 @@
   "body": "The Geni tree gives Johannesburg, South Africa."
  },
  {
+  "year": 1922,
+  "date": "7 Jul 1922",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "laz",
+   "mh10",
+   "fannyc"
+  ],
+  "sources": [
+   "egcorn"
+  ],
+  "title": "Death of Lazarus Cornofsky",
+  "body": "Eliezer son of Moshe Karnofsky died on a Friday, the eve of the Sabbath, aged 40, and was buried at Maitland. His stone says his parents, sisters and brothers mourned him."
+ },
+ {
   "year": 1926,
   "date": "10 Mar 1926",
   "places": [
@@ -1333,6 +1450,38 @@
   "body": "The card was issued in Pretoria. It does not place the boy there."
  },
  {
+  "year": 1930,
+  "date": "1930",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "mh10"
+  ],
+  "sources": [
+   "na-corn"
+  ],
+  "title": "Morris Cornofsky’s estate",
+  "body": "His estate papers were opened in Cape Town after his death on 27 February 1930."
+ },
+ {
+  "year": 1930,
+  "date": "after July 1930",
+  "places": [
+   "brand"
+  ],
+  "people": [
+   "min",
+   "spiro"
+  ],
+  "sources": [
+   "brandbook",
+   "naairs"
+  ],
+  "title": "Minnie is taken in",
+  "body": "After Max Spiro’s death the children needed a home. The family memoir says their uncle Chaim and aunt Miriam took in all three; the Brandfort community history says a Brandfort couple took Minnie in, perhaps for a time."
+ },
+ {
   "year": 1932,
   "date": "25 Jun 1932",
   "places": [
@@ -1457,6 +1606,22 @@
   "body": "He dies at the Assuta Hospital, Tel Aviv."
  },
  {
+  "year": 1940,
+  "date": "1940",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "fannyc",
+   "mh10"
+  ],
+  "sources": [
+   "na-corn"
+  ],
+  "title": "Estate of Fanny Cornofsky, née Ginofsky",
+  "body": "Her estate papers give her maiden name and place her death in Cape Town ten years after Morris."
+ },
+ {
   "year": 1942,
   "date": "1942",
   "places": [
@@ -1499,6 +1664,22 @@
   ],
   "title": "Death of Tilly Moss",
   "body": "The Geni tree gives Cape Town, South Africa."
+ },
+ {
+  "year": 1945,
+  "date": "1945",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "mh45",
+   "pin"
+  ],
+  "sources": [
+   "na-moss"
+  ],
+  "title": "Tilly Moss, born Broll",
+  "body": "Her estate file gives her maiden name, Broll."
  },
  {
   "year": 1947,
@@ -1547,6 +1728,21 @@
   "body": "The RamTree entries gives South Africa."
  },
  {
+  "year": 1949,
+  "date": "1949",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "jenny"
+  ],
+  "sources": [
+   "na-moss"
+  ],
+  "title": "Estate of Jane Moss, née Murmelstein",
+  "body": "Two years after her death, her estate papers were filed under both her married and maiden names."
+ },
+ {
   "year": 1950,
   "date": "1950",
   "places": [],
@@ -1560,6 +1756,38 @@
   "body": "The Geni tree supplies the date. No place is given."
  },
  {
+  "year": 1956,
+  "date": "31 Jul 1956",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "samc"
+  ],
+  "sources": [
+   "egcorn",
+   "uctbroll"
+  ],
+  "title": "Death of Samuel Cornofsky",
+  "body": "Shmuel son of Moshe was buried at Pinelands, Cape Town."
+ },
+ {
+  "year": 1956,
+  "date": "20 June 1956",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "sidc",
+   "laz"
+  ],
+  "sources": [
+   "egsid"
+  ],
+  "title": "Death of Sidney Cornofsky",
+  "body": "Sidney Cornofsky, also known as Conn and Barney, “Shmuel son of Eliezer”, dies in Cape Town aged about 35. Six weeks later Samuel Cornofsky, probably his uncle, dies too."
+ },
+ {
   "year": 1958,
   "date": "1958 and 1963",
   "places": [
@@ -1570,10 +1798,11 @@
    "miriam"
   ],
   "sources": [
-   "pinespiro"
+   "pinespiro",
+   "egspiro"
   ],
   "title": "Hyman and Miriam Spiro at Pinelands",
-  "body": "Possible graves of Chaim and Miriam, aged 79 and 70."
+  "body": "Chaim (Hyman) died on 25 August 1958 and Miriam on 29 June 1963. Their stones stand side by side. His reads “Chaim son of Shabsai the Kohen” beneath the Kohen hands."
  },
  {
   "year": 1959,
@@ -1590,6 +1819,22 @@
   ],
   "title": "Death of Rachil Rabinowitz",
   "body": "A Pinelands 1 entry for Rachel “Gilinssky”, aged 66, probably records her death."
+ },
+ {
+  "year": 1959,
+  "date": "January 1959",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "ethd"
+  ],
+  "sources": [
+   "egethel",
+   "na-corn"
+  ],
+  "title": "Death of Ethel Gawronsky",
+  "body": "Ethel, born Dermake, widow of Lazarus Cornofsky, dies in Cape Town and is buried at Pinelands as “Ethel Gawronsky (Cornofsky)”."
  },
  {
   "year": 1961,

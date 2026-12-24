@@ -1,11 +1,11 @@
 [
  {
   "question": "Does Max Spiro’s gravestone say “son of Shabsai the Kohen”?",
-  "status": "Top lookup",
-  "summary": "If David Mendel Spiro, son of Shabsai the Kohen and Minna, was Max’s brother, Max’s stone in Brandfort should give the same patronymic and may carry the Kohen hands.",
-  "next": "Find a photograph of the Brandfort stone (UCT 8114), for example through the South African Jewish cemetery projects. Also look for Max’s 1930 Orange Free State estate file and death notice, which should name his parents. His estate file is VAB MHG 22595 (1930).",
-  "refs": "UCT cemetery 8114. National Archives of South Africa (NAAIRS), Free State estates, 1930.",
-  "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx"
+  "status": "Answered",
+  "summary": "Yes. Max’s stone in Brandfort reads “Reb Mordechai son of Shabsai the Kohen”, born Lag BaOmer 5644 (13 May 1884). His brother Chaim’s stone in Cape Town carries the Kohen hands and the same patronymic, and David Mendel Spiro’s wife’s stone in London calls him “son of Shabsai the Kohen”.",
+  "next": "The remaining question is Sabse’s wife: order Max’s Free State estate file, VAB MHG 22595 (1930), and Hyman’s, KAB MOOC 6/9/24579, whose death notices should name their mother.",
+  "refs": "CHOL Brandfort cemetery table and photograph; eGGSA Pinelands photograph; Leeds Jewry Database.",
+  "url": "https://chol.website/cemeteries.htm#brandfort"
  },
  {
   "question": "What does David Mendel Spiro’s naturalisation file say?",
@@ -25,10 +25,10 @@
  },
  {
   "question": "Was Lena Goldblatt, born Spiro, one of the family?",
-  "status": "Possible",
-  "summary": "Lena Goldblatt, born Spiro, wife of Lewis Goldblatt, died in Kroonstad on 28 December 1918 aged 26 (UCT cemetery index 38833; estate file VAB MHG G1445). The Bultfontein Spiros had a son born in Kroonstad in 1910. Nothing yet connects her to Sabse’s family.",
-  "next": "Order VAB MHG G1445 and look for her gravestone in Kroonstad Old cemetery. A father’s Hebrew name on the stone would place her.",
-  "refs": "NAAIRS VAB MHG G1445. UCT 38833."
+  "status": "Rejected",
+  "summary": "Her gravestone in Kroonstad reads “Mrs Sara Leah daughter of Reb Peretz”. A Peretz Spiro, son of Mordechai, died in Cape Town in 1934 aged 73; neither he nor his sons Harry and Morris are marked as Kohanim. She probably belonged to that family, a different Spiro line from Sabse’s.",
+  "next": "Nothing further for this tree. Her estate file, VAB MHG G1445, would confirm her father.",
+  "refs": "CHOL Kroonstad cemetery photograph. eGGSA Maitland and Pinelands photographs. NAAIRS VAB MHG G1445."
  },
  {
   "question": "Who were Morris and Fanny’s fathers?",
@@ -57,7 +57,7 @@
  {
   "question": "Who was Sabse’s wife?",
   "status": "Files located",
-  "summary": "The tree calls Minnie’s father Marcus (Max) Spiro, son of Sabse. The Brandfort index matches his death date. Clara’s Brixton entry agrees too. Neither lists parents. The naturalization entry for Marcus born in 1882 remains separate. The South African archives index now shows Marcus Spiro’s 1930 estate file (VAB MHG 22595) and Hyman Spiro’s 1958 estate papers (KAB MOOC 6/9/24579).",
+  "summary": "David Mendel Spiro’s entry in the Leeds Jewry database names his parents as Shabsy and Minna, so Minna is the one name on record (possible). The gravestones of Chaim in Cape Town and Max in Brandfort name only their father, “Shabsai the Kohen”. The South African archives index shows Marcus (Max) Spiro’s 1930 estate file (VAB MHG 22595) and Hyman Spiro’s 1958 estate papers (KAB MOOC 6/9/24579). Death notices of that period usually name both parents.",
   "next": "Order the death notices in VAB MHG 22595 and KAB MOOC 6/9/24579. Three sons naming the same parents would settle her name.",
   "refs": "Geni, Chaim Spiro, son of Sabse. Family export F500020. Compare UCT records 8114 and 10272.",
   "url": "https://www.geni.com/people/Chaim-Spiro/6000000000623295038"
@@ -80,10 +80,10 @@
  },
  {
   "question": "Davis and Rosa or David and Rebecca?",
-  "status": "Competing accounts",
-  "summary": "Isaac Moss is the point of agreement. His parents are Davis and Rosa in the memoir, David Moses and Rebecca Urbach in Geni. This site shows the Geni pair with question marks and keeps the memoir names separately.",
-  "next": "Seek Isaac’s Łódź birth entry near 1868. Compare the maiden name against siblings’ records and a parental marriage. Two similar journeys do not settle the mother’s identity.",
-  "refs": "Family memoir, 2012. MyHeritage, F500011 and I500019–21.",
+  "status": "Narrowing",
+  "summary": "Isaac Moss is the point of agreement. His parents are Davis and Rosa in the memoir, David Moses and Rebecca Urbach in Geni. This site shows the Geni pair with question marks and keeps the memoir names separately. Two gravestones now help. Rebecca Moss, buried at Braamfontein in 1918 on the tree’s exact date, is “Rivka daughter of Zeev”. Isaac’s sister Esther Nyman, buried at Kimberley in 1962, is “Esther Breina daughter of David”. The father was Dovid in Hebrew under either spelling, and Rivka is a more natural match for Rebecca than for Rosa.",
+  "next": "Isaac’s own burial record in London (1934) should give his father’s Hebrew name. Seek Isaac’s Łódź birth entry near 1868 for the mother’s maiden name.",
+  "refs": "Family memoir, 2012. MyHeritage, F500011 and I500019–21. eGGSA Braamfontein photograph; Kimberley virtual cemetery record 646.",
   "url": ""
  },
  {
@@ -129,16 +129,16 @@
  {
   "question": "The four brothers of Spiro Bros.",
   "status": "Names to test",
-  "summary": "A 2009 family letter names Zelig, Chaim and Max. Geni lists them alongside David Mendel, Beile and Gita. The timeline suggests a fourth brother but cannot tell us who ran the shop. Beile’s profile gives Shapiro as another spelling.",
-  "next": "Look for the Hebrew name of the father on the stone of Max Spiro in Brandfort. Compare it with a brother’s stone. A different Sabse, born in 1911, is too young to be their father.",
-  "refs": "Geni, Sabse Spiro. UCT cemetery entries 8114 and 76877.",
+  "summary": "A 2009 family letter names Zelig, Chaim and Max. Geni lists them alongside David Mendel, Beile and Gita. The timeline suggests a fourth brother but cannot tell us who ran the shop. Beile’s profile gives Shapiro as another spelling. Max’s and Chaim’s stones both read “son of Shabsai the Kohen”, so any brother should share that patronymic. A Free State colonial file of 1903 grants a permit to an Israel David Spiro to travel from Cape Town to Edenburg (VAB CO 219, 7171/03). He may be the David Israel Spiro buried in the old East Bank Jewish cemetery in East London, who died in November 1955 aged 76 (born about 1879). His stone is too worn in the eGGSA photograph to read his father’s name. He is a name to test, not yet a brother.",
+  "next": "Get a clearer photograph or transcription of David Israel Spiro’s stone in East London: a patronymic “son of Shabsai the Kohen” would make him a brother. Max’s estate file, VAB MHG 22595, may name his surviving brothers.",
+  "refs": "Geni, Sabse Spiro. UCT cemetery entries 8114 and 76877. VAB CO 219 7171/03.",
   "url": "https://www.geni.com/people/Sabse-Spiro/6000000001276080651"
  },
  {
   "question": "Phil’s two places",
-  "status": "Location conflict",
-  "summary": "The file places Phil’s burial in Whitechapel, London. The South African index lists Phillip Moss in Cape Town’s Pinelands 1 on the exact death date, 3 January 1967. The 1929 Yearbook gives London as Phil’s origin.",
-  "next": "A burial register or gravestone with Tilly’s name could distinguish birthplace from burial place. The archive leaves the burial field open until the conflict is settled.",
+  "status": "Resolved",
+  "summary": "Phil and Tilly share a gravestone at Pinelands, Cape Town. Phil’s reads “Pinchas son of Yitzchak”, died 3 January 1967. Whitechapel was probably his birthplace.",
+  "next": "None needed.",
   "refs": "UCT, cemetery IDs 24392 and 21220. SA General 2364.",
   "url": "https://www.jewishroots.uct.ac.za/SAGeneral.aspx"
  },
@@ -149,5 +149,11 @@
   "next": "Look for Salomon with Rachil, Izaak born 14 May 1920, near the Green Bridge over the Neris. Check the original household, including departures and relationships.",
   "refs": "LitvakSIG, Vilnius Household Registers, 1919–1940, public batch previews 1–30, batch 17 rows 931, 1284, 2246 and 2305. The preview is incomplete.",
   "url": "https://www.litvaksig.org/research/special-projects/vilnius-household-registers"
+ },
+ {
+  "question": "Who were Tilly Moss’s parents?",
+  "status": "Father found",
+  "summary": "Her estate file names her Tilly Moss, née Broll, and her gravestone calls her “Tzila daughter of Reb Yaakov”. Issie Broll, “Yisrael son of Yaakov”, was probably her brother. A Jacob Broll’s estate account was filed in Cape Town in 1923.",
+  "next": "Order KAB MOOC 13/1/4691 (547) and KAB MOOC 6/9/12261 (1576/45) to confirm her father and find her mother."
  }
 ]
