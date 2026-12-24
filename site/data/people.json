@@ -282,6 +282,10 @@
    [
     "Marriage",
     "Isaac Moss · 1888"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town (cemetery index 22428)"
    ]
   ],
   "sources": [
@@ -290,7 +294,8 @@
    "tree",
    "phil",
    "moses",
-   "na-moss"
+   "na-moss",
+   "uctcem"
   ],
   "origin": "I500022 · Geni 23331520",
   "tentative": true,
@@ -432,6 +437,10 @@
    [
     "Marriage",
     "Rachil Rabinowitz · 1919"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town (probable; cemetery index 22267)"
    ]
   ],
   "sources": [
@@ -443,7 +452,8 @@
    "dates",
    "sven",
    "na-gil",
-   "eggil"
+   "eggil",
+   "uctcem"
   ],
   "origin": "I500013 · RamTree 7001780",
   "status": "Deceased"
@@ -1834,6 +1844,10 @@
    [
     "Hebrew name",
     "Tzila bat Yaakov (gravestone)"
+   ],
+   [
+    "Burial",
+    "Pinelands Jewish Cemetery No. 1, Cape Town (gravestone; cemetery index 21220)"
    ]
   ],
   "sources": [
@@ -1843,7 +1857,8 @@
    "na-moss",
    "uctbroll",
    "egmoss",
-   "pkseduva"
+   "pkseduva",
+   "uctcem"
   ],
   "origin": "I500045 · Geni 54998865",
   "status": "Deceased"
@@ -2284,7 +2299,7 @@
   "partners": [],
   "related": [],
   "story": "Henry appears in the family tree as a son of Jack Moss and Fanny Moss.",
-  "notes": "",
+  "notes": "The Rootsbank cemetery index has a David Henry Moss, born 1911, died 26 August 1979, buried at West Park; this is probably him with his names reversed.",
   "facts": [
    [
     "Birth",
@@ -2292,12 +2307,17 @@
    ],
    [
     "Death",
-    "Aug 1979 · Johannesburg, South Africa"
+    "26 Aug 1979 · Johannesburg, South Africa"
+   ],
+   [
+    "Burial",
+    "West Park Cemetery, Johannesburg (index entry as David Henry Moss, 55682)"
    ]
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "uctcem"
   ],
   "origin": "I500060 · Geni 5162765",
   "status": "Deceased"
@@ -3150,10 +3170,15 @@
    [
     "Death",
     "1999 · Johannesburg"
+   ],
+   [
+    "Burial",
+    "West Park Cemetery, Johannesburg (cemetery index 53813)"
    ]
   ],
   "sources": [
-   "roode"
+   "roode",
+   "uctcem"
   ],
   "origin": "",
   "status": "Deceased"

@@ -801,14 +801,14 @@
  "uctcem": {
   "title": "Moss burials in the Rootsbank cemetery index",
   "kind": "Cemetery index",
-  "when": "1915–1945",
+  "when": "1915–1999",
   "evidence": "index",
   "images": [],
   "url": "https://www.jewishroots.uct.ac.za/Cemeteries.aspx",
   "linkTitle": "Search the cemetery index",
   "credit": "South African Jewish Rootsbank, Kaplan Centre, University of Cape Town, cemetery index. Searched 23 December 2026.",
-  "desc": "Entry 93338: Moss, Joseph, born 1876, died 10/12/1945, age 69, Johannesburg, West Park. Entry 3712: Moss, Rebecca, born 1841, died 1918/07/10, age 77, Braamfontein.",
-  "reading": "Joseph’s death date matches the family file, but the index gives his age as 69, which implies birth around 1876, not 1878. The entry places his burial in West Park. Rebecca’s entry matches her gravestone. Other Moss entries in Johannesburg (an Isaac who died in 1920 aged 40, a David who died in 1926 aged 67) do not fit this family’s dates.",
+  "desc": "Entry 93338: Moss, Joseph, born 1876, died 10/12/1945, age 69, Johannesburg, West Park. Entry 3712: Moss, Rebecca, born 1841, died 1918/07/10, age 77, Braamfontein. Entry 22428: MOSS, Jane, died 1947-09-17, age 77, Pinelands 1. Entry 21220: MOSS, Tilly, died 1945-08-29, age 49, Pinelands 1. Entry 22267: GILINSKY, Solomon, died 1949-03-11, age 56, Pinelands 1. Entry 55682: Moss, David Henry, born 1911, died 26/08/1979, age 68, West Park. Entry 53813: Spiro, Gladys Kate, born 1911, died 27/09/1999, age 88, West Park.",
+  "reading": "Joseph’s death date matches the family file, but the index gives his age as 69, which implies birth around 1876, not 1878. The entry places his burial in West Park. Rebecca’s entry matches her gravestone. Other Moss entries in Johannesburg (an Isaac who died in 1920 aged 40, a David who died in 1926 aged 67) do not fit this family’s dates. The West Park entry for David Henry Moss, born 1911, is probably Henry David Moss of the family file, with his two names reversed; it gives the day of death, 26 August 1979.",
   "label": "Reading notes"
  },
  "cholost": {
