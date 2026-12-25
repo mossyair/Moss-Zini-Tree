@@ -943,5 +943,44 @@
   "desc": "1. Davis Moses (MOSS), born 1846, Łódź, Poland; spouse Rosa ?, born 1848, died 1918. Children: Leah (married ? Levine); Sarah (married ? Cohen); Esther (married ? Neiman); Jacob (Jack), 1873–1948, Johannesburg, married Fanny Marks, 1886–1965; Isaac, born 1868 “Loge” (Łódź), died 1934, married Janie Yente Mamonstein, born 1872 Warsaw, died 1947; Joseph, 1878–1945, married Rachel Pactor, 1879–1937, married 1909; Annie, born 1880, Poland, died 1965, married Lazarus Nathan, 1870–1932.",
   "reading": "The same compilation as the box chart of the same date, but the register agrees with the MyHeritage export where the box chart differs (Jack 1873–1948; Fanny Marks, 1886–1965), so the export was probably built from this register and the two are not independent. It gives Fanny’s maiden name as Marks, in line with the 1910 Germiston marriage, and Isaac’s wife as Janie Yente “Mamonstein”, against “Murmelstein” in the export. Some entries are plainly mistyped, such as Tillie Broll’s birth as 1922.",
   "label": "Davis Moses (MOSS) register, 2000"
+ },
+ "philshop": {
+  "title": "The window of Phil Moss & Co.",
+  "kind": "Photograph (postcard-size print)",
+  "when": "Undated, probably 1920s–1930s",
+  "evidence": "Original photograph, inspected as a photo of the print",
+  "credit": "Family collection; photographed by the family and reproduced here with their permission.",
+  "images": [
+   "philshop"
+  ],
+  "desc": "A sepia photograph of a shop window under an arched fascia. The glass is lettered “[Ta]ilors & Outfitters” and, in script, “Phil Moss & Co.”; a sign along the foot of the window reads “P. Moss & Co., Tailors”. The display holds suit lengths, price cards and a showcard reading “It’s all in the cut”.",
+  "reading": "The firm name, and the trade of tailor recorded for Phil in the family file, identify this as Phil (Pinchas) Moss’s shop. The photograph does not show the street or date; later paperwork places the business in Plein Street, Cape Town.",
+  "label": "Shop window photograph"
+ },
+ "philad": {
+  "title": "“If you really want comfort”: a Phil Moss advertisement",
+  "kind": "Newspaper advertisement (cutting)",
+  "when": "Second World War, 1939–1945",
+  "evidence": "Original newspaper cutting, inspected as a photo",
+  "credit": "Family collection; photographed by the family and reproduced here with their permission.",
+  "images": [
+   "philad"
+  ],
+  "desc": "“Simpson Suits, smarter than ever! Smart medium & lightweight worsted suits, smartly cut, over 100 sizes, from £7/7/-.” Sports shirts from 7/6; Daks trousers and shorts. “Phil Moss, sole agents for Simpson clothes, 44 Plein Street, Cape Town.” Along the foot: “You can fight with your money – buy War Bonds.”",
+  "reading": "The War Bonds line dates the cutting to the Second World War. The newspaper is not named on the cutting. The address, 44 Plein Street, differs from the 46 Plein Street on the shop receipt, so the shop either moved along the street or used both numbers.",
+  "label": "Wartime advertisement"
+ },
+ "philbill": {
+  "title": "A Phil Moss receipt",
+  "kind": "Shop receipt",
+  "when": "Undated, probably 1930s–1940s",
+  "evidence": "Original document, inspected as a photo",
+  "credit": "Family collection; photographed by the family and reproduced here with their permission.",
+  "images": [
+   "philbill"
+  ],
+  "desc": "Printed heading: “Phil Moss, Men’s Wear Specialists. Agents for Arrow Collars, B.V.D. Underwear. Sole agents for ‘Filmo’ Clothing. Agents for Stetson, Borsalino and Battersby Hats. 46 Plein St.”, followed by a second address struck through in ink, “Phone 2830, Cape Town”. Receipt no. 00736. Handwritten items include collars; stamped “Thank you – Phil Moss”. Footer: “Smart men wear ‘Filmo’ clothes.”",
+  "reading": "The handwritten date cannot be read with confidence. The struck-through second address suggests that a branch had closed by the time this pad was used.",
+  "label": "Shop receipt"
  }
 }
