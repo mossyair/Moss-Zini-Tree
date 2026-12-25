@@ -19,7 +19,7 @@
    "mh23"
   ],
   "related": [],
-  "story": "Dave was the youngest of five. He left school to work as a porter and learned tailoring at sixteen. At twenty-four he went to South Africa to recover from tuberculosis. His brother’s menswear shop was where he met Minnie.",
+  "story": "Dave was the youngest of five. He left school to work as a porter and learned tailoring at sixteen. At twenty-four he went to South Africa to recover from tuberculosis. His brother’s menswear shop was where he met Minnie. In Cape Town he worked alongside his brother Phil in the family tailoring shop in Plein Street.",
   "notes": "The export gives his name as David (Davis) Moss, born Moses. His two family groups list Minnie and Ethel separately. No date for his marriage to Ethel is supplied. Davis Moses, Shoreditch, September quarter 1910, 1c 9 is a possible birth registration. In 2000, aged 88 and living in Israel, he supplied the stories of his grandmother Rosa and of his father Isaac for the family history. The 2000 register gives his birth as 1910 in the East End of London, and his marriage to Minnie Spiro as 1942. In his own family-history drafts (c. 1999, written in Herzliya) he says he was registered at birth as “Davis Moses”, which needed a lawyer’s certificate when he applied for his first South African passport in 1950. He also recalls a winter trip north with his first wife, while “the old firm of Phil Moss Pty Ltd” was still trading, to visit Aunt Esther in Kimberley. In his 1997 letter he says he left England for South Africa in 1932 “seeking for gold and diamonds”, that he and Minnie visited the new State of Israel in 1950 and did a job for the SA Federation, and that they lived in Oranjezicht while he worked at the Plein Street shop. Later he worked for a distributor of R.H. Jones and Silver Leaf canned products.",
   "facts": [
    [
@@ -45,6 +45,10 @@
    [
     "Residence",
     "Oranjezicht, Cape Town (1997 letter)"
+   ],
+   [
+    "Occupation",
+    "Worked with his brother Phil in Phil Moss’s tailoring and menswear shop, Plein Street, Cape Town"
    ]
   ],
   "sources": [
@@ -56,7 +60,8 @@
    "mossletter",
    "mossreg",
    "davmem",
-   "davlet"
+   "davlet",
+   "famnote"
   ],
   "origin": "I500007 · Addleman 2500143",
   "status": "Deceased"
@@ -691,8 +696,10 @@
   "partners": [
    "mh45"
   ],
-  "related": [],
-  "story": "David’s eldest brother served in southern Africa during the First World War, settled in Cape Town and opened a menswear shop. The family still has a photograph of the shop window of Phil Moss & Co., “Tailors & Outfitters”, along with a receipt and a wartime newspaper advertisement for his Plein Street business.",
+  "related": [
+   "dave"
+  ],
+  "story": "David’s eldest brother served in southern Africa during the First World War, settled in Cape Town and opened a menswear shop. The family still has a photograph of the shop window of Phil Moss & Co., “Tailors & Outfitters”, along with a receipt and a wartime newspaper advertisement for his Plein Street business. His youngest brother Dave worked with him in the shop.",
   "notes": "Probably Phil (Pinkus) Moss. In the 1929 Yearbook, Phil’s wife is Tilly and his town is Cape Town. The cemetery dates for both match the tree. The file’s burial field says Whitechapel. The Cape Town cemetery listing makes the place uncertain. Check Pinkus Moses, Whitechapel, June quarter 1891, 1c 323. His gravestone at Pinelands, shared with Tilly, reads “Reb Pinchas son of Yitzchak”, died 22 Tevet 5727 (3 January 1967), aged 75. That confirms him as Isaac’s son and places his burial in Cape Town; the Whitechapel entry in the file is probably his birthplace. He married again after Tilly’s death. On 11 November 1939 he met his young cousin Raymond Moss off the Winchester Castle in Cape Town; in 1946 he visited London and met his cousins outside Simpson’s in the Strand (2000 family history). The 2000 register calls him Phillip (Pinkus) Moss, born 1891 in London, died in Cape Town, and mentions a second wife. His brother David wrote in 1997 that Phil was the survivor of twins, born 1891 with the surname Moses, and that he served in the First World War with Botha in German South West Africa; he was shot in the shoulder in the last attack on Fort Namutoni, which ended his soldiering.",
   "facts": [
    [
@@ -733,7 +740,8 @@
    "philad",
    "philbill",
    "davmem",
-   "davlet"
+   "davlet",
+   "famnote"
   ],
   "origin": "I500027 · Geni 54566008",
   "tentative": true,
