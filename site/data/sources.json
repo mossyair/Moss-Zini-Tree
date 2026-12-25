@@ -932,5 +932,16 @@
   "label": "FreeBMD Moss–Pactor",
   "url": "https://www.freebmd.org.uk/cgi/search.pl",
   "linkTitle": "FreeBMD search"
+ },
+ "mossreg": {
+  "title": "Descendants of Davis Moses (MOSS): register report",
+  "kind": "Family register (compiled descendant report)",
+  "when": "9 October 2000",
+  "evidence": "Compiled genealogy report (a contributed tree, not an original record), four printed pages. Photographed pages inspected.",
+  "credit": "Printed four-page descendant register dated 9 October 2000, compiled by a descendant of Annie Moss and circulated to relatives for corrections. Private family papers. Living relatives, the compiler’s name and contact details are not shown on this site.",
+  "images": [],
+  "desc": "1. Davis Moses (MOSS), born 1846, Łódź, Poland; spouse Rosa ?, born 1848, died 1918. Children: Leah (married ? Levine); Sarah (married ? Cohen); Esther (married ? Neiman); Jacob (Jack), 1873–1948, Johannesburg, married Fanny Marks, 1886–1965; Isaac, born 1868 “Loge” (Łódź), died 1934, married Janie Yente Mamonstein, born 1872 Warsaw, died 1947; Joseph, 1878–1945, married Rachel Pactor, 1879–1937, married 1909; Annie, born 1880, Poland, died 1965, married Lazarus Nathan, 1870–1932.",
+  "reading": "The same compilation as the box chart of the same date, but the register agrees with the MyHeritage export where the box chart differs (Jack 1873–1948; Fanny Marks, 1886–1965), so the export was probably built from this register and the two are not independent. It gives Fanny’s maiden name as Marks, in line with the 1910 Germiston marriage, and Isaac’s wife as Janie Yente “Mamonstein”, against “Murmelstein” in the export. Some entries are plainly mistyped, such as Tillie Broll’s birth as 1922.",
+  "label": "Davis Moses (MOSS) register, 2000"
  }
 }

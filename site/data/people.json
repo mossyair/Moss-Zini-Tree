@@ -20,7 +20,7 @@
   ],
   "related": [],
   "story": "Dave was the youngest of five. He left school to work as a porter and learned tailoring at sixteen. At twenty-four he went to South Africa to recover from tuberculosis. His brother’s menswear shop was where he met Minnie.",
-  "notes": "The export gives his name as David (Davis) Moss, born Moses. His two family groups list Minnie and Ethel separately. No date for his marriage to Ethel is supplied. Davis Moses, Shoreditch, September quarter 1910, 1c 9 is a possible birth registration. In 2000, aged 88 and living in Israel, he supplied the stories of his grandmother Rosa and of his father Isaac for the family history.",
+  "notes": "The export gives his name as David (Davis) Moss, born Moses. His two family groups list Minnie and Ethel separately. No date for his marriage to Ethel is supplied. Davis Moses, Shoreditch, September quarter 1910, 1c 9 is a possible birth registration. In 2000, aged 88 and living in Israel, he supplied the stories of his grandmother Rosa and of his father Isaac for the family history. The 2000 register gives his birth as 1910 in the East End of London, and his marriage to Minnie Spiro as 1942.",
   "facts": [
    [
     "Birth",
@@ -29,6 +29,10 @@
    [
     "Death",
     "23 Feb 2002 · Herzliya, Israel"
+   ],
+   [
+    "Marriage",
+    "Chesna Minna (Minnie) Spiro · 1942"
    ]
   ],
   "sources": [
@@ -37,7 +41,8 @@
    "tree",
    "ethel",
    "moses",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500007 · Addleman 2500143",
   "status": "Deceased"
@@ -63,7 +68,7 @@
   ],
   "related": [],
   "story": "After losing her parents, Minnie grew up with her brother Sidney and sister Molly in the home of their uncle Chaim and his wife Miriam. In 1937 she hoped to leave for the land of Israel, but Chaim feared for her safety and she stayed. She worked as a cashier in a Cape Town menswear shop, where she met Dave Moss.",
-  "notes": "Marcus’s Geni timeline gives 4 October 1919 in Bloemfontein. A family memoir gives 1920 and the MyHeritage export gives 1921. The year is unresolved. Her given names Chesna Mina may honour a grandmother named Minna (see Sabse Spiro). A 2021 history of the Brandfort community says a Brandfort couple “took Minnie Spiro in”, which differs from the memoir; both may be true at different times.",
+  "notes": "Marcus’s Geni timeline gives 4 October 1919 in Bloemfontein. A family memoir gives 1920 and the MyHeritage export gives 1921. The year is unresolved. Her given names Chesna Mina may honour a grandmother named Minna (see Sabse Spiro). A 2021 history of the Brandfort community says a Brandfort couple “took Minnie Spiro in”, which differs from the memoir; both may be true at different times. The 2000 register gives a fourth birth year, 1918, in Bloemfontein, with her marriage in 1942 and death in 1973.",
   "facts": [
    [
     "Birth",
@@ -72,6 +77,10 @@
    [
     "Death",
     "1973"
+   ],
+   [
+    "Marriage",
+    "David Moss · 1942"
    ]
   ],
   "sources": [
@@ -81,7 +90,8 @@
    "sabb",
    "store",
    "gen",
-   "brandbook"
+   "brandbook",
+   "mossreg"
   ],
   "origin": "I500006",
   "status": "Deceased"
@@ -253,7 +263,8 @@
    "moses",
    "fbmd",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500019 · Geni 21453085",
   "status": "Deceased"
@@ -267,7 +278,9 @@
    "Jenny",
    "Jane Moss",
    "גייני",
-   "Big Janey"
+   "Big Janey",
+   "Janie Yente Mamonstein",
+   "Yente"
   ],
   "dates": "1872?–1947",
   "parents": [],
@@ -276,7 +289,7 @@
   ],
   "related": [],
   "story": "The family memoir calls her Jenny. In the tree, Janie Yente Murmelstein and Isaac Moss raised Phil (Pinchas), Esther, Ben, Joseph and David. The youngest, Dave, became a tailor and married Minnie Spiro.",
-  "notes": "The match is now supported by her estate file. The Cape Town burial index lists Jane Moss, age 77, on the tree’s exact death date, which suggests a birth around 1870. The tree gives 1872. The Cape Town archives index lists the estate papers of “Moss, Jane. Nee Murmelstein” (KAB MOOC 6/9/15701, 1949), which joins the Cape Town Jane Moss to her maiden name. The family knew her affectionately as “Big Janey”, according to the 2000 family history.",
+  "notes": "The match is now supported by her estate file. The Cape Town burial index lists Jane Moss, age 77, on the tree’s exact death date, which suggests a birth around 1870. The tree gives 1872. The Cape Town archives index lists the estate papers of “Moss, Jane. Nee Murmelstein” (KAB MOOC 6/9/15701, 1949), which joins the Cape Town Jane Moss to her maiden name. The family knew her affectionately as “Big Janey”, according to the 2000 family history. The 2000 register calls her Janie Yente Mamonstein, born 1872 in Warsaw, died 1947; the export has Murmelstein. Her maiden name needs a record.",
   "facts": [
    [
     "Birth",
@@ -293,6 +306,10 @@
    [
     "Burial",
     "Pinelands Jewish Cemetery No. 1, Cape Town (cemetery index 22428)"
+   ],
+   [
+    "Birthplace",
+    "Warsaw, Poland (2000 register)"
    ]
   ],
   "sources": [
@@ -303,7 +320,8 @@
    "moses",
    "na-moss",
    "uctcem",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500022 · Geni 23331520",
   "tentative": true,
@@ -652,7 +670,7 @@
   ],
   "related": [],
   "story": "David’s eldest brother served in southern Africa during the First World War, settled in Cape Town and opened a menswear shop.",
-  "notes": "Probably Phil (Pinkus) Moss. In the 1929 Yearbook, Phil’s wife is Tilly and his town is Cape Town. The cemetery dates for both match the tree. The file’s burial field says Whitechapel. The Cape Town cemetery listing makes the place uncertain. Check Pinkus Moses, Whitechapel, June quarter 1891, 1c 323. His gravestone at Pinelands, shared with Tilly, reads “Reb Pinchas son of Yitzchak”, died 22 Tevet 5727 (3 January 1967), aged 75. That confirms him as Isaac’s son and places his burial in Cape Town; the Whitechapel entry in the file is probably his birthplace. He married again after Tilly’s death. On 11 November 1939 he met his young cousin Raymond Moss off the Winchester Castle in Cape Town; in 1946 he visited London and met his cousins outside Simpson’s in the Strand (2000 family history).",
+  "notes": "Probably Phil (Pinkus) Moss. In the 1929 Yearbook, Phil’s wife is Tilly and his town is Cape Town. The cemetery dates for both match the tree. The file’s burial field says Whitechapel. The Cape Town cemetery listing makes the place uncertain. Check Pinkus Moses, Whitechapel, June quarter 1891, 1c 323. His gravestone at Pinelands, shared with Tilly, reads “Reb Pinchas son of Yitzchak”, died 22 Tevet 5727 (3 January 1967), aged 75. That confirms him as Isaac’s son and places his burial in Cape Town; the Whitechapel entry in the file is probably his birthplace. He married again after Tilly’s death. On 11 November 1939 he met his young cousin Raymond Moss off the Winchester Castle in Cape Town; in 1946 he visited London and met his cousins outside Simpson’s in the Strand (2000 family history). The 2000 register calls him Phillip (Pinkus) Moss, born 1891 in London, died in Cape Town, and mentions a second wife.",
   "facts": [
    [
     "Birth",
@@ -682,7 +700,8 @@
    "phil",
    "moses",
    "egmoss",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500027 · Geni 54566008",
   "tentative": true,
@@ -1082,7 +1101,7 @@
   ],
   "related": [],
   "story": "David appears in the family tree as the father of Isaac Moss, Annie Nathan, Jack Moss, Leah Levin, Esther Nyman, Sarah Moss and Joseph Moss. According to the family account, Davis traveled with Rosa and the children as far as London. When he heard her plan to go to Johannesburg, he went to New York.",
-  "notes": "The family memoir calls him Davis; the MyHeritage export calls him David Moses, born 1846 in Łódź. The 2000 family chart, “Descendants of Davis Moses (Moss)”, joins the two: Davis, born 1846, married to Rosa. His son Joseph’s 1909 marriage certificate, as quoted in the 2000 family history, names the father as Davis, and his daughter Esther’s gravestone at Kimberley calls her “daughter of Reb David”. Davis and David are taken here as one man, Dovid in Hebrew (probable). The family history says the family reached England before 1900, that Davis disliked England and went to the United States, and that his eldest daughter Annie was sent to bring him back, without success. The export gives his death as 1918 in New York; the chart leaves it unknown.",
+  "notes": "The family memoir calls him Davis; the MyHeritage export calls him David Moses, born 1846 in Łódź. The 2000 family chart, “Descendants of Davis Moses (Moss)”, joins the two: Davis, born 1846, married to Rosa. His son Joseph’s 1909 marriage certificate, as quoted in the 2000 family history, names the father as Davis, and his daughter Esther’s gravestone at Kimberley calls her “daughter of Reb David”. Davis and David are taken here as one man, Dovid in Hebrew (probable). The family history says the family reached England before 1900, that Davis disliked England and went to the United States, and that his eldest daughter Annie was sent to bring him back, without success. The export gives his death as 1918 in New York; the chart leaves it unknown. The 2000 register gives his birth as 1846 in Łódź.",
   "facts": [
    [
     "Birth",
@@ -1099,7 +1118,8 @@
    "memo",
    "egkim",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500020 · Geni 23333488",
   "tentative": true,
@@ -1125,7 +1145,7 @@
   ],
   "related": [],
   "story": "Rebecca appears in the family tree as the mother of Isaac Moss, Annie Nathan, Jack Moss, Leah Levin, Esther Nyman, Sarah Moss and Joseph Moss. Rosa led the journey from Łódź via Hamburg to London. She found work for two sons before continuing to South Africa. In Kimberley she cooked in a tin shed for diamond buyers from the East End of London, men who still liked good Jewish food.",
-  "notes": "Tree account. The family memoir calls Isaac’s mother Rosa. The UCT index lists Rebecca Moss, born 1841, died 10 July 1918 aged 77, at Braamfontein, Johannesburg (ID 3712). The day and birth year match this profile, and the memoir says Isaac’s mother went on to South Africa, so Rosa and Rebecca may be one woman. Her gravestone at Braamfontein reads “Mrs Rivka daughter of Reb Zeev”, died Rosh Chodesh Av 5678 (10 July 1918) aged 77, mourned by sons, daughters, grandchildren and great-grandchildren. It names her father but not her husband. The 2000 family chart calls her Rosa, born 1848, died 1918, the year of Rebecca Moss’s Braamfontein burial (10 July 1918). The family history says Rosa took the younger children to South Africa, lived for a time in Kimberley with her daughter Esther, cooking for the early diamond buyers in a tin shed, and then moved to Johannesburg to live with her daughter Annie. Rosa and Rebecca (Rivka) are taken here as one woman (probable).",
+  "notes": "Tree account. The family memoir calls Isaac’s mother Rosa. The UCT index lists Rebecca Moss, born 1841, died 10 July 1918 aged 77, at Braamfontein, Johannesburg (ID 3712). The day and birth year match this profile, and the memoir says Isaac’s mother went on to South Africa, so Rosa and Rebecca may be one woman. Her gravestone at Braamfontein reads “Mrs Rivka daughter of Reb Zeev”, died Rosh Chodesh Av 5678 (10 July 1918) aged 77, mourned by sons, daughters, grandchildren and great-grandchildren. It names her father but not her husband. The 2000 family chart calls her Rosa, born 1848, died 1918, the year of Rebecca Moss’s Braamfontein burial (10 July 1918). The family history says Rosa took the younger children to South Africa, lived for a time in Kimberley with her daughter Esther, cooking for the early diamond buyers in a tin shed, and then moved to Johannesburg to live with her daughter Annie. Rosa and Rebecca (Rivka) are taken here as one woman (probable). The 2000 register gives no surname for Rosa (“Rosa ?”), so Urbach rests on the export alone.",
   "facts": [
    [
     "Birth",
@@ -1152,7 +1172,8 @@
    "egreb",
    "uctcem",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500021 · Geni 23333596",
   "tentative": true,
@@ -1176,7 +1197,7 @@
   ],
   "related": [],
   "story": "Ethel was a daughter of Ruben and Rosie Kuper. The export links her to Jack Wolf Gonski and their daughter Linda, and separately to Dave Moss. One group photograph survives with her entry.",
-  "notes": "The dates of the two marriages and the names of the people in the photograph are missing.",
+  "notes": "The dates of the two marriages and the names of the people in the photograph are missing. The 2000 register gives 1918–1991 as Ethel Gonsky.",
   "facts": [
    [
     "Birth",
@@ -1195,7 +1216,8 @@
    "tree",
    "gen",
    "ethel",
-   "add"
+   "add",
+   "mossreg"
   ],
   "origin": "I500023 · Geni 24861158",
   "status": "Deceased"
@@ -1231,7 +1253,8 @@
   "sources": [
    "tree",
    "gen",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500024 · Geni 23331601",
   "status": "Deceased"
@@ -1266,7 +1289,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500025 · Geni 23331704",
   "status": "Deceased"
@@ -1297,12 +1321,17 @@
    [
     "Death",
     "1985"
+   ],
+   [
+    "Marriage",
+    "Israel Shapin (Shapinsky) · 1913"
    ]
   ],
   "sources": [
    "tree",
    "gen",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500026 · Geni 23332001",
   "status": "Deceased"
@@ -1354,7 +1383,8 @@
    "tree",
    "gen",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500030 · Geni 3032456",
   "status": "Deceased"
@@ -1374,7 +1404,7 @@
   ],
   "related": [],
   "story": "Jack appears in the family tree as a son of David Moses and Rebecca Urbach. The next generation includes William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617. A Johannesburg estate file for Jacob Moss, 1948 (TAB MHG 30/49), probably belongs to him. The Germiston Jewish marriage register lists Jacob Moss marrying a bride surnamed Marks on 5 January 1910. His sons were born in 1911 and 1912, one of them in Germiston, so this is probably his marriage to Fanny. The 2000 chart gives 1872–1947. His daughter Doreen said he was taken to South Africa at about twelve and married Fanny there. All his sons were professional musicians, according to his nephew Raymond.",
+  "notes": "The West Park index gives 18 December 1948 for a Jack Moss aged zero. The date alone cannot identify this adult. Check plot F 617. A Johannesburg estate file for Jacob Moss, 1948 (TAB MHG 30/49), probably belongs to him. The Germiston Jewish marriage register lists Jacob Moss marrying a bride surnamed Marks on 5 January 1910. His sons were born in 1911 and 1912, one of them in Germiston, so this is probably his marriage to Fanny. The 2000 chart gives 1872–1947. His daughter Doreen said he was taken to South Africa at about twelve and married Fanny there. All his sons were professional musicians, according to his nephew Raymond. The 2000 register gives 1873–1948, Johannesburg, agreeing with the export; the box chart of the same date gives 1872–1947.",
   "facts": [
    [
     "Birth",
@@ -1403,7 +1433,8 @@
    "na-moss",
    "uctmarr",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500031 · Geni 30408945",
   "status": "Deceased"
@@ -1440,7 +1471,8 @@
    "tree",
    "gen",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500032 · Geni 33306473",
   "status": "Deceased"
@@ -1460,7 +1492,7 @@
   "partners": [],
   "related": [],
   "story": "Esther appears in the family tree as a daughter of David Moses and Rebecca Urbach.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 37864. Her gravestone at Kimberley reads “Esther Breina daughter of Reb David”, died 2 Iyar 5722 (6 May 1962), aged 86. Her mother Rosa lived with her in Kimberley for a time, and in later years her daughter Sadie showed her cousin David Moss around the Big Hole.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 37864. Her gravestone at Kimberley reads “Esther Breina daughter of Reb David”, died 2 Iyar 5722 (6 May 1962), aged 86. Her mother Rosa lived with her in Kimberley for a time, and in later years her daughter Sadie showed her cousin David Moss around the Big Hole. The 2000 register spells her married name Neiman.",
   "facts": [
    [
     "Birth",
@@ -1485,7 +1517,8 @@
    "extended",
    "egkim",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500033 · Geni 52879970",
   "status": "Deceased"
@@ -1508,7 +1541,8 @@
   "sources": [
    "tree",
    "gen",
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "origin": "I500034 · Geni 52880325",
   "status": "Presumed deceased: Daughter of David Moses (born 1846) and Rebecca Urbach (born 1841).",
@@ -1572,7 +1606,8 @@
    "uctcem",
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "origin": "I500035 · Geni 52880473",
   "status": "Deceased"
@@ -1790,7 +1825,8 @@
   "family": "moss",
   "aka": [
    "Israel Shapin",
-   "Jack Shapinsky"
+   "Jack Shapinsky",
+   "Israel Shapinsky"
   ],
   "dates": "1889–1972",
   "parents": [],
@@ -1799,7 +1835,7 @@
   ],
   "related": [],
   "story": "Jack appears in the family tree as the father of Mari Brown and Betty Shapin.",
-  "notes": "",
+  "notes": "The 2000 register calls him Israel Shapin (Shapinsky), married to Esther Moss in 1913.",
   "facts": [
    [
     "Birth",
@@ -1816,7 +1852,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500042 · Geni 23332031",
   "status": "Deceased"
@@ -1825,7 +1862,10 @@
   "name": "Mari Brown",
   "sex": "F",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Marly Shapin",
+   "Mari Shapin"
+  ],
   "dates": "1916–1979",
   "parents": [
    "mh42",
@@ -1847,7 +1887,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500043 · Geni 5475456",
   "status": "Deceased"
@@ -1869,7 +1910,7 @@
   ],
   "related": [],
   "story": "Tilly appears in the family tree as the mother of Beryl Hanna Moss.",
-  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked. The Cape Town archives also hold a 1923 distribution account for Jacob Broll and the 1955 estate of Rebecca Klevansky, née Broll; a Moss and Broll property subdivision in Sea Point is filed in 1951. Any of these may be her family. Her gravestone reads “Tzila daughter of Reb Yaakov”, died 21 Elul 5705, “in her 49th year”. Her father was therefore Yaakov (Jacob) Broll, probably the Jacob Broll whose estate account was filed in Cape Town in 1923. Issie Broll (died 1965), whose stone reads “Yisrael son of Yaakov”, was probably her brother. Her birthplace “Schadowa” is probably Šeduva, called Szadów in Polish and Shadeve in Yiddish, the town where Golda Kuper was born. If so, two women of this family came from the same small town.",
+  "notes": "Her 1945 estate file in Cape Town calls her “Moss, Tilly. Nee Broll” (KAB MOOC 6/9/12261). Issy Broll (died 1965 aged 67) and Fanny Broll (1862–1937) are possible relatives, not yet linked. The Cape Town archives also hold a 1923 distribution account for Jacob Broll and the 1955 estate of Rebecca Klevansky, née Broll; a Moss and Broll property subdivision in Sea Point is filed in 1951. Any of these may be her family. Her gravestone reads “Tzila daughter of Reb Yaakov”, died 21 Elul 5705, “in her 49th year”. Her father was therefore Yaakov (Jacob) Broll, probably the Jacob Broll whose estate account was filed in Cape Town in 1923. Issie Broll (died 1965), whose stone reads “Yisrael son of Yaakov”, was probably her brother. Her birthplace “Schadowa” is probably Šeduva, called Szadów in Polish and Shadeve in Yiddish, the town where Golda Kuper was born. If so, two women of this family came from the same small town. The 2000 register mistypes her birth as 1922 and gives her death as 1947; her gravestone and the cemetery index give 29 August 1945.",
   "facts": [
    [
     "Birth",
@@ -1896,7 +1937,8 @@
    "uctbroll",
    "egmoss",
    "pkseduva",
-   "uctcem"
+   "uctcem",
+   "mossreg"
   ],
   "origin": "I500045 · Geni 54998865",
   "status": "Deceased"
@@ -2059,7 +2101,8 @@
    "tree",
    "gen",
    "extended",
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "origin": "I500052 · Geni 3032430",
   "status": "Deceased"
@@ -2074,10 +2117,12 @@
    "mh52",
    "mh30"
   ],
-  "partners": [],
+  "partners": [
+   "lbeina"
+  ],
   "related": [],
   "story": "David appears in the family tree as a son of Eliezer Haim Nathan and Annie Nathan.",
-  "notes": "A separate marriage note in the export names Lily (Lena) Nathan (born Beinashowitz) · 17 Oct 1937. South African Jewish Rootsbank, cemetery entry 84083, with birth year 1910.",
+  "notes": "A separate marriage note in the export names Lily (Lena) Nathan (born Beinashowitz) · 17 Oct 1937. South African Jewish Rootsbank, cemetery entry 84083, with birth year 1910. The 2000 register names his wife as Lily Beinashewitz, born 1910.",
   "facts": [
    [
     "Birth",
@@ -2099,7 +2144,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "mossreg"
   ],
   "origin": "I500053 · Geni 3027109",
   "status": "Deceased"
@@ -2109,7 +2155,7 @@
   "sex": "M",
   "family": "moss",
   "aka": [],
-  "dates": "d. 1968",
+  "dates": "b. 1920",
   "parents": [
    "mh52",
    "mh30"
@@ -2120,11 +2166,15 @@
    "mh52"
   ],
   "story": "The export places Horace Nathan in the family of Annie and Eliezer. Their stated years conflict with his. The proposed links are preserved here for review.",
-  "notes": "The 2000 chart places Horace among the children of Annie and Lazarus Nathan, with Dolly, Esther, Lilly and David. The export’s birth year of 1880 cannot be right for their son; his birth year is open.",
+  "notes": "The 2000 chart places Horace among the children of Annie and Lazarus Nathan, with Dolly, Esther, Lilly and David. The export’s birth year of 1880 cannot be right for their son; his birth year is open. The 2000 register gives Horace Nathan 1920–1996, which fits a son of Annie. The export’s death on 7 October 1968 at West Park may belong to another Horace Nathan.",
   "facts": [
    [
+    "Birth",
+    "1920 (2000 register)"
+   ],
+   [
     "Death",
-    "7 Oct 1968 · Johannesburg, South Africa"
+    "7 Oct 1968 · Johannesburg, South Africa (export; the register gives 1996)"
    ],
    [
     "Burial",
@@ -2134,7 +2184,8 @@
   "sources": [
    "tree",
    "gen",
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "origin": "I500054 · Geni 3032306",
   "tentative": true,
@@ -2150,10 +2201,12 @@
    "mh52",
    "mh30"
   ],
-  "partners": [],
+  "partners": [
+   "acairn"
+  ],
   "related": [],
   "story": "Tobie appears in the family tree as a daughter of Eliezer Haim Nathan and Annie Nathan.",
-  "notes": "",
+  "notes": "The 2000 register gives 1901–2000, Durban, and names her husband Albert Cairn.",
   "facts": [
    [
     "Birth",
@@ -2166,7 +2219,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500055 · Geni 3032353",
   "status": "Deceased"
@@ -2184,7 +2238,7 @@
   "partners": [],
   "related": [],
   "story": "Lily appears in the family tree as a daughter of Eliezer Haim Nathan and Annie Nathan.",
-  "notes": "",
+  "notes": "The 2000 register names her husband as Mick Davis.",
   "facts": [
    [
     "Birth",
@@ -2205,7 +2259,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500056 · Geni 32499752",
   "status": "Deceased"
@@ -2225,7 +2280,7 @@
   ],
   "related": [],
   "story": "Esther appears in the family tree as a daughter of Eliezer Haim Nathan and Annie Nathan.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 68528. The 2000 chart gives 1906–1986 and names her husband as Mick (Myer) Kaplan, 1894–1978.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 68528. The 2000 chart gives 1906–1986 and names her husband as Mick (Myer) Kaplan, 1894–1978. The 2000 register gives her birth as 1903 in Kimberley, matching the export, and her death as 1986 in Johannesburg.",
   "facts": [
    [
     "Birth",
@@ -2244,7 +2299,8 @@
    "tree",
    "gen",
    "extended",
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "origin": "I500057 · Geni 52880791",
   "status": "Deceased"
@@ -2254,7 +2310,7 @@
   "sex": "F",
   "family": "moss",
   "aka": [
-   "Fanny Marks?",
+   "Fanny Marks",
    "Fanny Goldberg?"
   ],
   "dates": "1886–1965",
@@ -2264,7 +2320,7 @@
   ],
   "related": [],
   "story": "Fanny appears in the family tree as the mother of William Bernard Moss, Henry David Moss, Doreen Helen Silverman and Robert Ivan Moss.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889. A Johannesburg estate file for Fanny Moss, 1965 (TAB MHG 4110/1965), fits her death in May 1965. Probably born Marks: Jacob Moss married a Marks bride in Germiston on 5 January 1910. The 2000 chart calls her Fanny Goldberg, died 1966, and her nephew Raymond “thought that Fanny was a Goldberg”. That conflicts with the 1910 Germiston marriage to a Marks bride. Her maiden name is unresolved.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 72512, with birth year 1889. A Johannesburg estate file for Fanny Moss, 1965 (TAB MHG 4110/1965), fits her death in May 1965. Probably born Marks: Jacob Moss married a Marks bride in Germiston on 5 January 1910. The 2000 chart calls her Fanny Goldberg, died 1966, and her nephew Raymond “thought that Fanny was a Goldberg”. That conflicts with the 1910 Germiston marriage to a Marks bride. The 2000 register, from the same compiler, calls her Fanny Marks, born 1886, died 1965 in Johannesburg, which agrees with the Germiston marriage. Marks is probably right; Goldberg looks like Raymond’s mistaken memory.",
   "facts": [
    [
     "Birth",
@@ -2286,7 +2342,8 @@
    "na-moss",
    "uctmarr",
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "origin": "I500058 · Geni 30408963",
   "status": "Deceased"
@@ -2301,10 +2358,12 @@
    "mh31",
    "mh58"
   ],
-  "partners": [],
+  "partners": [
+   "gligoff"
+  ],
   "related": [],
   "story": "William appears in the family tree as a son of Jack Moss and Fanny Moss.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 88459, with birth year 1913.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 88459, with birth year 1913. The 2000 register gives his birth as 1912 in Boksburg (the export says Germiston) and his wife as Gertrude Ligoff.",
   "facts": [
    [
     "Birth",
@@ -2326,7 +2385,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "mossreg"
   ],
   "origin": "I500059 · Geni 3488034",
   "status": "Deceased"
@@ -2344,7 +2404,7 @@
   "partners": [],
   "related": [],
   "story": "Henry appears in the family tree as a son of Jack Moss and Fanny Moss.",
-  "notes": "The Rootsbank cemetery index has a David Henry Moss, born 1911, died 26 August 1979, buried at West Park; this is probably him with his names reversed.",
+  "notes": "The Rootsbank cemetery index has a David Henry Moss, born 1911, died 26 August 1979, buried at West Park; this is probably him with his names reversed. The 2000 register lists him as David Henry Moss, born 1910.",
   "facts": [
    [
     "Birth",
@@ -2362,7 +2422,8 @@
   "sources": [
    "tree",
    "gen",
-   "uctcem"
+   "uctcem",
+   "mossreg"
   ],
   "origin": "I500060 · Geni 5162765",
   "status": "Deceased"
@@ -2380,7 +2441,7 @@
   "partners": [],
   "related": [],
   "story": "Doreen appears in the family tree as a daughter of Jack Moss and Fanny Moss.",
-  "notes": "",
+  "notes": "The 2000 register gives Helen Doreen Moss, born 1919, married in 1953 to a Silverman.",
   "facts": [
    [
     "Birth",
@@ -2397,7 +2458,8 @@
   ],
   "sources": [
    "tree",
-   "gen"
+   "gen",
+   "mossreg"
   ],
   "origin": "I500061 · Geni 7524612",
   "status": "Deceased"
@@ -2415,7 +2477,7 @@
   "partners": [],
   "related": [],
   "story": "Robert appears in the family tree as a son of Jack Moss and Fanny Moss.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 72198.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 72198. The 2000 register gives 1921–1986.",
   "facts": [
    [
     "Birth",
@@ -2433,7 +2495,8 @@
   "sources": [
    "tree",
    "gen",
-   "extended"
+   "extended",
+   "mossreg"
   ],
   "origin": "I500062 · Geni 50886538",
   "status": "Deceased"
@@ -4868,7 +4931,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Deceased",
   "name": "Rachel Pactor"
@@ -4901,7 +4965,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Deceased",
   "name": "Arnold Moss"
@@ -4942,7 +5007,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Deceased",
   "name": "Denny Moss"
@@ -4981,7 +5047,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Deceased",
   "name": "Ena Moss"
@@ -5017,7 +5084,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Deceased",
   "name": "Jonathan Francis Williams"
@@ -5052,7 +5120,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Presumed deceased (born more than 100 years ago)",
   "name": "Raymond Moss"
@@ -5085,7 +5154,8 @@
   "sources": [
    "mosschart",
    "mossletter",
-   "fbmd2"
+   "fbmd2",
+   "mossreg"
   ],
   "status": "Presumed deceased (born more than 100 years ago)",
   "name": "Bernard Moss"
@@ -5093,24 +5163,33 @@
  "lenm": {
   "sex": "M",
   "family": "moss",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "Len Moss"
+  ],
+  "dates": "b. 1916",
   "parents": [
    "mh31",
    "mh58"
   ],
-  "partners": [],
+  "partners": [
+   "dmarks"
+  ],
   "related": [],
   "story": "Like his brothers, Len was a professional musician. In 1946 he was playing in a band at the Stage Door Canteen, a club for servicemen in the Strand, when his English cousin Denny met him.",
-  "notes": "His cousin Raymond thought in 2000 that he might still be living in New York.",
-  "facts": [],
+  "notes": "His cousin Raymond thought in 2000 that he might still be living in New York. The 2000 register gives his birth as 1916 and names his first wife, Daphne Marks, who died in 1994.",
+  "facts": [
+   [
+    "Birth",
+    "1916"
+   ]
+  ],
   "sources": [
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
-  "status": "Presumed deceased: son of Jack Moss (born 1873)",
-  "name": "Len Moss",
-  "deceasedNote": "Son of Jack Moss (born 1873); his brothers and sister were born between 1911 and 1921."
+  "status": "Presumed deceased (born more than 100 years ago)",
+  "name": "Leonard Lawrence Moss"
  },
  "plev": {
   "sex": "M",
@@ -5128,11 +5207,12 @@
   ],
   "related": [],
   "story": "Leah Moss’s husband. Their nephew Raymond stayed with them in Johannesburg in 1939.",
-  "notes": "",
+  "notes": "The 2000 register leaves his given name blank (“? Levine”).",
   "facts": [],
   "sources": [
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "status": "Presumed deceased: husband of Leah Moss (born 1874/1885)",
   "name": "Phillip Levine",
@@ -5153,7 +5233,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Leah Moss",
   "name": "David Levine",
@@ -5174,7 +5255,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Leah Moss",
   "name": "Rica Levine",
@@ -5195,7 +5277,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Leah Moss",
   "name": "Wolfie Levine",
@@ -5204,7 +5287,9 @@
  "abny": {
   "sex": "M",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Abraham Neiman"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5216,7 +5301,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Esther Nyman",
   "name": "Abraham Nyman",
@@ -5225,7 +5311,9 @@
  "flny": {
   "sex": "F",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Florrie Neiman"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5237,7 +5325,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Esther Nyman",
   "name": "Florrie Nyman",
@@ -5246,7 +5335,9 @@
  "dny": {
   "sex": "M",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "David Neiman"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5258,7 +5349,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Esther Nyman",
   "name": "David Nyman",
@@ -5267,7 +5359,9 @@
  "sadny": {
   "sex": "F",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Sadie Neiman"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5280,7 +5374,8 @@
   "facts": [],
   "sources": [
    "mosschart",
-   "mossletter"
+   "mossletter",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Esther Nyman",
   "name": "Sadie Nyman",
@@ -5289,7 +5384,9 @@
  "pycoh": {
   "sex": "M",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Pyzer Cowen"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5298,10 +5395,11 @@
   "partners": [],
   "related": [],
   "story": "Named as a child of Sarah Moss and her husband Cohen on the 2000 family chart.",
-  "notes": "",
+  "notes": "The register gives “Pyzer (Cohen) Cowen”.",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Sarah Moss",
   "name": "Pyzer Cohen",
@@ -5310,7 +5408,9 @@
  "hycoh": {
   "sex": "M",
   "family": "moss",
-  "aka": [],
+  "aka": [
+   "Harry Cohen"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -5319,10 +5419,11 @@
   "partners": [],
   "related": [],
   "story": "Named as a child of Sarah Moss and her husband Cohen on the 2000 family chart.",
-  "notes": "",
+  "notes": "The 2000 register lists Harry Cohen where the box chart has Hyman.",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Sarah Moss",
   "name": "Hyman Cohen",
@@ -5343,7 +5444,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Sarah Moss",
   "name": "Lily Cohen",
@@ -5364,7 +5466,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Sarah Moss",
   "name": "Annie Cohen",
@@ -5385,7 +5488,8 @@
   "notes": "",
   "facts": [],
   "sources": [
-   "mosschart"
+   "mosschart",
+   "mossreg"
   ],
   "status": "Presumed deceased: child of Sarah Moss",
   "name": "Ephraim Cohen",
@@ -5397,7 +5501,7 @@
   "aka": [
    "Mick Kaplan"
   ],
-  "dates": "1894–1978",
+  "dates": "1891–1977",
   "parents": [
    "",
    ""
@@ -5407,21 +5511,208 @@
   ],
   "related": [],
   "story": "Husband of Esther Nathan, Annie Moss’s daughter.",
+  "notes": "The register gives 1891–1977 and a marriage in 1925; the box chart gives 1894–1978.",
+  "facts": [
+   [
+    "Birth",
+    "1891 · Plungė (“Plumjan”), Lithuania"
+   ],
+   [
+    "Marriage",
+    "Esther Nathan · 1925"
+   ],
+   [
+    "Death",
+    "1977"
+   ]
+  ],
+  "sources": [
+   "mosschart",
+   "mossreg"
+  ],
+  "status": "Deceased",
+  "name": "Myer Kaplan"
+ },
+ "gligoff": {
+  "sex": "F",
+  "family": "moss",
+  "aka": [
+   "Gertrude Moss"
+  ],
+  "dates": "b. 1914",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "mh59"
+  ],
+  "related": [],
+  "story": "Wife of William Bernard (Willie) Moss.",
   "notes": "",
   "facts": [
    [
     "Birth",
-    "1894"
-   ],
-   [
-    "Death",
-    "1978"
+    "1914 · Potgietersrust, Transvaal"
    ]
   ],
   "sources": [
+   "mossreg",
    "mosschart"
   ],
+  "status": "Presumed deceased (born more than 100 years ago)",
+  "name": "Gertrude Ligoff"
+ },
+ "dmarks": {
+  "sex": "F",
+  "family": "moss",
+  "aka": [
+   "Daphne Moss"
+  ],
+  "dates": "d. 1994",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "lenm"
+  ],
+  "related": [],
+  "story": "First wife of Leonard Lawrence (Len) Moss.",
+  "notes": "",
+  "facts": [
+   [
+    "Death",
+    "1994"
+   ]
+  ],
+  "sources": [
+   "mossreg"
+  ],
   "status": "Deceased",
-  "name": "Myer Kaplan"
+  "name": "Daphne Marks"
+ },
+ "acairn": {
+  "sex": "M",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "mh55"
+  ],
+  "related": [],
+  "story": "Husband of Dolly Nathan; he died in Durban.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "mossreg"
+  ],
+  "status": "Deceased (2000 register)",
+  "name": "Albert Cairn",
+  "deceasedNote": "Died in Durban (2000 register)."
+ },
+ "derekc": {
+  "sex": "M",
+  "family": "moss",
+  "aka": [],
+  "dates": "1927–1945",
+  "parents": [
+   "acairn",
+   "mh55"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Albert Cairn and Dolly Nathan; he died in 1945, aged about eighteen.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "1927"
+   ],
+   [
+    "Death",
+    "1945"
+   ]
+  ],
+  "sources": [
+   "mossreg"
+  ],
+  "status": "Deceased",
+  "name": "Derek Cairn"
+ },
+ "lbeina": {
+  "sex": "F",
+  "family": "moss",
+  "aka": [
+   "Lily Nathan"
+  ],
+  "dates": "b. 1910",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "mh53"
+  ],
+  "related": [],
+  "story": "Wife of David Nathan, son of Annie Moss.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "1910"
+   ]
+  ],
+  "sources": [
+   "mossreg"
+  ],
+  "status": "Presumed deceased (born more than 100 years ago)",
+  "name": "Lily Beinashewitz"
+ },
+ "clairem": {
+  "name": "Claire Moss",
+  "sex": "F",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "dave",
+   "min"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "mossreg"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "isaacm2": {
+  "name": "Isaac Moss",
+  "sex": "M",
+  "family": "moss",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "dave",
+   "min"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "mossreg"
+  ],
+  "living": true,
+  "status": "Living"
  }
 }
