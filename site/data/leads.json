@@ -80,9 +80,9 @@
  },
  {
   "question": "Davis and Rosa or David and Rebecca?",
-  "status": "Narrowing",
-  "summary": "Isaac Moss is the point of agreement. His parents are Davis and Rosa in the memoir, David Moses and Rebecca Urbach in Geni. This site shows the Geni pair with question marks and keeps the memoir names separately. Two gravestones now help. Rebecca Moss, buried at Braamfontein in 1918 on the tree’s exact date, is “Rivka daughter of Zeev”. Isaac’s sister Esther Nyman, buried at Kimberley in 1962, is “Esther Breina daughter of David”. The father was Dovid in Hebrew under either spelling, and Rivka is a more natural match for Rebecca than for Rosa.",
-  "next": "Isaac’s death was registered at Bournemouth in the March quarter of 1934 (age 66, 2b 1086). Order that death certificate from the General Register Office for his address and informant, then look for his burial at Bournemouth Hebrew Congregation or in London; the burial entry or stone should give his father’s Hebrew name. Seek Isaac’s Łódź birth entry near 1868 for the mother’s maiden name.",
+  "status": "Probable: one couple",
+  "summary": "Isaac Moss is the point of agreement. His parents are Davis and Rosa in the memoir, David Moses and Rebecca Urbach in Geni. This site shows the Geni pair with question marks and keeps the memoir names separately. Two gravestones now help. Rebecca Moss, buried at Braamfontein in 1918 on the tree’s exact date, is “Rivka daughter of Zeev”. Isaac’s sister Esther Nyman, buried at Kimberley in 1962, is “Esther Breina daughter of David”. The father was Dovid in Hebrew under either spelling, and Rivka is a more natural match for Rebecca than for Rosa. The 2000 family chart joins the two accounts: Davis, born 1846, married to Rosa, 1848–1918. Joseph Moss’s 1909 marriage certificate, quoted in the family history, names his father as Davis. Rosa, who lived with her daughter Annie in Johannesburg, died in 1918, the year Rebecca Moss was buried at Braamfontein. The site now treats Davis/David and Rosa/Rebecca as one couple.",
+  "next": "Order Joseph Moss and Rachel Pactor’s marriage certificate (London City, Oct–Dec 1909, 1c 67) to read the father’s name and occupation for yourself, and Isaac Moss’s Bournemouth death certificate (Mar 1934, 2b 1086). Look for Davis or David Moses arriving in New York, and for the 1918 death the export reports there.",
   "refs": "Family memoir, 2012. MyHeritage, F500011 and I500019–21. eGGSA Braamfontein photograph; Kimberley virtual cemetery record 646.",
   "url": ""
  },
@@ -163,5 +163,13 @@
   "next": "Search Yad Vashem’s Central Database of Shoah Victims’ Names for each, and the American Jewish Joint Distribution Committee archives for the South African orphan project file of “Talma Simson” (1948). Check the University of Lyon thesis catalogue for the 1934 doctorates of Salomon Szymson and Asia Rudzka.",
   "refs": "Family memoir draft, pp. 27–40.",
   "url": "https://collections.yadvashem.org/en/names"
+ },
+ {
+  "question": "Fanny Moss: Marks or Goldberg?",
+  "status": "Conflicting",
+  "summary": "The Germiston Jewish marriage register gives Jacob Moss marrying a Marks bride on 5 January 1910. The 2000 chart calls Jack’s wife Fanny Goldberg, and her nephew Raymond only “thought” she was a Goldberg.",
+  "next": "Read the 1910 Germiston marriage entry and Fanny’s 1965 Johannesburg estate file (TAB MHG 4110/1965); the death notice should give her maiden name.",
+  "refs": "SA Jewish Rootsbank marriages; 2000 family chart and history.",
+  "url": "https://www.jewishroots.uct.ac.za/"
  }
 ]

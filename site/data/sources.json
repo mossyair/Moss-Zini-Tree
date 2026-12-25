@@ -898,5 +898,39 @@
   "desc": "Solomon Gilinsky’s life from Švenčionys and Wilno to Cape Town; the seven children of Isaac and Nechama Gilinsky and their fates; Rachel Rabinowitz’s family; and the Szymson cousins in France, the Warsaw ghetto and America, including the rescue and adoption of Talma Szymson.",
   "reading": "A secondary account, written decades later, but it agrees with the documents already on this site wherever they overlap: Solomon’s 1891 birth in Švenčionys, the watchmaker’s trade, the 1929 departure, the May 1931 voyage on the Dunluce Castle, the 1937 naturalisation, Rachel as a daughter of Nachum, and Solomon’s death in 1949. It cites a 1929 Wilno trades directory (“Gilinski, Salomon, Wilenska 39”) and the American Jewish Joint Distribution Committee archives (South African orphan project, “Talma Simson”), which can be checked independently. Statements found only here are marked as coming from the memoir.",
   "label": "Memoir draft, Gilinsky and Szymson chapters"
+ },
+ "mosschart": {
+  "title": "Descendants of Davis Moses (Moss)",
+  "kind": "Family chart",
+  "when": "9 October 2000",
+  "evidence": "Compiled family chart (a contributed tree, not an original record). Photographed pages inspected.",
+  "credit": "Printed descendant chart dated 9 October 2000, compiled within the family from information supplied by relatives in England and South Africa, including David Moss, son of Isaac. Private family papers. Living relatives on the chart are not shown on this site.",
+  "images": [],
+  "desc": "Davis Moss, born 1846, death unknown, married Rosa, 1848–1918. Their children: Isaac Moss 1868–1934 (married Jane 1872–1947); Jacob (Jack) Moss 1872–1947 (married Fanny Goldberg, died 1966); Leah Moss born 1874 (married Phillip Levine); Esther Moss born 1876 (married — Nyman); Joseph Moss 1878–1945 (married Rachel Pactor 1879–1937); Annie Moss 1880–1965 (married Lazarus Nathan 1870–1932); Sarah Moss (married — Cohen). The chart continues with their children and later generations.",
+  "reading": "The chart joins the memoir’s names (Davis and Rosa) to the dates in the MyHeritage export (a father born 1846, a mother who died in 1918). It is probably not independent of the export, which may have been built partly from it, so where the two agree that is not counted as separate proof. Its dates for Jack (1872–1947), Leah (1874) and Annie (died 1965) differ from the export; its Joseph Moss branch is confirmed independently by the English birth index.",
+  "label": "Davis Moses (Moss) chart, 2000"
+ },
+ "mossletter": {
+  "title": "The Moss family in England: a letter and family history, 2000",
+  "kind": "Family letter and written family history",
+  "when": "12 September 2000",
+  "evidence": "Family history written by Denny Moss’s widow from the recollections of Raymond and Bernard Moss and of David Moss (son of Isaac), with details quoted from Joseph Moss’s 1909 marriage certificate, Denny’s birth certificate, Joseph’s 1937 passport and his 1944 sailing papers. Photographed pages inspected.",
+  "credit": "Typed letter and a five-page account headed “Moss”, sent with the 2000 chart to a cousin researching the family. Private family papers; summarised here with short quotations. The writer’s name and address are not shown.",
+  "images": [],
+  "desc": "Joseph Moss, born in Łódź on 20 April 1878, son of Davis Moss, married Rachel Pactor on 16 November 1909 at the Great Synagogue, Jubilee Street, and kept a sweet and tobacco shop in Mare Street, Hackney, next to the Hackney Empire. The account follows the family to Hampstead, Bournemouth and South Africa, and records David Moss’s stories of Davis and Rosa.",
+  "reading": "A secondary account, written about 2000, but it quotes documents directly: Joseph’s marriage certificate names his father as Davis; Denny’s birth certificate gives “Davis Hyman Moss”; Joseph’s passport of 17 August 1937, issued at South Africa House, gives his trade as tailor and outfitter and his naturalisation at the Cape of Good Hope on 30 May 1902 (local certificate 6/653). Its statement that Isaac died at Joseph’s home in Bournemouth in 1934 matches the Bournemouth death registration found independently, and its date for Joseph’s death, 10 December 1945, matches the West Park cemetery index.",
+  "label": "Moss family history, 2000"
+ },
+ "fbmd2": {
+  "title": "FreeBMD: the Moss–Pactor family in England",
+  "kind": "Civil registration index",
+  "when": "1909–1995",
+  "evidence": "Index (transcription of the GRO quarterly indexes)",
+  "credit": "FreeBMD",
+  "desc": "Marriage, Oct–Dec 1909: Pactor, Rachel, London City 1c 67 (the same page as a Moss marriage). Births with mother’s maiden name Pactor: Moss, Morris A., Apr–Jun 1912, Christchurch 2b 1225; Moss, Davis H., Jul–Sep 1913, Hackney 1b 931; Moss, Ena, Oct–Dec 1914, Hackney 1b 819; Moss, Raymond, Jul–Sep 1921, Hackney 1b 752; Moss, Bernard, Apr–Jun 1923, Hackney 1b 814. Deaths: Moss, Rachel, age 58, Oct–Dec 1937, Willesden 3a 447. Marriage: Moss, Ena, spouse Williams, Jul–Sep 1947, Hackney 5c 1995. Deaths: Williams, Jonathan Frank, born 18 Jan 1916, 1992, Enfield; Williams, Ena, born 2 Sep 1914, 1995, Enfield.",
+  "reading": "The five births name exactly the five children of Joseph Moss and Rachel Pactor on the 2000 chart (Arnold, Denny, Ena, Raymond, Bernard), so the branch is independently confirmed. “Morris A.” is probably Arnold, the eldest, and “Davis H.” is Denny, whose birth certificate, the family history says, reads Davis Hyman Moss. The Willesden death of a Rachel Moss aged 58 late in 1937 fits Rachel Pactor, born 1879, who died weeks after her son Arnold in September 1937; it is probable, not proved.",
+  "label": "FreeBMD Moss–Pactor",
+  "url": "https://www.freebmd.org.uk/cgi/search.pl",
+  "linkTitle": "FreeBMD search"
  }
 }

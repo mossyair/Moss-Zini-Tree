@@ -660,8 +660,8 @@
    "london"
   ],
   "people": [
-   "rosa",
-   "davis",
+   "mh21",
+   "mh20",
    "isa"
   ],
   "sources": [
@@ -679,8 +679,8 @@
    "sa"
   ],
   "people": [
-   "davis",
-   "rosa"
+   "mh20",
+   "mh21"
   ],
   "sources": [
    "memo"
@@ -753,6 +753,23 @@
   "body": "The death notice of Golda Kuper, née Lewin, was filed with the Master of the Supreme Court in Cape Town. A distribution account followed in 1901–1902."
  },
  {
+  "year": 1900,
+  "date": "c. 1900",
+  "places": [
+   "joh",
+   "cape"
+  ],
+  "people": [
+   "isa",
+   "mh35"
+  ],
+  "sources": [
+   "mossletter"
+  ],
+  "title": "The last train out of Johannesburg",
+  "body": "On a visit to the family in South Africa, Isaac and Joseph escape the fighting on the last train to the Cape: five days in an almost open truck. The family history suggests May 1900, when Roberts took Johannesburg."
+ },
+ {
   "year": 1901,
   "date": "1901",
   "places": [
@@ -798,6 +815,21 @@
   ],
   "title": "Naturalised in Dublin",
   "body": "David Mendel Spiro, a draper from Russia living in Dublin, receives naturalisation certificate 12940."
+ },
+ {
+  "year": 1902,
+  "date": "30 May 1902",
+  "places": [
+   "cape"
+  ],
+  "people": [
+   "mh35"
+  ],
+  "sources": [
+   "mossletter"
+  ],
+  "title": "Joseph becomes a British subject at the Cape",
+  "body": "Joseph Moss is naturalised in the Cape of Good Hope, local certificate 6/653, as his 1937 passport later records."
  },
  {
   "year": 1903,
@@ -921,6 +953,23 @@
   ],
   "title": "Birth of David Nathan",
   "body": "The Geni tree gives Germiston, South Africa."
+ },
+ {
+  "year": 1909,
+  "date": "16 Nov 1909",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "mh35",
+   "rpactor"
+  ],
+  "sources": [
+   "mossletter",
+   "fbmd2"
+  ],
+  "title": "Joseph marries Rachel Pactor",
+  "body": "At the Great Synagogue, Jubilee Street. The certificate names Joseph’s father as Davis; both fathers are alive."
  },
  {
   "year": 1910,
@@ -1071,6 +1120,26 @@
   ],
   "title": "Birth of William Bernard Moss",
   "body": "The Geni tree gives Germiston, South Africa."
+ },
+ {
+  "year": 1912,
+  "date": "1912–1913",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "mh35",
+   "rpactor",
+   "arnm",
+   "denny",
+   "ena"
+  ],
+  "sources": [
+   "mossletter",
+   "fbmd2"
+  ],
+  "title": "The shop in Mare Street",
+  "body": "Joseph keeps a sweet and tobacco shop in Mare Street, Hackney. The family lives above it in Empire Mansions, beside the Joyland arcade and the Hackney Empire."
  },
  {
   "year": 1913,
@@ -1397,6 +1466,22 @@
   "body": "The Geni tree supplies the date. No place is given."
  },
  {
+  "year": 1928,
+  "date": "1928",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "mh35",
+   "rpactor"
+  ],
+  "sources": [
+   "mossletter"
+  ],
+  "title": "Up to Hampstead",
+  "body": "The family moves to 25 Menelick Road, Hampstead; Joseph buys a shop in Church Street Market, off the Edgware Road."
+ },
+ {
   "year": 1929,
   "date": "1929",
   "places": [
@@ -1632,6 +1717,23 @@
   "body": "After recovering from illness he joined his brother’s menswear business."
  },
  {
+  "year": 1934,
+  "date": "Mar qtr 1934",
+  "places": [
+   "bmth"
+  ],
+  "people": [
+   "isa",
+   "mh35"
+  ],
+  "sources": [
+   "mossletter",
+   "fbmd"
+  ],
+  "title": "Isaac dies in Bournemouth",
+  "body": "On holiday at his brother Joseph’s house, “Holmleigh”, 11 Wimborne Road, Isaac Moss dies aged 66."
+ },
+ {
   "year": 1936,
   "date": "Feb 1936",
   "places": [
@@ -1666,6 +1768,24 @@
   "body": "She would support her own children if they asked to make the journey she had hoped to take."
  },
  {
+  "year": 1937,
+  "date": "Sep 1937",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "arnm",
+   "rpactor",
+   "mh35"
+  ],
+  "sources": [
+   "mossletter",
+   "fbmd2"
+  ],
+  "title": "A sad year",
+  "body": "Arnold dies of peritonitis while his father is in South Africa; his mother Rachel dies a few weeks later. Joseph is recalled from Benoni."
+ },
+ {
   "year": 1938,
   "date": "1938",
   "places": [
@@ -1695,6 +1815,25 @@
   ],
   "title": "A gravestone names Shabsai the Kohen",
   "body": "Sarah Rebecca Spiro is buried at Willesden. Her stone calls her husband Dovid Menachem son of Shabsai the Kohen."
+ },
+ {
+  "year": 1939,
+  "date": "11 Nov 1939",
+  "places": [
+   "cape",
+   "joh"
+  ],
+  "people": [
+   "raym",
+   "pin",
+   "mh32",
+   "mh31"
+  ],
+  "sources": [
+   "mossletter"
+  ],
+  "title": "Raymond reaches Cape Town",
+  "body": "Raymond Moss, eighteen, lands from the Winchester Castle and is met by his cousin Phil. He discovers relatives in Johannesburg that his family in England had never known."
  },
  {
   "year": 1940,
@@ -1825,19 +1964,6 @@
  },
  {
   "year": 1945,
-  "date": "10 Dec 1945",
-  "places": [],
-  "people": [
-   "mh35"
-  ],
-  "sources": [
-   "gen"
-  ],
-  "title": "Death of Joseph Moss",
-  "body": "The Geni tree supplies the date. No place is given."
- },
- {
-  "year": 1945,
   "date": "29 Aug 1945",
   "places": [
    "cape"
@@ -1866,6 +1992,40 @@
   ],
   "title": "Tilly Moss, born Broll",
   "body": "Her estate file gives her maiden name, Broll."
+ },
+ {
+  "year": 1945,
+  "date": "10 Dec 1945",
+  "places": [
+   "joh"
+  ],
+  "people": [
+   "mh35"
+  ],
+  "sources": [
+   "mossletter",
+   "uctcem"
+  ],
+  "title": "Death of Joseph Moss",
+  "body": "Back in South Africa since 1944, Joseph dies in a Johannesburg hospital during an operation."
+ },
+ {
+  "year": 1946,
+  "date": "1946",
+  "places": [
+   "london"
+  ],
+  "people": [
+   "denny",
+   "pin",
+   "mh24",
+   "lenm"
+  ],
+  "sources": [
+   "mossletter"
+  ],
+  "title": "Cousins outside Simpson’s",
+  "body": "During a visit by Phil Moss from South Africa, the cousins meet in the Strand and are photographed outside Simpson’s: Denny, Phil, Joe, and Len, who is playing at the Stage Door Canteen."
  },
  {
   "year": 1947,

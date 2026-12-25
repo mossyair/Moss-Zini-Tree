@@ -226,5 +226,23 @@
   "United States",
   39.29,
   -76.612
+ ],
+ "bmth": [
+  "Bournemouth",
+  "England",
+  50.72,
+  -1.88
+ ],
+ "brigh": [
+  "Brighton",
+  "England",
+  50.82,
+  -0.14
+ ],
+ "ryde": [
+  "Ryde, Isle of Wight",
+  "England",
+  50.73,
+  -1.16
  ]
 }
