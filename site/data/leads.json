@@ -195,5 +195,13 @@
   "next": "Open the scanned Hebrew pages at Yad Vashem (items 7375657, 7375658, 1188919) to see how the name is spelled; look for the Rabinowicz family in the Vilnius Jewish records indexed by LitvakSIG.",
   "refs": "yvrivl, yvgolda, yvmina, memo2",
   "url": "https://collections.yadvashem.org/en/names/7375657"
+ },
+ {
+  "question": "Where did Asia and Salomon Szymson take their degrees?",
+  "status": "Open",
+  "summary": "The memoir says both took doctorates at Lyon in 1934. Yad Vashem holds a copy of Asia’s thesis. A web search summary (not confirmed in a catalogue) describes a 1934 Strasbourg medical thesis by Asia Szymson, born 1910, printed in Lyon, with Paul Rohmer presiding. That would fit Salomon’s Strasbourg address.",
+  "next": "Look up “Szymson” in the French union catalogue SUDOC or the BnF catalogue (both unreachable from here) to confirm Asia’s thesis and to find Salomon’s.",
+  "refs": "yvasia, yvsal, memo2",
+  "url": "https://www.sudoc.abes.fr/"
  }
 ]
