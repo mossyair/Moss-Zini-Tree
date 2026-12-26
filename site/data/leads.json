@@ -190,9 +190,9 @@
  },
  {
   "question": "Was the Rabinowitz mother called Cherne or Sharon?",
-  "status": "Probable: Cherne",
-  "summary": "The memoir calls her Sharon. Isaac Gilinsky’s Pages of Testimony give Cherne twice (Rivl, Golda) and Sharon once (Mina).",
-  "next": "Open the scanned Hebrew pages at Yad Vashem (items 7375657, 7375658, 1188919) to see how the name is spelled; look for the Rabinowicz family in the Vilnius Jewish records indexed by LitvakSIG.",
+  "status": "Probable: Cherne (images inspected)",
+  "summary": "The scanned pages were opened. Rivl’s and Golda’s pages, written in one hand in English capitals, both give the mother as CHERNE; Mina’s, on a different form, gives Sharon, as does the memoir’s chart. All three give the father as Nachum.",
+  "next": "The Vilnius Jewish registers (LVIA) for the Rabinowicz children’s births, which would give the mother’s name in the original Hebrew or Russian; JewishGen’s LitvakSIG indexes.",
   "refs": "yvrivl, yvgolda, yvmina, memo2",
   "url": "https://collections.yadvashem.org/en/names/7375657"
  },
