@@ -286,5 +286,17 @@
   "France",
   48.5734,
   7.7521
+ ],
+ "ataki": [
+  "Ataki (Otaci)",
+  "Moldova",
+  48.43,
+  27.79
+ ],
+ "rafah": [
+  "Rafah",
+  "Gaza Strip",
+  31.29,
+  34.25
  ]
 }

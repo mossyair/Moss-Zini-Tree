@@ -211,5 +211,27 @@
   "next": "Find their married surnames, which the memoir does not give, then search the Kharkov (Drobitsky Yar) victim lists and Soviet evacuation records under those names.",
   "refs": "memo2",
   "url": "https://collections.yadvashem.org/en/names"
+ },
+ {
+  "question": "When did the Roitmans reach Palestine: March or May 1941?",
+  "status": "Open",
+  "summary": "The compiled genealogy says 11 March 1941. In his video testimony David says they reached Rosh HaNikra on 6 May 1941, after Constanța, Istanbul, Damascus and Beirut. Both come from David himself.",
+  "next": "British Mandate immigration records: Israel State Archives immigration files and the Central Zionist Archives, for Meir, Haia, Tzwi and David Roitman, 1941.",
+  "refs": [
+   "argvideo",
+   "rothtree"
+  ],
+  "url": ""
+ },
+ {
+  "question": "Who were Rachel’s parents?",
+  "status": "Open (her own account only)",
+  "summary": "Rachel says her father came to Persia from Odessa and her mother Lina from Simferopol in 1925, brought by her sister Lida. The surname Zimmerfeld? from the compiled genealogy is unchecked.",
+  "next": "Israeli immigration records for the family she brought from Persia after 1948, and her own 1947 entry papers or marriage record (1949).",
+  "refs": [
+   "argvideo",
+   "rothtree"
+  ],
+  "url": ""
  }
 ]

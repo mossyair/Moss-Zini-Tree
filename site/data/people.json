@@ -216,11 +216,11 @@
   ],
   "related": [],
   "story": "Born David Haim Roitman in Bessarabia, he left Romania at sixteen with his parents and elder brother on the last ship to Istanbul, and reached Palestine through Turkey, Syria and Lebanon in March 1941. He served in the Haganah, was among the IDF’s first sappers, and as a First Lieutenant in the Carmeli brigade fought at Acre and in the Upper Galilee. In 1946 the British held him for four months, falsely accused of the Irgun’s kidnapping of British officers. He married Rachel in 1949, ran tank maintenance in the 1956 and 1967 wars, and from 1966 held the Israeli franchise for GM’s Detroit Diesel engines and Allison transmissions. He began the family genealogy and called himself and Rachel “proud Zionists”.",
-  "notes": "Dates and life story from the 2025 family genealogy and his own editor’s letter in it. He first met his American relatives in 1964.",
+  "notes": "Dates and life story from the 2025 family genealogy and his own editor’s letter in it. He first met his American relatives in 1964. His 2006 video testimony gives the arrival as 6 May 1941 at Rosh HaNikra, not 11 March; the difference is open.",
   "facts": [
    [
     "Birth",
-    "23 Oct 1925 · Bessarabia (Romania, now Moldova)"
+    "23 Oct 1925 · Ataki (Otaci), northern Bessarabia (Romania, now Moldova); town named in his own video testimony"
    ],
    [
     "Aliyah",
@@ -241,11 +241,44 @@
    [
     "Death",
     "6 Jul 2014"
+   ],
+   [
+    "Education",
+    "Tarbut Hebrew elementary school in Ataki, which he says his father funded; secondary school in Soroca; later a graduate mechanic (video testimony)"
+   ],
+   [
+    "1940",
+    "The Soviet takeover of Bessarabia caught the family on summer holiday in Bucharest; he says their property and money were lost"
+   ],
+   [
+    "Arrival",
+    "He says they sailed from Constanța on the last voyage to Istanbul, went by train through Syria (Damascus to Beirut) and reached Rosh HaNikra on 6 May 1941 (the compiled genealogy says 11 Mar 1941)"
+   ],
+   [
+    "Kibbutz Yagur",
+    "Went to Kibbutz Yagur at sixteen to work and learn Hebrew"
+   ],
+   [
+    "Detention, 1946",
+    "Arrested in the British “Black Sabbath” curfew (29 June 1946) and held nearly four months in the Rafah detention camp, ten days of it in solitary confinement for a hunger strike (video testimony)"
+   ],
+   [
+    "Courses abroad",
+    "Sent to England in 1957 by the IDF to study the Centurion tank, and later for General Motors diesel engines; GM course in Detroit, 1964"
+   ],
+   [
+    "Family",
+    "In 1964 he spent Thanksgiving in Pittsburgh with his uncle Max Rothman, his father’s brother"
+   ],
+   [
+    "Family historian",
+    "Said in about 2006 that he had kept the family tree for nineteen years: “150 years, six generations”"
    ]
   ],
   "sources": [
    "famnotes",
-   "rothtree"
+   "rothtree",
+   "argvideo"
   ],
   "origin": "",
   "status": "Deceased"
@@ -261,13 +294,16 @@
    "רחל ארגמני"
   ],
   "dates": "1926–2018",
-  "parents": [],
+  "parents": [
+   "rfath",
+   "lina"
+  ],
   "partners": [
    "david"
   ],
   "related": [],
   "story": "Rachel was born in Tehran to Russian Jewish parents. In 1947, aged 21, she came to Palestine alone and illegally, leaving her parents and younger sister behind. She spoke English, French, Russian and Farsi, learned Hebrew at evening classes, and as a member of the Irgun took part in the capture of Jaffa. In the IDF Air Force she was a sergeant in charge of sixty women folding parachutes. She married David in 1949. She was remembered for reading in five languages and for teaching newcomers.",
-  "notes": "The 2025 family genealogy gives her maiden name as “Zimmerfelf”, probably a typing error for Zimmerfeld; no record has been checked.",
+  "notes": "The 2025 family genealogy gives her maiden name as “Zimmerfelf”, probably a typing error for Zimmerfeld; no record has been checked. Her video testimony gives her parents’ birthplace as Russia; the transcript’s “born in Russia in 1920” cannot be right as heard and may mean they left Russia about 1920.",
   "facts": [
    [
     "Birth",
@@ -288,11 +324,44 @@
    [
     "Death",
     "14 Jun 2018"
+   ],
+   [
+    "Parents",
+    "Father from Odessa, who came to Persia through the Russian consulate; mother Lina, brought from Simferopol in 1925 by her sister Lida; they met in Persia and married (her own account)"
+   ],
+   [
+    "Sister",
+    "Mania, born about three years after her"
+   ],
+   [
+    "Education",
+    "Russian spoken at home; elementary school and French; secondary school at the American College, Tehran"
+   ],
+   [
+    "Tehran",
+    "Worked for the Jewish Agency in Tehran (her account)"
+   ],
+   [
+    "Journey, 1947",
+    "Left Persia at 21 with an emissary from Palestine, travelling as the mother of a small girl in a fictitious marriage; she was told more than thirty girls had come that way. Spent her first night in Ramat Gan, then three months at Kibbutz Beit HaArava learning Hebrew"
+   ],
+   [
+    "After the war",
+    "Brought her family from Persia to Israel"
+   ],
+   [
+    "Military service",
+    "Air Force, parachute folding, in charge of sixty women; she says she was in the Irgun before enlisting"
+   ],
+   [
+    "Meeting David",
+    "Met him at her friend Sonia’s flat in Tel Aviv, on the evening of the engagement party of his brother Grisha (George) and Miriam; they spoke English"
    ]
   ],
   "sources": [
    "famnotes",
-   "rothtree"
+   "rothtree",
+   "argvideo"
   ],
   "origin": "",
   "status": "Deceased"
@@ -6401,10 +6470,19 @@
    [
     "Aliyah",
     "11 Mar 1941, with his wife and sons"
+   ],
+   [
+    "Ataki",
+    "Funded the Tarbut elementary school in Ataki, according to his son"
+   ],
+   [
+    "Tel Aviv",
+    "Worked at the Elite factory after arriving in 1941; during David’s detention in 1946 was told, wrongly, that David had been hanged (son’s account)"
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "argvideo"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Father of sons born 1923 and 1925."
@@ -6470,10 +6548,15 @@
    [
     "Residence",
     "U.S.A."
+   ],
+   [
+    "Residence",
+    "Pittsburgh in 1964, when his nephew David visited at Thanksgiving"
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "argvideo"
   ],
   "status": "Deceased"
  },
@@ -6899,7 +6982,8 @@
   "sex": "M",
   "family": "argamani",
   "aka": [
-   "George Tzwi Roitman"
+   "George Tzwi Roitman",
+   "Grisha"
   ],
   "dates": "1923–1998",
   "parents": [
@@ -6924,10 +7008,15 @@
    [
     "Residence",
     "Canada"
+   ],
+   [
+    "Engagement",
+    "Engaged to Miriam about 1948 (David’s video testimony)"
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "argvideo"
   ],
   "status": "Deceased"
  },
@@ -13490,5 +13579,111 @@
   ],
   "status": "Name from a Page of Testimony only",
   "deceasedNote": "Husband of Golda Rabinowitz, who was murdered in 1941–43; born more than a century ago."
+ },
+ "rfath": {
+  "name": "Rachel’s father",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "lina"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "Name not known. Rachel says he came to Persia from Odessa. Her maiden name is given as Zimmerfeld? in the compiled genealogy, which would be his surname, but no record has been checked.",
+  "facts": [
+   [
+    "Origin",
+    "Odessa; came to Persia through the Russian consulate (daughter’s account)"
+   ]
+  ],
+  "sources": [
+   "argvideo"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Father of a daughter born in 1926."
+ },
+ "lina": {
+  "name": "Lina",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "rfath"
+  ],
+  "related": [
+   "lida"
+  ],
+  "story": "",
+  "notes": "Maiden name not known.",
+  "facts": [
+   [
+    "Origin",
+    "Simferopol, Crimea"
+   ],
+   [
+    "To Persia",
+    "1925, brought by her sister Lida (daughter’s account)"
+   ]
+  ],
+  "sources": [
+   "argvideo"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Mother of a daughter born in 1926."
+ },
+ "lida": {
+  "name": "Lida",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [],
+  "related": [
+   "lina"
+  ],
+  "story": "",
+  "notes": "Rachel’s aunt, her mother’s sister, already in Persia by 1925.",
+  "facts": [],
+  "sources": [
+   "argvideo"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Adult by 1925."
+ },
+ "mania": {
+  "name": "Mania",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "rfath",
+   "lina"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "argvideo"
+  ],
+  "living": true,
+  "status": "Living status unknown"
  }
 }
