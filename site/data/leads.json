@@ -203,5 +203,13 @@
   "next": "Look up “Szymson” in the French union catalogue SUDOC or the BnF catalogue (both unreachable from here) to confirm Asia’s thesis and to find Salomon’s.",
   "refs": "yvasia, yvsal, memo2",
   "url": "https://www.sudoc.abes.fr/"
+ },
+ {
+  "question": "What happened to Solomon’s sisters Lisa and Rachel Gilinsky?",
+  "status": "Open (family memoir only)",
+  "summary": "The memoir says both were murdered in Kharkov. Yad Vashem was searched by name (several spellings), by Kharkov as a place, and by submitter. Isaac Gilinsky’s five pages cover only his mother’s Rabinowitz sisters. Over a hundred Vilnius Gilinsky pages were checked and rejected: their parents are not Isaac and Nachama.",
+  "next": "Find their married surnames, which the memoir does not give, then search the Kharkov (Drobitsky Yar) victim lists and Soviet evacuation records under those names.",
+  "refs": "memo2",
+  "url": "https://collections.yadvashem.org/en/names"
  }
 ]
