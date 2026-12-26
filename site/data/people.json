@@ -3793,46 +3793,70 @@
   "status": "Living"
  },
  "yed": {
-  "name": "Yedidya",
+  "name": "Yedidya Zini",
   "sex": "M",
   "family": "zini",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "ידידיה זיני"
+  ],
+  "dates": "–1991",
   "parents": [
    "avzini",
    "simzini"
   ],
-  "partners": [],
-  "related": [],
-  "story": "",
-  "notes": "",
-  "facts": [],
-  "sources": [
-   "famnotes"
+  "partners": [
+   "sara"
   ],
-  "living": true,
-  "status": "Living, or dates not yet known"
+  "related": [],
+  "story": "Yedidya Zini, second of the three sons of Avraham and Simcha Zini, was born in Sefrou, Morocco. As a youth he left home alone and came to the Land of Israel in 1947 or 1948 to fight for the Jewish state, years before his parents and siblings followed in 1956. He died in April 1991.",
+  "notes": "Everything here comes from his family; no record has yet been checked. The family remembers the ship as “Yardena” or possibly “Yehuda Halevi”, and holds a scanned document about it. The Yehuda Halevi sailed from Ténès, Algeria, on 11 May 1947 with 399 North African immigrants and was sent by the British to Cyprus; that is only a possible match.",
+  "facts": [
+   [
+    "Birth",
+    "Sefrou, Morocco (family testimony)"
+   ],
+   [
+    "Aliyah",
+    "1947 or 1948, alone, as a youth (family testimony)"
+   ],
+   [
+    "Death",
+    "April 1991 (family)"
+   ]
+  ],
+  "sources": [
+   "zinioral"
+  ],
+  "status": "Deceased"
  },
  "sara": {
-  "name": "Sara",
+  "name": "Sara Zini",
   "sex": "F",
   "family": "zini",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "Sara Swissa"
+  ],
+  "dates": "–2020",
   "parents": [
    "levsw",
    "simsw"
   ],
-  "partners": [],
-  "related": [],
-  "story": "",
-  "notes": "",
-  "facts": [],
-  "sources": [
-   "famnotes"
+  "partners": [
+   "yed"
   ],
-  "living": true,
-  "status": "Living, or dates not yet known"
+  "related": [],
+  "story": "Sara Zini was the daughter of Rabbi Levi Swissa, who had served at a yeshiva in Alexandria, and his wife Simcha, of Meknes; her parents lived in the Old City of Jerusalem. She married Yedidya Zini. She died in March 2020.",
+  "notes": "Her maiden name, Swissa, and her parents come from family testimony; no record has yet been checked.",
+  "facts": [
+   [
+    "Death",
+    "March 2020 (family)"
+   ]
+  ],
+  "sources": [
+   "zinioral"
+  ],
+  "status": "Deceased"
  },
  "tom": {
   "name": "Tom Zini",
@@ -13925,7 +13949,7 @@
    "simzini"
   ],
   "related": [],
-  "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons, Zion, Yedidya and Shmuel, and seven daughters, Zohara, Remo, Rachel, Devora, Naomi, Tzipi and Dina, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. One son had gone ahead alone as a youth.",
+  "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons, Zion, Yedidya and Shmuel, and seven daughters, Zohara, Remo, Rachel, Devora, Naomi, Tzipi and Dina, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. Their son Yedidya had gone ahead alone as a youth in 1947–48.",
   "notes": "Reported by family testimony only; no record yet. Birth year not known.",
   "facts": [
    [
@@ -13998,7 +14022,7 @@
    "simsw"
   ],
   "related": [],
-  "story": "Levi Swissa, a rabbi of Moroccan origin, served at a yeshiva in Alexandria before coming to the Land of Israel. He married Simcha of Meknes, much younger than he, in an arranged match, and they lived in the Old City of Jerusalem. He died young, at about 36. His grandson Levi Zini is named after him.",
+  "story": "Levi Swissa, a rabbi of Moroccan origin, served at a yeshiva in Alexandria before coming to the Land of Israel. He married Simcha of Meknes, much younger than he, in an arranged match, and they lived in the Old City of Jerusalem. He died young, at about 36. His daughter Sara married Yedidya Zini, and their son Levi is named after him.",
   "notes": "Reported by family testimony only; his Moroccan home town is not known. No record has been found online. His wife Simcha came from Meknes.",
   "facts": [
    [
