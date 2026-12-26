@@ -1708,9 +1708,10 @@
   "sex": "F",
   "family": "moss",
   "aka": [
+   "Annie Moses",
+   "Annie Cohen",
    "Chai Cohen",
-   "Chaya?",
-   "Annie Cohen?"
+   "Chaya?"
   ],
   "dates": "",
   "parents": [
@@ -1722,8 +1723,13 @@
   ],
   "related": [],
   "story": "Sarah appears in the family tree as a daughter of David Moses and Rebecca Urbach.",
-  "notes": "The 2000 chart shows her married to a Cohen, with children Pyzer, Hyman, Lily, Annie and Ephraim. The 2000 family history lists only three sisters for Joseph (Annie, Leah and Esther), so Sarah’s place needs checking. David Moss’s 1997 letter calls her “Chai Cohen” and says she and Joseph stayed in England. Her husband was David Cohen, whom David found living alone in England in 1950, keeping paintings in a cupboard. An art dealer’s biography of her son Pyzer calls her Annie Cohen née Moses/Moss, born in Łódź, and her husband Davies Cohen. Three versions of her first name are now on record: Sarah (2000 chart), Chai (1997 letter) and Annie (dealer). No marriage of a Moses woman to a David or Davis Cohen has been found in the London City, Mile End or Whitechapel indexes for 1882–1902.",
-  "facts": [],
+  "notes": "The 2000 chart shows her married to a Cohen, with children Pyzer, Hyman, Lily, Annie and Ephraim. The 2000 family history lists only three sisters for Joseph (Annie, Leah and Esther), so Sarah’s place needs checking. David Moss’s 1997 letter calls her “Chai Cohen” and says she and Joseph stayed in England. Her husband was David Cohen, whom David found living alone in England in 1950, keeping paintings in a cupboard. An art dealer’s biography of her son Pyzer calls her Annie Cohen née Moses/Moss, born in Łódź, and her husband Davies Cohen. Three versions of her first name are now on record: Sarah (2000 chart), Chai (1997 letter) and Annie (dealer). A marriage of Davis Cohen and Annie Moses is indexed at Mile End in the December quarter of 1891 (1c 1011), on a page shared with another couple; it is probably hers. An 1891 marriage fits Hyman, said to be the eldest son, and Pyzer, born in 1904.",
+  "facts": [
+   [
+    "Marriage",
+    "Probably Davis Cohen · Dec quarter 1891 · Mile End, London (index 1c 1011; probable)"
+   ]
+  ],
   "sources": [
    "tree",
    "gen",
@@ -1731,7 +1737,8 @@
    "mossreg",
    "davmem",
    "davlet",
-   "cowenbio"
+   "cowenbio",
+   "fbcohen"
   ],
   "origin": "I500034 · Geni 52880325",
   "status": "Presumed deceased: Daughter of David Moses (born 1846) and Rebecca Urbach (born 1841).",
@@ -6134,8 +6141,8 @@
   "sex": "M",
   "family": "moss",
   "aka": [
-   "Davies Cohen",
-   "Davis Cohen?"
+   "Davis Cohen",
+   "Davies Cohen"
   ],
   "dates": "",
   "parents": [
@@ -6147,11 +6154,17 @@
   ],
   "related": [],
   "story": "Husband of Sarah (Chai) Moss in England. In 1950 his wife’s nephew David Moss found him living on his own, keeping paintings in a cupboard.",
-  "notes": "Named in David Moss’s 1997 letter as “the old man David Cohen (see Chai Cohen and family)”.",
-  "facts": [],
+  "notes": "Named in David Moss’s 1997 letter as “the old man David Cohen (see Chai Cohen and family)”. He is indexed as Davis Cohen at his probable marriage in 1891.",
+  "facts": [
+   [
+    "Marriage",
+    "Probably Annie Moses · Dec quarter 1891 · Mile End, London (index 1c 1011; probable)"
+   ]
+  ],
   "sources": [
    "davlet",
-   "cowenbio"
+   "cowenbio",
+   "fbcohen"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Elderly in 1950 (1997 letter)."
