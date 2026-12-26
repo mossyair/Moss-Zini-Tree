@@ -174,10 +174,18 @@
  },
  {
   "question": "Where is Isaac Moss buried?",
+  "status": "Probable answer",
+  "summary": "The United Synagogue index lists Isaac Moss buried at East Ham on 11 March 1934, section XB, row 14, plot 972.",
+  "next": "Ask the United Synagogue Burial Society (office@usburial.org.uk) for a photograph of the stone or the register entry, to read his Hebrew name and his father’s name. That would be the first record naming Isaac’s father.",
+  "refs": "usisaac, fbmd, davmem",
+  "url": "https://theus.org.uk/what-we-do/burial/find-a-grave/"
+ },
+ {
+  "question": "Sarah, Chai or Annie? The Moss sister who stayed in London",
   "status": "Open",
-  "summary": "His son David photographed the gravestone in a Jewish cemetery in west London near Shepherd’s Bush; the death was registered in Bournemouth in March 1934.",
-  "next": "Search the burial registers of Willesden (United Synagogue) and other west London Jewish cemeteries for Isaac Moss, March 1934, age 66.",
-  "refs": "davmem, fbmd",
+  "summary": "The sister who married a Cohen and stayed in England is Sarah on the 2000 chart, Chai in David Moss’s 1997 letter and Annie in an art dealer’s biography of her son Pyzer Cowen; her husband is David or Davies Cohen.",
+  "next": "Order Pyzer Cohen’s birth certificate (Stepney, September quarter 1904, 1c 351): it gives the mother’s first name and maiden surname and the father’s name and trade. Then look for the parents’ marriage, probably in the 1890s.",
+  "refs": "cowenbio, davlet, mosschart",
   "url": ""
  }
 ]
