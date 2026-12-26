@@ -250,5 +250,35 @@
   "Namibia",
   -18.806,
   16.94
+ ],
+ "bess": [
+  "Bessarabia",
+  "Moldova",
+  47.0,
+  28.85
+ ],
+ "tehran": [
+  "Tehran",
+  "Iran",
+  35.69,
+  51.39
+ ],
+ "ist": [
+  "Istanbul",
+  "Turkey",
+  41.01,
+  28.98
+ ],
+ "jaffa": [
+  "Jaffa",
+  "Israel",
+  32.05,
+  34.75
+ ],
+ "acre": [
+  "Acre",
+  "Israel",
+  32.93,
+  35.08
  ]
 }

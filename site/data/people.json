@@ -198,44 +198,101 @@
   "status": "Deceased"
  },
  "david": {
-  "name": "David Argamani",
+  "name": "David Haim Argamany",
   "sex": "M",
   "family": "argamani",
   "aka": [
-   "David Argamany",
+   "David Argamani",
+   "David Haim Roitman",
    "דויד ארגמני"
   ],
-  "dates": "d. 2014",
-  "parents": [],
-  "partners": [],
+  "dates": "1925–2014",
+  "parents": [
+   "meir",
+   "haia"
+  ],
+  "partners": [
+   "rachel"
+  ],
   "related": [],
-  "story": "David Argamani is remembered by the family on the Argamani line. He died in 2014. His parents and birthplace have not yet been researched.",
-  "notes": "",
-  "facts": [],
+  "story": "Born David Haim Roitman in Bessarabia, he left Romania at sixteen with his parents and elder brother on the last ship to Istanbul, and reached Palestine through Turkey, Syria and Lebanon in March 1941. He served in the Haganah, was among the IDF’s first sappers, and as a First Lieutenant in the Carmeli brigade fought at Acre and in the Upper Galilee. In 1946 the British held him for four months, falsely accused of the Irgun’s kidnapping of British officers. He married Rachel in 1949, ran tank maintenance in the 1956 and 1967 wars, and from 1966 held the Israeli franchise for GM’s Detroit Diesel engines and Allison transmissions. He began the family genealogy and called himself and Rachel “proud Zionists”.",
+  "notes": "Dates and life story from the 2025 family genealogy and his own editor’s letter in it. He first met his American relatives in 1964.",
+  "facts": [
+   [
+    "Birth",
+    "23 Oct 1925 · Bessarabia (Romania, now Moldova)"
+   ],
+   [
+    "Aliyah",
+    "11 Mar 1941"
+   ],
+   [
+    "Military service",
+    "Haganah; IDF sapper (1948), First Lieutenant, Carmeli brigade, 23rd regiment; Captain (reserves), 1956 and 1967"
+   ],
+   [
+    "Marriage",
+    "Rachel · 29 Jun 1949"
+   ],
+   [
+    "Occupation",
+    "Mechanical engineer; Israeli franchise holder for Detroit Diesel and Allison (from 1966), retired 1978"
+   ],
+   [
+    "Death",
+    "6 Jul 2014"
+   ]
+  ],
   "sources": [
-   "famnotes"
+   "famnotes",
+   "rothtree"
   ],
   "origin": "",
   "status": "Deceased"
  },
  "rachel": {
-  "name": "Rachel Argamani",
+  "name": "Rachel Argamany",
   "sex": "F",
   "family": "argamani",
   "aka": [
-   "Rachel Argamany",
+   "Rachel Argamani",
+   "Rachel Zimmerfeld?",
    "Savta Rachel",
    "רחל ארגמני"
   ],
-  "dates": "d. 2018",
+  "dates": "1926–2018",
   "parents": [],
-  "partners": [],
+  "partners": [
+   "david"
+  ],
   "related": [],
-  "story": "Rachel Argamani was remembered for reading books in five languages and for teaching newcomers. Family accounts connect her with Tehran before she settled in Israel. She died in 2018. Her birth surname is unknown.",
-  "notes": "The family spells the name Argamani. Rachel’s birth surname is unknown.",
-  "facts": [],
+  "story": "Rachel was born in Tehran to Russian Jewish parents. In 1947, aged 21, she came to Palestine alone and illegally, leaving her parents and younger sister behind. She spoke English, French, Russian and Farsi, learned Hebrew at evening classes, and as a member of the Irgun took part in the capture of Jaffa. In the IDF Air Force she was a sergeant in charge of sixty women folding parachutes. She married David in 1949. She was remembered for reading in five languages and for teaching newcomers.",
+  "notes": "The 2025 family genealogy gives her maiden name as “Zimmerfelf”, probably a typing error for Zimmerfeld; no record has been checked.",
+  "facts": [
+   [
+    "Birth",
+    "25 Nov 1926 · Tehran, Iran"
+   ],
+   [
+    "Aliyah",
+    "1947 (illegal immigration)"
+   ],
+   [
+    "Military service",
+    "Irgun (capture of Jaffa, 1948); Sergeant, IDF Air Force"
+   ],
+   [
+    "Marriage",
+    "David Haim Argamany · 29 Jun 1949"
+   ],
+   [
+    "Death",
+    "14 Jun 2018"
+   ]
+  ],
   "sources": [
-   "famnotes"
+   "famnotes",
+   "rothtree"
   ],
   "origin": "",
   "status": "Deceased"
@@ -864,42 +921,37 @@
   "deceasedNote": "Brother of Max Spiro (born 1884). Raised children born 1914–1919."
  },
  "miriam": {
-  "name": "Miriam Spiro",
+  "name": "Miriam Argamany",
   "sex": "F",
-  "family": "spiro",
+  "family": "argamani",
   "aka": [
-   "מרים ספירו"
+   "Miriam Shakaroff"
   ],
-  "dates": "c. 1893–1963",
-  "parents": [],
-  "partners": [],
-  "related": [
-   "chaim"
+  "dates": "1927–1998",
+  "parents": [
+   "",
+   ""
   ],
-  "story": "Miriam and Chaim took the three Spiro children into their home. Minnie asked both of them about traveling in 1937.",
-  "notes": "Possible grave: Miriam Spiro, died 19 June 1963 aged 70, Pinelands 1, Cape Town (UCT 25143). The index gives no relationships. Her gravestone stands beside Hyman’s and reads “Miriam daughter of Reb Yechezkel”, died 7 Tammuz 5723, which is 29 June 1963; the UCT index’s 19 June is a slip. She is remembered as “a devoted aunt and sister”.",
+  "partners": [
+   "george"
+  ],
+  "related": [],
+  "story": "Miriam Shakaroff, wife of George Argamany.",
+  "notes": "",
   "facts": [
    [
-    "Hebrew name",
-    "Miriam bat Yechezkel (gravestone)"
+    "Birth",
+    "8 Aug 1927"
    ],
    [
     "Death",
-    "29 Jun 1963 · Cape Town"
-   ],
-   [
-    "Burial",
-    "Pinelands Jewish Cemetery No. 1, beside Hyman Spiro"
+    "30 Aug 1998"
    ]
   ],
   "sources": [
-   "memo",
-   "pinespiro",
-   "egspiro"
+   "rothtree"
   ],
-  "origin": "",
-  "status": "Presumed deceased: Wife of Chaim Spiro. Raised children born 1914–1919.",
-  "deceasedNote": "Wife of Chaim Spiro. Raised children born 1914–1919."
+  "status": "Deceased"
  },
  "mh8": {
   "name": "Adolph Edward Barron",
@@ -5847,5 +5899,875 @@
   ],
   "status": "Presumed deceased",
   "deceasedNote": "A first cousin of Isaac Moss’s children, of a generation born before 1926."
+ },
+ "hdroit": {
+  "name": "Haim David Roitman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "rivroit"
+  ],
+  "related": [],
+  "story": "The earliest ancestor of the Argamany and Rothman families: Haim David Roitman of Bessarabia, father of eight children who went to Israel, the United States or stayed behind.",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Grandfather of people born in the 1920s."
+ },
+ "rivroit": {
+  "name": "Rivka Roitman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Rachel"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "hdroit"
+  ],
+  "related": [],
+  "story": "Wife of Haim David Roitman, remembered as Rivka (Rachel).",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Grandmother of people born in the 1920s."
+ },
+ "froim": {
+  "name": "Froim Roitman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [
+   "hanza"
+  ],
+  "related": [],
+  "story": "Eldest-listed son of Haim David and Rivka Roitman; he stayed in Bessarabia.",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Father of children born 1907–1914."
+ },
+ "hanza": {
+  "name": "Hanza Sorozkia",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Hanza Roitman"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "froim"
+  ],
+  "related": [],
+  "story": "Wife of Froim Roitman.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Mother of children born 1907–1914."
+ },
+ "tsila": {
+  "name": "Tsila Roitman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Daughter of Haim David and Rivka Roitman; she stayed in Bessarabia.",
+  "notes": "Her husband is listed only as “Motel (?)”.",
+  "facts": [
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Of the generation of siblings born about 1889–1914."
+ },
+ "sarahr": {
+  "name": "Sarah Solow",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Sarah Rothman",
+   "Sarah Roitman"
+  ],
+  "dates": "1896–1935",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [
+   "irwins"
+  ],
+  "related": [],
+  "story": "Sarah Roitman went to the United States, where the family name became Rothman, and married Irwin Solow.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "5 May 1896"
+   ],
+   [
+    "Death",
+    "11 Nov 1935"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "irwins": {
+  "name": "Irwin Solow",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1895–1934",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "sarahr"
+  ],
+  "related": [],
+  "story": "Husband of Sarah Roitman (Rothman) in the United States.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "25 Dec 1895"
+   ],
+   [
+    "Death",
+    "24 Jun 1934"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "moshe": {
+  "name": "Moshe Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [
+   "Moshe Roitman"
+  ],
+  "dates": "",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Haim David and Rivka Roitman; he went to the United States and became a Rothman.",
+  "notes": "His wife is listed only as “Doris (?)”.",
+  "facts": [
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Of the generation of siblings born about 1889–1914."
+ },
+ "samr": {
+  "name": "Samuel Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [
+   "Simha Roitman"
+  ],
+  "dates": "1889–1972",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [
+   "mollie"
+  ],
+  "related": [],
+  "story": "Samuel (Simha) Roitman settled in the United States as Samuel Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "7 Mar 1889"
+   ],
+   [
+    "Death",
+    "23 Feb 1972"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "mollie": {
+  "name": "Mollie Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Mollie Fireman"
+  ],
+  "dates": "1900–1988",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "samr"
+  ],
+  "related": [],
+  "story": "Mollie Fireman, wife of Samuel Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "5 May 1900"
+   ],
+   [
+    "Death",
+    "31 Jan 1988"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "golda": {
+  "name": "Golda Roitman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "She stayed in Bessarabia and did not marry, according to the family genealogy.",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Of the generation of siblings born about 1889–1914."
+ },
+ "meir": {
+  "name": "Meir Roitman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [
+   "haia"
+  ],
+  "related": [],
+  "story": "Meir Roitman left Romania with his wife and two sons on the last ship to Istanbul in 1941, and travelled overland through Turkey, Syria and Lebanon to Palestine.",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Israel"
+   ],
+   [
+    "Aliyah",
+    "11 Mar 1941, with his wife and sons"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Father of sons born 1923 and 1925."
+ },
+ "haia": {
+  "name": "Haia Roitman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Clara Shnirman",
+   "Haia Shnirman"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "meir"
+  ],
+  "related": [],
+  "story": "Haia (Clara) Shnirman, wife of Meir Roitman and mother of George and David Argamany.",
+  "notes": "",
+  "facts": [
+   [
+    "Residence",
+    "Israel"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Mother of sons born 1923 and 1925."
+ },
+ "maxr": {
+  "name": "Max Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [
+   "Yehiel Michel Roitman"
+  ],
+  "dates": "1900–1978",
+  "parents": [
+   "hdroit",
+   "rivroit"
+  ],
+  "partners": [
+   "idaw"
+  ],
+  "related": [],
+  "story": "Max (Yehiel Michel) Roitman, youngest of the eight, settled in the United States as Max Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "12 Feb 1900"
+   ],
+   [
+    "Death",
+    "25 Dec 1978"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "idaw": {
+  "name": "Ida Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Ida Weber",
+   "Aydel Weber"
+  ],
+  "dates": "1907–1999",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "maxr"
+  ],
+  "related": [],
+  "story": "Ida (Aydel) Weber, wife of Max Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "12 May 1907"
+   ],
+   [
+    "Death",
+    "12 Feb 1999"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "lizak": {
+  "name": "Liza Krupnik",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Liza Roitman"
+  ],
+  "dates": "1907–1988",
+  "parents": [
+   "froim",
+   "hanza"
+  ],
+  "partners": [
+   "josk"
+  ],
+  "related": [],
+  "story": "Daughter of Froim Roitman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "20 Dec 1907"
+   ],
+   [
+    "Death",
+    "20 Jul 1988"
+   ],
+   [
+    "Residence",
+    "Bessarabia"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "josk": {
+  "name": "Joseph Krupnik",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1899–1970",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "lizak"
+  ],
+  "related": [],
+  "story": "Husband of Liza Roitman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "1 Dec 1899"
+   ],
+   [
+    "Death",
+    "16 May 1970"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "tovah": {
+  "name": "Tovah Belenky",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Tovah Roitman"
+  ],
+  "dates": "1911–2000",
+  "parents": [
+   "froim",
+   "hanza"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Daughter of Froim Roitman; she settled in Israel.",
+  "notes": "Married to Abraham Belinky.",
+  "facts": [
+   [
+    "Birth",
+    "31 Dec 1911"
+   ],
+   [
+    "Death",
+    "15 Feb 2000"
+   ],
+   [
+    "Residence",
+    "Israel"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "isia": {
+  "name": "Isia Malamud",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Isia Roitman"
+  ],
+  "dates": "1914–1989",
+  "parents": [
+   "froim",
+   "hanza"
+  ],
+  "partners": [
+   "kopel"
+  ],
+  "related": [],
+  "story": "Daughter of Froim Roitman; she settled in Israel.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "29 Jan 1914"
+   ],
+   [
+    "Death",
+    "2 Dec 1989"
+   ],
+   [
+    "Residence",
+    "Israel"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "kopel": {
+  "name": "Kopel Malamud",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1908–1997",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "isia"
+  ],
+  "related": [],
+  "story": "Husband of Isia Roitman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "15 Dec 1908"
+   ],
+   [
+    "Death",
+    "28 Feb 1997"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "edsol": {
+  "name": "Edward Irwin Solow",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1922–2006",
+  "parents": [
+   "irwins",
+   "sarahr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Irwin and Sarah Solow.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "20 Sep 1922"
+   ],
+   [
+    "Death",
+    "23 Aug 2006"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "chsol": {
+  "name": "Charles Louis Solow",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1924–2004",
+  "parents": [
+   "irwins",
+   "sarahr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Irwin and Sarah Solow.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "8 Aug 1924"
+   ],
+   [
+    "Death",
+    "27 Jan 2004"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "dosol": {
+  "name": "Donald Raymond Solow",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1927–2005",
+  "parents": [
+   "irwins",
+   "sarahr"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Irwin and Sarah Solow.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "8 Jul 1927"
+   ],
+   [
+    "Death",
+    "11 Oct 2005"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "rhea": {
+  "name": "Rhea Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1924–2004",
+  "parents": [
+   "samr",
+   "mollie"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Daughter of Samuel and Mollie Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "15 Dec 1924"
+   ],
+   [
+    "Death",
+    "2 Oct 2004"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "herbr": {
+  "name": "Herbert David Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1929–2005",
+  "parents": [
+   "samr",
+   "mollie"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Samuel and Mollie Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "11 Sep 1929"
+   ],
+   [
+    "Death",
+    "21 May 2005"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "irvr": {
+  "name": "Irving Nathan Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "1935–2019",
+  "parents": [
+   "maxr",
+   "idaw"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Son of Max and Ida Rothman.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "10 Apr 1935"
+   ],
+   [
+    "Death",
+    "22 Apr 2019"
+   ],
+   [
+    "Residence",
+    "U.S.A."
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
+ },
+ "george": {
+  "name": "George Argamany",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [
+   "George Tzwi Roitman"
+  ],
+  "dates": "1923–1998",
+  "parents": [
+   "meir",
+   "haia"
+  ],
+  "partners": [
+   "miriam"
+  ],
+  "related": [],
+  "story": "George Tzwi Roitman, David’s elder brother, came to Palestine with him in 1941 and later settled in Canada, keeping the Hebrew name Argamany.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "11 Sep 1923"
+   ],
+   [
+    "Death",
+    "23 Aug 1998"
+   ],
+   [
+    "Residence",
+    "Canada"
+   ]
+  ],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Deceased"
  }
 }
