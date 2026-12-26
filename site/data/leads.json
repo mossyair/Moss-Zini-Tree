@@ -199,7 +199,7 @@
  {
   "question": "Where did Asia and Salomon Szymson take their degrees?",
   "status": "Partly answered",
-  "summary": "Salomon: the Library of Congress catalogue lists a 1934 University of Lyon thesis in photographic chemistry by “S. Szymson”, which fits him (probable). Asia: Yad Vashem holds a copy of her thesis; a web search summary, not yet confirmed in a catalogue, describes it as a 1934 Strasbourg medical thesis printed in Lyon.",
+  "summary": "Salomon: the Library of Congress catalogue lists a 1934 University of Lyon thesis in photographic chemistry by “S. Szymson”, which fits him (probable). Asia: her granddaughter’s Page of Testimony, now opened as an image, says “phd. 1934 University of Strasbourg”; the memoir says Lyon. A thesis printed in Lyon for Strasbourg would explain both.",
   "next": "Confirm Asia’s thesis in the French union catalogue SUDOC or the BnF catalogue (both unreachable from here).",
   "refs": "nucsal, yvasia, yvsal, memo2",
   "url": "https://www.sudoc.abes.fr/"

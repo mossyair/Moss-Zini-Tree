@@ -5107,6 +5107,10 @@
    [
     "Education",
     "Medical degree, Lyon (memoir)"
+   ],
+   [
+    "Bund",
+    "Member of the labour Bund in Warsaw; active in the ghetto resistance, probably imprisoned in the Pawiak (Page of Testimony)"
    ]
   ],
   "sources": [
@@ -5125,27 +5129,43 @@
   ],
   "dates": "1910–1943",
   "parents": [
-   "",
-   ""
+   "szaja",
+   "debled"
   ],
   "partners": [
    "salsz"
   ],
   "related": [],
-  "story": "A pediatrician from Łódź, whose family ran a chemical factory. She took her PhD at Lyon in 1934, the same year as her husband. She died in the Warsaw ghetto in 1943, apparently on the day her daughter reached safety.",
+  "story": "A doctor from Łódź, daughter of Szaja Rudzki and Debora Leder, whose family ran a chemical factory. She took her medical doctorate in 1934 and her medical board examinations in Wilno in 1935. In the Warsaw ghetto she lived with her husband at Świętojerska 34. On 18 January 1943, the first day of the January Aktion, she was shot for protesting the selection for Treblinka, apparently on the day her daughter reached safety.",
   "notes": "Her brother Chaim (Henryk) Rudzki, living outside the ghetto under a Polish name, arranged for Talma to be smuggled out.",
   "facts": [
    [
+    "Birth",
+    "24 Nov 1910 · Łódź (Page of Testimony; birth certificate copy held by Yad Vashem)"
+   ],
+   [
+    "Residence",
+    "Ogrodowa 7/9/11, Łódź"
+   ],
+   [
+    "Youth movement",
+    "Herzliya youth organisation, Łódź, 1920s"
+   ],
+   [
     "Education",
-    "PhD, Lyon, 1934"
+    "Medical doctorate, 1934: Strasbourg according to her Page of Testimony, Lyon according to the memoir"
+   ],
+   [
+    "Medical boards",
+    "Wilno, 1935, while expecting her daughter (Page of Testimony)"
+   ],
+   [
+    "Wartime",
+    "Warsaw ghetto, Świętojerska 34"
    ],
    [
     "Death",
-    "1943 · Warsaw ghetto (memoir)"
-   ],
-   [
-    "Birth",
-    "1910 · Łódź (birth certificate copy held by Yad Vashem)"
+    "18 Jan 1943 · Warsaw ghetto; shot during the SS Aktion for protesting the selection for Treblinka (Page of Testimony)"
    ]
   ],
   "sources": [
@@ -6239,7 +6259,7 @@
   "facts": [
    [
     "Birth",
-    "1881 (one page says 1883) · Samoileuca, Dondușeni or Soroca, Bessarabia; the pages differ"
+    "1881 (one page says 1883) · Samalyovka (Самалёвка), Soroca district, on his daughter’s page; other pages give Dondușeni or Soroca"
    ],
    [
     "Occupation",
@@ -9880,15 +9900,15 @@
   "facts": [
    [
     "Birth",
-    "1902 · Soroca; son of Gershon (Hershun) and Hitza"
+    "1902 · Soroca; son of Gershon and Eidel (Russian page) or Hitza (as the Hebrew page is indexed)"
    ],
    [
     "Occupation",
-    "Engineer"
+    "Engineer (Hebrew page); private entrepreneur (Russian page)"
    ],
    [
     "Death",
-    "1941 · Chechelnik, Transnistria (wife’s page)"
+    "Nov–Dec 1941 · ghetto of Chechelnik, Vinnytsia region, Transnistria (wife’s page)"
    ]
   ],
   "sources": [
@@ -14376,5 +14396,67 @@
    "zinilet"
   ],
   "status": "Deceased"
+ },
+ "szaja": {
+  "name": "Szaja Rudzki",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [
+   "Shaya Rudzki"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "debled"
+  ],
+  "related": [],
+  "story": "Father of Asia Szymson of Łódź. The family memoir says the Rudzkis ran a chemical factory in Łódź.",
+  "notes": "Named only on his daughter’s Page of Testimony (image inspected). Nothing else is yet known of him.",
+  "facts": [
+   [
+    "Residence",
+    "Łódź, Poland"
+   ]
+  ],
+  "sources": [
+   "yvasia",
+   "memo2"
+  ],
+  "status": "Named on one Page of Testimony (supported for the name only)",
+  "deceasedNote": "Father of a woman born in 1910."
+ },
+ "debled": {
+  "name": "Debora Leder",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [
+   "Debora Rudzka",
+   "Deborah Lederer"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "szaja"
+  ],
+  "related": [],
+  "story": "Mother of Asia Szymson of Łódź.",
+  "notes": "Named only on her daughter’s Page of Testimony, where the typed “Lederer” is corrected by hand to LEDER.",
+  "facts": [
+   [
+    "Residence",
+    "Łódź, Poland"
+   ]
+  ],
+  "sources": [
+   "yvasia"
+  ],
+  "status": "Named on one Page of Testimony (supported for the name only)",
+  "deceasedNote": "Mother of a woman born in 1910."
  }
 }
