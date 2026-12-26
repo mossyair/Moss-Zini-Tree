@@ -6034,7 +6034,9 @@
    "hdroit",
    "rivroit"
   ],
-  "partners": [],
+  "partners": [
+   "motel"
+  ],
   "related": [],
   "story": "Daughter of Haim David and Rivka Roitman; she stayed in Bessarabia.",
   "notes": "Her husband is listed only as “Motel (?)”.",
@@ -6131,7 +6133,9 @@
    "hdroit",
    "rivroit"
   ],
-  "partners": [],
+  "partners": [
+   "doris"
+  ],
   "related": [],
   "story": "Son of Haim David and Rivka Roitman; he went to the United States and became a Rothman.",
   "notes": "His wife is listed only as “Doris (?)”.",
@@ -6457,7 +6461,9 @@
    "froim",
    "hanza"
   ],
-  "partners": [],
+  "partners": [
+   "abrb"
+  ],
   "related": [],
   "story": "Daughter of Froim Roitman; she settled in Israel.",
   "notes": "Married to Abraham Belinky.",
@@ -6663,7 +6669,9 @@
    "samr",
    "mollie"
   ],
-  "partners": [],
+  "partners": [
+   "marinl"
+  ],
   "related": [],
   "story": "Daughter of Samuel and Mollie Rothman.",
   "notes": "",
@@ -6846,7 +6854,7 @@
   "aka": [],
   "dates": "",
   "parents": [
-   "",
+   "abrb",
    "tovah"
   ],
   "partners": [
@@ -7033,7 +7041,9 @@
    "marcelb",
    "tamarab"
   ],
-  "partners": [],
+  "partners": [
+   "adab"
+  ],
   "related": [],
   "story": "",
   "notes": "",
@@ -7100,7 +7110,10 @@
    "marcelb",
    "tamarab"
   ],
-  "partners": [],
+  "partners": [
+   "dinay",
+   "inab"
+  ],
   "related": [],
   "story": "",
   "notes": "",
@@ -7358,7 +7371,7 @@
   "dates": "",
   "parents": [
    "michaelb",
-   ""
+   "dinay"
   ],
   "partners": [],
   "related": [],
@@ -7492,7 +7505,10 @@
    "edsol",
    "hopes"
   ],
-  "partners": [],
+  "partners": [
+   "richh",
+   "michaela"
+  ],
   "related": [],
   "story": "",
   "notes": "",
@@ -7623,7 +7639,7 @@
   "aka": [],
   "dates": "",
   "parents": [
-   "",
+   "richh",
    "debras"
   ],
   "partners": [
@@ -9086,5 +9102,636 @@
   ],
   "living": true,
   "status": "Living"
+ },
+ "marcyr": {
+  "name": "Marcy Lynn Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "irvr",
+   "havar"
+  ],
+  "partners": [
+   "tammyp"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "tammyp": {
+  "name": "Tammy Pye",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "marcyr"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "michalk2": {
+  "name": "Michal Krupnik",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yurik",
+   "kathyk"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "arielk": {
+  "name": "Ariel David Krupnik",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yurik",
+   "kathyk"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "adab": {
+  "name": "Ada Belenky",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "arkadib"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "maximb": {
+  "name": "Maxim Belenky",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "arkadib",
+   "adab"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "dinab": {
+  "name": "Dina Belenky",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "arkadib",
+   ""
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "christb": {
+  "name": "Christina Belenky",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "arkadib",
+   ""
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "dinay": {
+  "name": "Dina Yasina",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "michaelb"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "inab": {
+  "name": "Ina Belenky",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "michaelb"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "linoyc": {
+  "name": "Linoy Chernis",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "vitalic",
+   "marinac"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "aviv": {
+  "name": "Aviv Yoselevski",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "asafy",
+   "ronik"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "lilyy": {
+  "name": "Lily Yoselevski",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "asafy",
+   "ronik"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "richh": {
+  "name": "Richard Hurwitz",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "debras"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "michaela": {
+  "name": "Michael Adsit",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "debras"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "atticusf": {
+  "name": "Atticus Arthur Forstater",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "maxf",
+   "laurenf"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "chloea": {
+  "name": "Chloe Miriam Argamany",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "oriea",
+   "irenaa"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "elia": {
+  "name": "Eli George Argamany",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "oriea",
+   "irenaa"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "russellr": {
+  "name": "Russell Barnett Rothman Breedlove",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "sabiner",
+   "amyb"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "francesr": {
+  "name": "Frances Eleanor Currinder Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "adamr",
+   "marianc"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "junoc": {
+  "name": "Juno Comeau",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   "chloer"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "torz": {
+  "name": "Tor Moss Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "lillianz": {
+  "name": "Lillian Moss Zini",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "oriyanz": {
+  "name": "Oriyan Moss Zini",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "yair",
+   "dan"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "living": true,
+  "status": "Living"
+ },
+ "abrb": {
+  "name": "Abraham Belinky",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "tovah"
+  ],
+  "related": [],
+  "story": "Husband of Tovah Roitman.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Husband of Tovah Roitman (1911–2000); the genealogy gives no dates."
+ },
+ "motel": {
+  "name": "Motel",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "tsila"
+  ],
+  "related": [],
+  "story": "Husband of Tsila Roitman; only his given name is recorded, with a question mark.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Husband of Tsila Roitman, of the generation born about 1889–1914."
+ },
+ "doris": {
+  "name": "Doris Rothman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "moshe"
+  ],
+  "related": [],
+  "story": "Wife of Moshe Rothman; only her given name is recorded, with a question mark.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Wife of Moshe Rothman, of the generation born about 1889–1914."
+ },
+ "unkroth": {
+  "name": "Unknown son Rothman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "moshe",
+   "doris"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "A son of Moshe Rothman, whose name the family genealogy does not record.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Son of Moshe Rothman (generation born about 1889–1914)."
+ },
+ "marinl": {
+  "name": "Marin Levy",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "rhea"
+  ],
+  "related": [],
+  "story": "First husband of Rhea Rothman.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "rothtree"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Husband of Rhea Rothman (1924–2004); the genealogy gives no dates."
  }
 }
