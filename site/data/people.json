@@ -6174,8 +6174,12 @@
   "name": "Froim Roitman",
   "sex": "M",
   "family": "argamani",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "Efraim Roitman",
+   "Froim Rutman",
+   "Froim Rotman"
+  ],
+  "dates": "1881–1941",
   "parents": [
    "hdroit",
    "rivroit"
@@ -6184,26 +6188,40 @@
    "hanza"
   ],
   "related": [],
-  "story": "Eldest-listed son of Haim David and Rivka Roitman; he stayed in Bessarabia.",
-  "notes": "",
+  "story": "Froim Roitman, eldest-listed son of Haim David and Rivka, was a farmer at Soroca and stayed in Bessarabia. He was murdered in 1941, in the first weeks after the German and Romanian armies retook the province; his daughter Tova recorded that he was shot at Căsăuți.",
+  "notes": "Four Pages of Testimony, from two informants (his nephew David and his daughter Tova). The daughter’s pages name his parents as Haim David and Rachel Rivka, matching the family genealogy.",
   "facts": [
    [
+    "Birth",
+    "1881 (one page says 1883) · Samoileuca, Dondușeni or Soroca, Bessarabia; the pages differ"
+   ],
+   [
+    "Occupation",
+    "Agriculturist"
+   ],
+   [
     "Residence",
-    "Bessarabia"
+    "Soroca, Bessarabia"
+   ],
+   [
+    "Death",
+    "1941 · murdered; his daughter’s page says shot at Căsăuți, near Soroca, in July 1941; David’s page says Transnistria"
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "yvfroim"
   ],
-  "status": "Presumed deceased",
-  "deceasedNote": "Father of children born 1907–1914."
+  "status": "Murdered 1941 (supported)"
  },
  "hanza": {
   "name": "Hanza Sorozkia",
   "sex": "F",
   "family": "argamani",
   "aka": [
-   "Hanza Roitman"
+   "Hanza Roitman",
+   "Khantza Sorotzkaya",
+   "Hantzia Roitman"
   ],
   "dates": "",
   "parents": [
@@ -6215,10 +6233,11 @@
   ],
   "related": [],
   "story": "Wife of Froim Roitman.",
-  "notes": "",
+  "notes": "Her husband’s Pages of Testimony give her maiden name as Sorotzkaya. No page for her was found.",
   "facts": [],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "yvfroim"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Mother of children born 1907–1914."
@@ -6497,15 +6516,15 @@
   ],
   "dates": "",
   "parents": [
-   "",
-   ""
+   "abrsh",
+   "estsh"
   ],
   "partners": [
    "meir"
   ],
   "related": [],
   "story": "Haia (Clara) Shnirman, wife of Meir Roitman and mother of George and David Argamany.",
-  "notes": "",
+  "notes": "Her parents are given as Abraham and Esther Shnirman on the probable ground that her son David called Shmiel Shnirman, son of Abraham and Esther, his uncle. Not yet confirmed by a record naming her parents.",
   "facts": [
    [
     "Residence",
@@ -6513,7 +6532,8 @@
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "yvshnir"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Mother of sons born 1923 and 1925."
@@ -6667,7 +6687,10 @@
   "sex": "F",
   "family": "argamani",
   "aka": [
-   "Tovah Roitman"
+   "Tovah Roitman",
+   "Tova Belenkaya",
+   "Tova Bilenki",
+   "Tuba Belenki"
   ],
   "dates": "1911–2000",
   "parents": [
@@ -6692,10 +6715,16 @@
    [
     "Residence",
     "Israel"
+   ],
+   [
+    "Testimony",
+    "Submitted Pages of Testimony to Yad Vashem for her father and her husband"
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "yvfroim",
+   "yvbel"
   ],
   "status": "Deceased"
  },
@@ -9781,8 +9810,12 @@
   "name": "Abraham Belinky",
   "sex": "M",
   "family": "argamani",
-  "aka": [],
-  "dates": "",
+  "aka": [
+   "Avraham Bilenki",
+   "Abraham Belenky",
+   "Abram Belenki"
+  ],
+  "dates": "1902–1941",
   "parents": [
    "",
    ""
@@ -9793,12 +9826,25 @@
   "related": [],
   "story": "Husband of Tovah Roitman.",
   "notes": "",
-  "facts": [],
-  "sources": [
-   "rothtree"
+  "facts": [
+   [
+    "Birth",
+    "1902 · Soroca; son of Gershon (Hershun) and Hitza"
+   ],
+   [
+    "Occupation",
+    "Engineer"
+   ],
+   [
+    "Death",
+    "1941 · Chechelnik, Transnistria (wife’s page)"
+   ]
   ],
-  "status": "Presumed deceased",
-  "deceasedNote": "Husband of Tovah Roitman (1911–2000); the genealogy gives no dates."
+  "sources": [
+   "rothtree",
+   "yvbel"
+  ],
+  "status": "Murdered 1941 (supported)"
  },
  "motel": {
   "name": "Motel",
@@ -13685,5 +13731,175 @@
   ],
   "living": true,
   "status": "Living status unknown"
+ },
+ "abrsh": {
+  "name": "Abraham Shnirman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "estsh"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "Named only as Shmiel Shnirman’s father. If Shmiel was Haia’s brother, as David’s word “uncle” and the shared surname suggest, Abraham was David’s grandfather (probable).",
+  "facts": [],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Father of a man who was married with children by the 1930s."
+ },
+ "estsh": {
+  "name": "Esther Shnirman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "abrsh"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "Named only as Shmiel Shnirman’s mother; her maiden name is not known.",
+  "facts": [],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Presumed deceased",
+  "deceasedNote": "Mother of a man who was married with children by the 1930s."
+ },
+ "shmsh": {
+  "name": "Shmiel Shnirman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [
+   "Shmuel Shnirman"
+  ],
+  "dates": "–1944",
+  "parents": [
+   "abrsh",
+   "estsh"
+  ],
+  "partners": [
+   "lubash"
+  ],
+  "related": [],
+  "story": "Shmiel Shnirman of Ataki, David Argamany’s uncle, was lost in the Black Sea in July 1944 with his wife Luba and their daughters Frunia and Bella.",
+  "notes": "David called him “uncle”; the shared surname makes him probably a brother of David’s mother Haia. The date, 24 July 1944, is close to but not the same as the sinking of the refugee ship Mefküre (5 August 1944), which carried Jews from Romania; any link is only possible.",
+  "facts": [
+   [
+    "Birth",
+    "Ataki, Bessarabia"
+   ],
+   [
+    "Death",
+    "24 Jul 1944 · Black Sea (Page of Testimony)"
+   ]
+  ],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Murdered 1944 (supported)"
+ },
+ "lubash": {
+  "name": "Luba Shnirman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "–1944",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "shmsh"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "Ataki, Bessarabia"
+   ],
+   [
+    "Death",
+    "24 Jul 1944 · Black Sea (Page of Testimony)"
+   ]
+  ],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Murdered 1944 (supported)"
+ },
+ "frunsh": {
+  "name": "Frunia Shnirman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [
+   "Fronia Shnirman"
+  ],
+  "dates": "c. 1935–1944",
+  "parents": [
+   "shmsh",
+   "lubash"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "Also listed, as Fronia Shnirman of Ataki, in the Ataki Yizkor book (Tel Aviv, 1993), an independent source.",
+  "facts": [
+   [
+    "Birth",
+    "Ataki, Bessarabia; aged 9 in 1944"
+   ],
+   [
+    "Death",
+    "24 Jul 1944 · Black Sea"
+   ]
+  ],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Murdered 1944 (supported)"
+ },
+ "bellsh": {
+  "name": "Bella Shnirman",
+  "sex": "F",
+  "family": "argamani",
+  "aka": [],
+  "dates": "c. 1939–1944",
+  "parents": [
+   "shmsh",
+   "lubash"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "Ataki, Bessarabia; aged 5 in 1944"
+   ],
+   [
+    "Death",
+    "24 Jul 1944 · Black Sea"
+   ]
+  ],
+  "sources": [
+   "yvshnir"
+  ],
+  "status": "Murdered 1944 (supported)"
  }
 }
