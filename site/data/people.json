@@ -4975,10 +4975,6 @@
     "1908 (1909 on one page) · Wilno"
    ],
    [
-    "Education",
-    "Medicine and PhD, Lyon, 1934"
-   ],
-   [
     "Residence",
     "Strasbourg, France, before the war"
    ],
@@ -4989,11 +4985,20 @@
    [
     "Death",
     "1943 · Warsaw ghetto; shot (Page of Testimony)"
+   ],
+   [
+    "Education",
+    "Doctorate, University of Lyon, 1934: thesis on the oxidation of photographic developers by silver bromide (Library of Congress catalogue; probable)"
+   ],
+   [
+    "Education",
+    "Medical degree, Lyon (memoir)"
    ]
   ],
   "sources": [
    "memo2",
-   "yvsal"
+   "yvsal",
+   "nucsal"
   ],
   "status": "Supported by the memoir and Yad Vashem records"
  },
@@ -5639,7 +5644,7 @@
   "partners": [],
   "related": [],
   "story": "Pyzer Cohen, who painted as Pyzer Cowen, was born in Stepney in 1904. Family memory and an art dealer’s biography both say he taught at the Slade School of Art, with his brother Ephraim following him; he showed at the New English Art Club in 1923 and had a studio address in Soho Square.",
-  "notes": "The register gives “Pyzer (Cohen) Cowen”. David Moss wrote that Pyzer Cohen, known as Cowen, became a teacher at the Slade School of Art. A later reader wrote “Reizen” beside the name.",
+  "notes": "The register gives “Pyzer (Cohen) Cowen”. David Moss wrote that Pyzer Cohen, known as Cowen, became a teacher at the Slade School of Art. A later reader wrote “Reizen” beside the name. Text-search leads, not yet checked against the page images: The Sketch reproduced his “Fleet Street to King’s Langley” among Royal Academy pictures, probably in 1937 (the dealer sells a picture titled “Office Interior – Fleet Street, Kings Langley”), and The Tatler calls him art editor of the Sporting and Dramatic News.",
   "facts": [
    [
     "Birth",
@@ -5650,12 +5655,16 @@
     "Painter; teacher at the Slade School of Art (family and dealer accounts)"
    ],
    [
+    "Residence",
+    "16a Soho Square, London (dealer)"
+   ],
+   [
     "Exhibition",
     "New English Art Club, 1923 (dealer)"
    ],
    [
-    "Residence",
-    "16a Soho Square, London (dealer)"
+    "Exhibition",
+    "Royal Academy summer exhibition, 1934: “A Provençal Villa”, no. 294 (Jewish Chronicle)"
    ]
   ],
   "sources": [
@@ -5663,7 +5672,8 @@
    "mossreg",
    "davlet",
    "cowenbio",
-   "fbmd"
+   "fbmd",
+   "jcra34"
   ],
   "status": "Presumed deceased (born more than 100 years ago)",
   "name": "Pyzer Cohen"

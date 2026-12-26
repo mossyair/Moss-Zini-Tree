@@ -1103,5 +1103,27 @@
   "images": [],
   "desc": "Asia Szymson née Rudzka, born in Łódź in 1910; married to Salomon; in the Warsaw ghetto; died there in 1943. The record combines two Pages of Testimony, her Lyon thesis, her birth certificate and photographs.",
   "reading": "Agrees with the memoir (Łódź, the 1934 Lyon thesis, death in the Warsaw ghetto in 1943) and adds her birth year, 1910. Yad Vashem holds a copy of her birth certificate, which was not opened here."
+ },
+ "nucsal": {
+  "title": "Salomon Szymson’s Lyon thesis in the Library of Congress catalogue",
+  "kind": "Library catalogue entry",
+  "when": "Thesis printed 1934; catalogued 1942–47",
+  "evidence": "Page of the printed catalogue, read in the Internet Archive’s OCR text of the scan.",
+  "credit": "National Union Catalog, supplement for 1 August 1942 – 31 December 1947, vol. 36, entry “Szymson, S.” (Library of Congress), digitised by the Internet Archive.",
+  "url": "https://archive.org/details/sim_national-union-catalog_august-1-1942-december-31-1947_36_supplement",
+  "images": [],
+  "desc": "“Szymson, S. … Sur les produits d’oxydation des révélateurs photographiques par le bromure d’argent. — L’influence de la nature et de la proportion de l’alcali sur le pouvoir réducteur des révélateurs photographiques. Lyon, Imprimeries réunies, 1934. … Thèse — Univ. de Lyon.” Subjects: photographic chemistry; silver bromide; photography, developing. (OCR, lightly corrected.)",
+  "reading": "A doctoral thesis in photographic chemistry by S. Szymson at the University of Lyon in 1934, the year and place the memoir gives for Salomon’s doctorate, and a chemistry subject that fits his Yad Vashem page (“chemical engineer”, “Dr. engineer”). Only the initial S. is given, so the identification is probable rather than certain."
+ },
+ "jcra34": {
+  "title": "Pyzer Cowen at the Royal Academy, 1934",
+  "kind": "Newspaper review",
+  "when": "11 May 1934",
+  "evidence": "Article read in the Internet Archive’s OCR text of the scanned issue.",
+  "credit": "The Jewish Chronicle, 11 May 1934, issue 3396, review of Jewish artists at the Royal Academy summer exhibition, digitised by the Internet Archive.",
+  "url": "https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1934-05-11_3396",
+  "images": [],
+  "desc": "In a review of work by Jewish artists at the Royal Academy (Burlington House): “… now pass to Gallery V. where Pyzer Cowen has ‘A Provençal Villa’ (No. 294) …”",
+  "reading": "Independent of the family accounts and the dealer’s biography: it shows Pyzer Cowen exhibiting at the Royal Academy summer exhibition in 1934. Two further leads come from text-search snippets not yet checked against the page: The Sketch reproduced his “Fleet Street to King’s Langley” among Royal Academy pictures (probably May 1937), and The Tatler calls him art editor of the (Illustrated) Sporting and Dramatic News."
  }
 }
