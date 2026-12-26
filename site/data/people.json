@@ -3799,8 +3799,8 @@
   "aka": [],
   "dates": "",
   "parents": [
-   "",
-   ""
+   "avzini",
+   "simzini"
   ],
   "partners": [],
   "related": [],
@@ -3820,8 +3820,8 @@
   "aka": [],
   "dates": "",
   "parents": [
-   "",
-   ""
+   "levsw",
+   "simsw"
   ],
   "partners": [],
   "related": [],
@@ -13908,5 +13908,139 @@
    "yvshnir"
   ],
   "status": "Murdered 1944 (supported)"
+ },
+ "avzini": {
+  "name": "Avraham Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [
+   "אברהם זיני"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "simzini"
+  ],
+  "related": [],
+  "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons and seven daughters, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. One son had gone ahead alone as a youth.",
+  "notes": "Reported by family testimony only; no record yet. Birth year not known.",
+  "facts": [
+   [
+    "Birth",
+    "Sefrou, Morocco (family testimony)"
+   ],
+   [
+    "Aliyah",
+    "1956, with most of his children; most settled in Jerusalem, some briefly in Beersheba (family testimony)"
+   ]
+  ],
+  "sources": [
+   "zinioral"
+  ],
+  "status": "Presumed deceased (reported)",
+  "deceasedNote": "Father of ten children, the eldest born before about 1932."
+ },
+ "simzini": {
+  "name": "Simcha Zini",
+  "sex": "F",
+  "family": "zini",
+  "aka": [
+   "שמחה"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "avzini"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "Wife of Avraham Zini. Her maiden name is not known. Reported by family testimony only.",
+  "facts": [
+   [
+    "Birth",
+    "Sefrou, Morocco (family testimony)"
+   ],
+   [
+    "Aliyah",
+    "1956 (family testimony)"
+   ]
+  ],
+  "sources": [
+   "zinioral"
+  ],
+  "status": "Presumed deceased (reported)",
+  "deceasedNote": "Mother of ten children, the eldest born before about 1932."
+ },
+ "levsw": {
+  "name": "Rabbi Levi Swissa",
+  "sex": "M",
+  "family": "zini",
+  "aka": [
+   "לוי סוויסה",
+   "Levi Suissa"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "simsw"
+  ],
+  "related": [],
+  "story": "Levi Swissa, a rabbi of Moroccan origin, served at a yeshiva in Alexandria before coming to the Land of Israel. He married Simcha of Meknes, much younger than he, in an arranged match, and they lived in the Old City of Jerusalem. He died young, at about 36. His grandson Levi Zini is named after him.",
+  "notes": "Reported by family testimony only; his Moroccan home town is not known. No record has been found online. His wife Simcha came from Meknes.",
+  "facts": [
+   [
+    "Origin",
+    "Morocco (town not known)"
+   ],
+   [
+    "Rabbi",
+    "At a yeshiva in Alexandria, Egypt"
+   ],
+   [
+    "Residence",
+    "Old City of Jerusalem"
+   ],
+   [
+    "Death",
+    "About age 36 (family testimony)"
+   ]
+  ],
+  "sources": [
+   "zinioral"
+  ],
+  "status": "Presumed deceased (reported)",
+  "deceasedNote": "Died young, at about 36, and was the grandfather of a living adult."
+ },
+ "simsw": {
+  "name": "Simcha",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "levsw"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
  }
 }
