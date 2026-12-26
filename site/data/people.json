@@ -3797,9 +3797,10 @@
   "sex": "M",
   "family": "zini",
   "aka": [
+   "Jedidiah Zini",
    "ידידיה זיני"
   ],
-  "dates": "–1991",
+  "dates": "1929–1991",
   "parents": [
    "avzini",
    "simzini"
@@ -3808,24 +3809,29 @@
    "sara"
   ],
   "related": [],
-  "story": "Yedidya Zini, second of the three sons of Avraham and Simcha Zini, was born in Sefrou, Morocco. As a youth he left home alone and came to the Land of Israel in 1947 or 1948 to fight for the Jewish state, years before his parents and siblings followed in 1956. He died in April 1991.",
+  "story": "Yedidya Zini, second of the three sons of Avraham and Simcha Zini, was born in Sefrou, Morocco. As a youth he left home alone and came to the Land of Israel in 1947 or 1948 to fight for the Jewish state, years before his parents and siblings followed in 1956. In 1951 he married Sara Swissa. He died on 4 April 1991.",
   "notes": "Everything here comes from his family; no record has yet been checked. The family remembers the ship as “Yardena” or possibly “Yehuda Halevi”, and holds a scanned document about it. The Yehuda Halevi sailed from Ténès, Algeria, on 11 May 1947 with 399 North African immigrants and was sent by the British to Cyprus; that is only a possible match.",
   "facts": [
    [
     "Birth",
-    "Sefrou, Morocco (family testimony)"
+    "1929 · Sefrou, Morocco (year from the family chart; town from family testimony)"
    ],
    [
     "Aliyah",
     "1947 or 1948, alone, as a youth (family testimony)"
    ],
    [
+    "Marriage",
+    "Sara Swissa · 1951 (family chart)"
+   ],
+   [
     "Death",
-    "April 1991 (family)"
+    "4 Apr 1991 (family chart)"
    ]
   ],
   "sources": [
-   "zinioral"
+   "zinioral",
+   "zinichart"
   ],
   "status": "Deceased"
  },
@@ -3834,9 +3840,10 @@
   "sex": "F",
   "family": "zini",
   "aka": [
-   "Sara Swissa"
+   "Sara Swissa",
+   "Sara Swisa"
   ],
-  "dates": "–2020",
+  "dates": "1931–2020",
   "parents": [
    "levsw",
    "simsw"
@@ -3845,16 +3852,25 @@
    "yed"
   ],
   "related": [],
-  "story": "Sara Zini was the daughter of Rabbi Levi Swissa, who had served at a yeshiva in Alexandria, and his wife Simcha, of Meknes; her parents lived in the Old City of Jerusalem. She married Yedidya Zini. She died in March 2020.",
-  "notes": "Her maiden name, Swissa, and her parents come from family testimony; no record has yet been checked.",
+  "story": "Sara Zini was the daughter of Rabbi Levi Swissa, who had served at a yeshiva in Alexandria, and his wife Simcha, of Meknes; her parents lived in the Old City of Jerusalem. Born in December 1931, she married Yedidya Zini in 1951 and died on 19 March 2020.",
+  "notes": "Her maiden name and parents come from family testimony and the family chart, which spells it Swisa; no original record has yet been checked.",
   "facts": [
    [
+    "Birth",
+    "25 Dec 1931 · Mandatory Palestine (family chart: “Israel”)"
+   ],
+   [
+    "Marriage",
+    "Yedidya Zini · 1951 (family chart)"
+   ],
+   [
     "Death",
-    "March 2020 (family)"
+    "19 Mar 2020 (family chart)"
    ]
   ],
   "sources": [
-   "zinioral"
+   "zinioral",
+   "zinichart"
   ],
   "status": "Deceased"
  },
@@ -13966,7 +13982,8 @@
    ]
   ],
   "sources": [
-   "zinioral"
+   "zinioral",
+   "zinichart"
   ],
   "status": "Presumed deceased (reported)",
   "deceasedNote": "Father of ten children, the eldest born before about 1932."
@@ -14000,7 +14017,8 @@
    ]
   ],
   "sources": [
-   "zinioral"
+   "zinioral",
+   "zinichart"
   ],
   "status": "Presumed deceased (reported)",
   "deceasedNote": "Mother of ten children, the eldest born before about 1932."
@@ -14023,7 +14041,7 @@
   ],
   "related": [],
   "story": "Levi Swissa, a rabbi of Moroccan origin, served at a yeshiva in Alexandria before coming to the Land of Israel. He married Simcha of Meknes, much younger than he, in an arranged match, and they lived in the Old City of Jerusalem. He died young, at about 36. His daughter Sara married Yedidya Zini, and their son Levi is named after him.",
-  "notes": "Reported by family testimony only; his Moroccan home town is not known. No record has been found online. His wife Simcha came from Meknes.",
+  "notes": "Reported by family testimony only; his Moroccan home town is not known. No record has been found online. His wife Simcha came from Meknes. The family chart gives his birthplace as Morocco. His daughter Sara was born in Mandatory Palestine in December 1931, so he was there by then.",
   "facts": [
    [
     "Origin",
@@ -14043,7 +14061,8 @@
    ]
   ],
   "sources": [
-   "zinioral"
+   "zinioral",
+   "zinichart"
   ],
   "status": "Presumed deceased (reported)",
   "deceasedNote": "Died young, at about 36, and was the grandfather of a living adult."
