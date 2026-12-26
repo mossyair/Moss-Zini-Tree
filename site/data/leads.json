@@ -237,11 +237,12 @@
  {
   "question": "What happened to Golda and Tsila Roitman, and how were the Shnirmans lost at sea?",
   "status": "Partly answered",
-  "summary": "Froim Roitman is now documented (murdered 1941). David Argamany’s Pages of Testimony also record his uncle Shmiel Shnirman’s family of Ataki, lost in the Black Sea on 24 July 1944. No page was found for Golda or Tsila Roitman, for Tsila’s husband Motel, or for Froim’s wife Khantza.",
-  "next": "The Ataki Yizkor book (“Memorial for Ataky”, Tel Aviv, 1993), at the National Library of Israel or the Yiddish Book Center; Yad Vashem’s ship lists for 1944 refugee sailings from Constanța; a Yad Vashem search by place for Soroca and Ataki Roitmans.",
+  "summary": "Froim Roitman is now documented (murdered 1941). David Argamany’s Pages of Testimony also record his uncle Shmiel Shnirman’s family of Ataki, lost in the Black Sea on 24 July 1944. No page was found for Golda or Tsila Roitman, for Tsila’s husband Motel, or for Froim’s wife Khantza. The Ataki monument list in the Yizkor book independently names Shmil, Liuba and Frunia Shnirman.",
+  "next": "The untranslated Hebrew and Yiddish chapters of the Ataki Yizkor book (scan at the Yiddish Book Center), including the chapter on the Tarbut school; Yad Vashem’s ship lists for 1944 refugee sailings from Constanța; a Yad Vashem search by place for Soroca and Ataki Roitmans.",
   "refs": [
    "yvfroim",
-   "yvshnir"
+   "yvshnir",
+   "ataky"
   ],
   "url": "https://collections.yadvashem.org/en/names/959340"
  }

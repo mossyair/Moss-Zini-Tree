@@ -1163,11 +1163,22 @@
   "title": "Pages of Testimony for the Shnirman family of Ataki",
   "kind": "Yad Vashem, Central Database of Shoah Victims’ Names: Pages of Testimony, and the Ataki Yizkor book list",
   "when": "Pages submitted by David Argamany (Roitman); Yizkor book published Tel Aviv, 1993",
-  "evidence": "Index records and their transcribed details were inspected online; images not viewed. All four pages are by one informant, David. The separate Yizkor book list (item 4992325, “Memorial for Ataky”, Tel Aviv 1993) names Fronia Shnirman of Ataki and is an independent witness for her.",
+  "evidence": "Index records and their transcribed details were inspected online; images not viewed. All four pages are by one informant, David. The separate Yizkor book list (item 4992325, “Memorial for Ataky”, Tel Aviv 1993) names Fronia Shnirman of Ataki and is an independent witness for her. The Ataki monument list in the same Yizkor book (necrology, p. 367) also names Shmil, Liuba and Frunia, so three of the four are independently attested.",
   "credit": "Yad Vashem, Jerusalem. Item IDs 958482 (Shmiel), 958921 (Luba), 959340 (Frunia), 959327 (Bella), 4992325 (Yizkor book).",
   "url": "https://collections.yadvashem.org/en/names/14059902",
   "images": [],
   "desc": "Shmiel Shnirman, born in Ataki, son of Abraham and Esther, David’s uncle; his wife Luba, born in Ataki; their daughters Frunia, 9, and Bella, 5. All four recorded as murdered in the Black Sea on 24 July 1944.",
   "reading": "958482: “Shmiel Shnirman was born in Ataki … Father’s first name Abraham, mother’s first name Esther … married to Luba … Place of death: Black Sea, 24/07/1944.” Submitter David Argamany Roitman, relationship: uncle."
+ },
+ "ataky": {
+  "title": "Memorial for Ataky: A Memorial Book for a Jewish Community in Bessarabia",
+  "kind": "Yizkor book (published memorial book), English translation online",
+  "when": "Tel Aviv, 1993; ed. Zrubavel Seker. Translated pages on JewishGen",
+  "evidence": "Two translated sections were read online. Pages 156–157, “The Rothmans – Genealogical Tree”, are David Argamany’s own compilation (dated 19 June 1991, revised 14 January 1993): an earlier edition of the same family tree, not independent of it. The necrology (pages 364–367), the names written on the Ataki Holocaust monument, is a community list and independent of David’s Pages of Testimony.",
+  "credit": "JewishGen Yizkor Book Project. Living people named in the 1993 tree are not added here beyond those already on the site.",
+  "url": "https://www.jewishgen.org/yizkor/Otaci/ota155.html",
+  "images": [],
+  "desc": "The 1993 tree lists the same eight children of Haim David Roitman and gives “David (Roitman – Argamany) – Rachel (Zimmerfeld)”. The necrology, page 367, lists SHNIRMAN Liuba, SHNIRMAN Frunia (female) and SHNIRMAN Shmil (male); no Roitman of this family is listed.",
+  "reading": "Necrology p. 367: “SHNIRMAN | Liuba … SHNIRMAN | Frunia | Female … SHNIRMAN | Shmil | Male”. Tree p. 157: “Compiled by David Argamany 06/19/1991 Rev.: 1/14/1993.”"
  }
 }

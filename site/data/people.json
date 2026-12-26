@@ -278,7 +278,8 @@
   "sources": [
    "famnotes",
    "rothtree",
-   "argvideo"
+   "argvideo",
+   "ataky"
   ],
   "origin": "",
   "status": "Deceased"
@@ -289,7 +290,7 @@
   "family": "argamani",
   "aka": [
    "Rachel Argamani",
-   "Rachel Zimmerfeld?",
+   "Rachel Zimmerfeld",
    "Savta Rachel",
    "רחל ארגמני"
   ],
@@ -303,7 +304,7 @@
   ],
   "related": [],
   "story": "Rachel was born in Tehran to Russian Jewish parents. In 1947, aged 21, she came to Palestine alone and illegally, leaving her parents and younger sister behind. She spoke English, French, Russian and Farsi, learned Hebrew at evening classes, and as a member of the Irgun took part in the capture of Jaffa. In the IDF Air Force she was a sergeant in charge of sixty women folding parachutes. She married David in 1949. She was remembered for reading in five languages and for teaching newcomers.",
-  "notes": "The 2025 family genealogy gives her maiden name as “Zimmerfelf”, probably a typing error for Zimmerfeld; no record has been checked. Her video testimony gives her parents’ birthplace as Russia; the transcript’s “born in Russia in 1920” cannot be right as heard and may mean they left Russia about 1920.",
+  "notes": "Her maiden name is printed as Zimmerfeld in David’s 1993 edition of the family tree (Ataki Yizkor book, p. 157); the 2025 copy’s “Zimmerfelf” is a typing error. Both come from David, so no independent record has yet confirmed it. Her video testimony gives her parents’ birthplace as Russia; the transcript’s “born in Russia in 1920” cannot be right as heard and may mean they left Russia about 1920.",
   "facts": [
    [
     "Birth",
@@ -361,7 +362,8 @@
   "sources": [
    "famnotes",
    "rothtree",
-   "argvideo"
+   "argvideo",
+   "ataky"
   ],
   "origin": "",
   "status": "Deceased"
@@ -6135,7 +6137,8 @@
    ]
   ],
   "sources": [
-   "rothtree"
+   "rothtree",
+   "ataky"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Grandfather of people born in the 1920s."
@@ -6210,7 +6213,8 @@
   ],
   "sources": [
    "rothtree",
-   "yvfroim"
+   "yvfroim",
+   "ataky"
   ],
   "status": "Murdered 1941 (supported)"
  },
@@ -13627,7 +13631,7 @@
   "deceasedNote": "Husband of Golda Rabinowitz, who was murdered in 1941–43; born more than a century ago."
  },
  "rfath": {
-  "name": "Rachel’s father",
+  "name": "Mr Zimmerfeld (Rachel’s father)",
   "sex": "M",
   "family": "argamani",
   "aka": [],
@@ -13641,7 +13645,7 @@
   ],
   "related": [],
   "story": "",
-  "notes": "Name not known. Rachel says he came to Persia from Odessa. Her maiden name is given as Zimmerfeld? in the compiled genealogy, which would be his surname, but no record has been checked.",
+  "notes": "Name not known. Rachel says he came to Persia from Odessa. Her maiden name, Zimmerfeld in David’s 1993 tree, would be his surname; no record has been checked.",
   "facts": [
    [
     "Origin",
@@ -13795,7 +13799,7 @@
   ],
   "related": [],
   "story": "Shmiel Shnirman of Ataki, David Argamany’s uncle, was lost in the Black Sea in July 1944 with his wife Luba and their daughters Frunia and Bella.",
-  "notes": "David called him “uncle”; the shared surname makes him probably a brother of David’s mother Haia. The date, 24 July 1944, is close to but not the same as the sinking of the refugee ship Mefküre (5 August 1944), which carried Jews from Romania; any link is only possible.",
+  "notes": "David called him “uncle”; the shared surname makes him probably a brother of David’s mother Haia. The date, 24 July 1944, is close to but not the same as the sinking of the refugee ship Mefküre (5 August 1944), which carried Jews from Romania; any link is only possible. Shmil and Liuba Shnirman are both on the Ataki monument list (Yizkor book, p. 367), independent of David’s pages.",
   "facts": [
    [
     "Birth",
@@ -13807,7 +13811,8 @@
    ]
   ],
   "sources": [
-   "yvshnir"
+   "yvshnir",
+   "ataky"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -13838,7 +13843,8 @@
    ]
   ],
   "sources": [
-   "yvshnir"
+   "yvshnir",
+   "ataky"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -13857,7 +13863,7 @@
   "partners": [],
   "related": [],
   "story": "",
-  "notes": "Also listed, as Fronia Shnirman of Ataki, in the Ataki Yizkor book (Tel Aviv, 1993), an independent source.",
+  "notes": "Also listed, as Frunia Shnirman, among the names on the Ataki Holocaust monument (Yizkor book necrology, p. 367), an independent source; the Yad Vashem Yizkor-list entry spells it Fronia.",
   "facts": [
    [
     "Birth",
@@ -13869,7 +13875,8 @@
    ]
   ],
   "sources": [
-   "yvshnir"
+   "yvshnir",
+   "ataky"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -13886,7 +13893,7 @@
   "partners": [],
   "related": [],
   "story": "",
-  "notes": "",
+  "notes": "Not on the Ataki monument list; known only from David’s Page of Testimony.",
   "facts": [
    [
     "Birth",
