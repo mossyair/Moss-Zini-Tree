@@ -13925,7 +13925,7 @@
    "simzini"
   ],
   "related": [],
-  "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons and seven daughters, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. One son had gone ahead alone as a youth.",
+  "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons, Zion, Yedidya and Shmuel, and seven daughters, Zohara, Remo, Rachel, Devora, Naomi, Tzipi and Dina, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. One son had gone ahead alone as a youth.",
   "notes": "Reported by family testimony only; no record yet. Birth year not known.",
   "facts": [
    [
@@ -13934,7 +13934,11 @@
    ],
    [
     "Aliyah",
-    "1956, with most of his children; most settled in Jerusalem, some briefly in Beersheba (family testimony)"
+    "1956, with most of his children; most settled in Jerusalem, some briefly in Beersheba. His daughters Remo and Rachel stayed in Morocco and came in 1968 (family testimony)"
+   ],
+   [
+    "Children",
+    "Zion (eldest), Yedidya, Shmuel (youngest); Zohara, Remo, Rachel, Devora, Naomi, Tzipi, Dina (family testimony; the daughters’ birth order is not known)"
    ]
   ],
   "sources": [
@@ -14042,5 +14046,272 @@
   ],
   "living": true,
   "status": "Living status unknown"
+ },
+ "zion": {
+  "name": "Zion Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "shmz": {
+  "name": "Shmuel Zini",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "zohara": {
+  "name": "Zohara Kaslasi",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "remo": {
+  "name": "Remo Maman",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [
+   "ymaman"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "rachz": {
+  "name": "Rachel",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "devora": {
+  "name": "Devora Nahmani",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "naomiz": {
+  "name": "Naomi",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [
+   "amnonz"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "tzipi": {
+  "name": "Tzipi",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "dinaz": {
+  "name": "Dina",
+  "sex": "F",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "avzini",
+   "simzini"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "amnonz": {
+  "name": "Amnon",
+  "sex": "M",
+  "family": "zini",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "naomiz"
+  ],
+  "related": [],
+  "story": "",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "zinioral"
+  ],
+  "living": true,
+  "status": "Living status unknown"
+ },
+ "ymaman": {
+  "name": "Rabbi Yehoshua Maman",
+  "sex": "M",
+  "family": "zini",
+  "aka": [
+   "Yehoshua Mamane",
+   "יהושע מאמאן"
+  ],
+  "dates": "1917–2018",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "remo"
+  ],
+  "related": [],
+  "story": "Yehoshua Maman was born in Sefrou in 1917, son of Rabbi Refael Amram Maman, head of the town’s Tachkemoni yeshiva. Ordained a rabbinical judge in Rabat in 1946, he became head of the rabbinical court and rabbi of Marrakesh, and came to Israel in 1967–68. He served as rabbi in Nahariya, headed the Beersheba rabbinical court, and sat on the Supreme Rabbinical Court until 2009, known in old age as “the elder of Moroccan Jewry’s rabbis”. He died in Jerusalem at 100.",
+  "notes": "Husband of Remo, a daughter of Avraham and Simcha Zini, according to the family. The published biographies do not name his wife; the identification is probable, resting on the name, his career, his aliyah date and his birth in Sefrou, the Zinis’ town.",
+  "facts": [
+   [
+    "Birth",
+    "11 Tevet 5678 (26 Dec 1917) · Sefrou, Morocco"
+   ],
+   [
+    "Rabbinical judge",
+    "Rabat, from 1946; head of the court and rabbi of Marrakesh until his aliyah"
+   ],
+   [
+    "Aliyah",
+    "5728 (1967–68)"
+   ],
+   [
+    "Career in Israel",
+    "Rabbi in Nahariya; head of the Beersheba regional rabbinical court 1978–88; Supreme Rabbinical Court to 2009"
+   ],
+   [
+    "Author",
+    "“Emek Yehoshua” (Rabbi Toledano and Rabbi Uziel prizes)"
+   ],
+   [
+    "Death",
+    "26 Tevet 5778 (13 Jan 2018) · Jerusalem; buried Har HaMenuchot"
+   ]
+  ],
+  "sources": [
+   "mamanobit",
+   "zinioral"
+  ],
+  "status": "Deceased"
  }
 }
