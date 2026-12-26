@@ -1716,6 +1716,10 @@
    [
     "Burial",
     "West Park Cemetery, Johannesburg (cemetery index 93338)"
+   ],
+   [
+    "Estate file",
+    "1945 · Transvaal, as Joseph Moss, also known as Joe Moss (TAB MHG 6655/45, index only)"
    ]
   ],
   "sources": [
@@ -1727,7 +1731,8 @@
    "fbmd2",
    "mossreg",
    "davmem",
-   "davlet"
+   "davlet",
+   "na-moss"
   ],
   "origin": "I500035 · Geni 52880473",
   "status": "Deceased"
@@ -2196,7 +2201,7 @@
    "mh54"
   ],
   "story": "Eliezer appears in the family tree as the father of David Nathan, Tobie Dolly Cairn, Lily Davis and Esther Kaplan.",
-  "notes": "South African Jewish Rootsbank, cemetery entry 15502, under Lazarus Nathan. The export says “kovno, Belarus”. The locality is ambiguous and has been left off the map. The 2000 chart gives Lazarus Nathan, 1870–1932. David Moss’s 1997 letter places his shop in Rissik Street, Johannesburg, around 1899.",
+  "notes": "South African Jewish Rootsbank, cemetery entry 15502, under Lazarus Nathan. The export says “kovno, Belarus”. The locality is ambiguous and has been left off the map. The 2000 chart gives Lazarus Nathan, 1870–1932. David Moss’s 1997 letter places his shop in Rissik Street, Johannesburg, around 1899. A separate estate file for “Lazarus, Nissen, also known as Nathan Lazarus” (TAB MHG 79050, 1932) belongs to someone else, and may lie behind the chart’s 1932.",
   "facts": [
    [
     "Birth",
@@ -2217,6 +2222,10 @@
    [
     "Marriage",
     "Annie Nathan · 30 Oct 1900 · Great Synagogue London, London, England, United Kingdom"
+   ],
+   [
+    "Estate file",
+    "1933 · Transvaal (TAB MHG 83180, index only)"
    ]
   ],
   "sources": [
@@ -2226,7 +2235,8 @@
    "mosschart",
    "mossreg",
    "davmem",
-   "davlet"
+   "davlet",
+   "na-moss"
   ],
   "origin": "I500052 · Geni 3032430",
   "status": "Deceased"
