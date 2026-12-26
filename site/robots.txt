@@ -1,0 +1,20 @@
+# This family site is public but should not appear in search results.
+# Search engines may fetch pages so they can read the "noindex" instruction
+# sent with every page; AI training crawlers are asked to stay away entirely.
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: *
+Allow: /
