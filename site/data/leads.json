@@ -187,5 +187,13 @@
   "next": "Order Pyzer Cohen’s birth certificate (Stepney, September quarter 1904, 1c 351): it gives the mother’s first name and maiden surname and the father’s name and trade. Then look for the parents’ marriage, probably in the 1890s.",
   "refs": "cowenbio, davlet, mosschart",
   "url": ""
+ },
+ {
+  "question": "Was the Rabinowitz mother called Cherne or Sharon?",
+  "status": "Probable: Cherne",
+  "summary": "The memoir calls her Sharon. Isaac Gilinsky’s Pages of Testimony give Cherne twice (Rivl, Golda) and Sharon once (Mina).",
+  "next": "Open the scanned Hebrew pages at Yad Vashem (items 7375657, 7375658, 1188919) to see how the name is spelled; look for the Rabinowicz family in the Vilnius Jewish records indexed by LitvakSIG.",
+  "refs": "yvrivl, yvgolda, yvmina, memo2",
+  "url": "https://collections.yadvashem.org/en/names/7375657"
  }
 ]

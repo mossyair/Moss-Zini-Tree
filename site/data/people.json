@@ -725,12 +725,15 @@
   ],
   "related": [],
   "story": "Isaac (Ike) Gilinsky’s 1920 birth extract names his maternal grandfather. The Polish text reads “córka Nochuma”, daughter of Nochum.",
-  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed. His daughter Rachel’s gravestone in Cape Town also reads “Rachel daughter of Reb Nachum”: a second, independent source. The memoir calls him Nahum Rabinowitz, a successful baker in Vilna, married to Sharon.",
+  "notes": "The Polish column of the 1920 birth extract reads “Matka Rachel córka Nochuma urodzona Rabinowicz” (mother Rachel, daughter of Nochum, born Rabinowicz). “Nochuma” is the Polish genitive of Nochum. The Hebrew column has not yet been transcribed. His daughter Rachel’s gravestone in Cape Town also reads “Rachel daughter of Reb Nachum”: a second, independent source. The memoir calls him Nahum Rabinowitz, a successful baker in Vilna, married to Sharon. Three Pages of Testimony filed by Isaac Gilinsky name him as Nochum or Nachum, father of Rivl, Golda and Mina.",
   "facts": [],
   "sources": [
    "birth",
    "eggil",
-   "memo2"
+   "memo2",
+   "yvrivl",
+   "yvgolda",
+   "yvmina"
   ],
   "origin": "",
   "status": "Presumed deceased: Father of Rachil Rabinowitz (born 1892/93).",
@@ -4613,7 +4616,10 @@
   "name": "Sharon Rabinowitz",
   "sex": "F",
   "family": "gilinsky",
-  "aka": [],
+  "aka": [
+   "Cherne",
+   "Tsherne?"
+  ],
   "dates": "",
   "parents": [
    "",
@@ -4624,12 +4630,15 @@
   ],
   "related": [],
   "story": "Wife of Nachum Rabinowitz, a successful baker in Vilna, and mother of eight children.",
-  "notes": "The memoir’s Rabinowitz chart is headed “Sharon & Nahum Rabinowitz”. No other record of her name has been found.",
+  "notes": "The memoir’s chart calls her Sharon. Isaac Gilinsky’s Pages of Testimony give her name as Cherne for Rivl and Golda and as Sharon for Mina. Cherne (Yiddish Tsherne) and Sharon are probably the same name written two ways; Cherne is the likelier original.",
   "facts": [],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvrivl",
+   "yvgolda",
+   "yvmina"
   ],
-  "status": "Name from the family memoir only",
+  "status": "Name from the memoir and three Pages of Testimony (probable: Cherne)",
   "deceasedNote": "Mother of Rachel Rabinowitz (born 1893)."
  },
  "gitelr": {
@@ -4693,21 +4702,32 @@
    "noch",
    "sharr"
   ],
-  "partners": [],
+  "partners": [
+   "davmil"
+  ],
   "related": [],
   "story": "Married a Milchikier; she appears in the photograph of the five sisters on 9 April 1931.",
-  "notes": "",
+  "notes": "Her Page of Testimony, filed by Isaac Gilinsky, names her husband David and her parents Nachum and Cherne.",
   "facts": [
    [
     "Marriage",
-    "Milchikier (memoir)"
+    "David Milchikier"
+   ],
+   [
+    "Residence",
+    "Kalwaryjska street, Wilno"
+   ],
+   [
+    "Death",
+    "Murdered in the Holocaust, Wilno; age given as 50 (Page of Testimony)"
    ]
   ],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvgolda"
   ],
-  "status": "Supported by the family memoir only",
-  "deceasedNote": "Sister or brother of Rachel Rabinowitz (born 1893), born more than a century ago."
+  "status": "Supported by the memoir and a Page of Testimony",
+  "deceasedNote": "Murdered in the Holocaust (Page of Testimony)."
  },
  "minar": {
   "name": "Mina Rabinowitz",
@@ -4721,20 +4741,27 @@
    "noch",
    "sharr"
   ],
-  "partners": [],
+  "partners": [
+   "shmark"
+  ],
   "related": [],
   "story": "Married an Arkuski. She was murdered during the Holocaust, with a niece she was caring for, at the hands of Lithuanian collaborators.",
-  "notes": "",
+  "notes": "Her Page of Testimony, filed by her nephew Isaac Gilinsky, names her husband Shmuel and her daughter Basia (born 1926), and gives her mother’s name as Sharon. The memoir’s niece in her care may be a different child from Basia.",
   "facts": [
    [
     "Marriage",
-    "Arkuski (memoir)"
+    "Shmuel Arkuski"
+   ],
+   [
+    "Death",
+    "Murdered in the Holocaust, Wilno; age given as 70 (Page of Testimony)"
    ]
   ],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvmina"
   ],
-  "status": "Supported by the family memoir only",
+  "status": "Supported by the memoir and a Page of Testimony",
   "deceasedNote": "Murdered in the Holocaust (family memoir)."
  },
  "jackr": {
@@ -4784,7 +4811,9 @@
   "sex": "F",
   "family": "gilinsky",
   "aka": [
-   "Rivel Szymson"
+   "Rivel Szymson",
+   "Rivl Szymson",
+   "Riva Szymson"
   ],
   "dates": "",
   "parents": [
@@ -4796,17 +4825,31 @@
   ],
   "related": [],
   "story": "Rachel’s eldest sister. She married Chaim Szymson and had three sons, Bernard, Salomon and Lol. She and her husband were murdered in the Holocaust; their son Lol last heard from them in June 1941.",
-  "notes": "",
+  "notes": "Isaac Gilinsky’s Page of Testimony for her names her parents Nochum and Cherne, her husband Chaim, her trade and her address. Her son Salomon’s page calls her Riva née Rabinowicz.",
   "facts": [
    [
     "Marriage",
-    "Chaim Szymson (memoir)"
+    "Chaim Szymson"
+   ],
+   [
+    "Occupation",
+    "Dressmaker"
+   ],
+   [
+    "Residence",
+    "ul. Św. Mikołaja 13, Wilno"
+   ],
+   [
+    "Death",
+    "Murdered in the Holocaust, Wilno; age given as 60 (Page of Testimony)"
    ]
   ],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvrivl",
+   "yvsal"
   ],
-  "status": "Supported by the family memoir only",
+  "status": "Supported by the memoir and two Pages of Testimony",
   "deceasedNote": "Murdered in the Holocaust (family memoir)."
  },
  "chszy": {
@@ -4824,12 +4867,14 @@
   ],
   "related": [],
   "story": "Worked in the textile trade in Poland. He and Rievel sent their three sons to study in France because of the antisemitic quota at the local university.",
-  "notes": "Murdered in the Holocaust with his wife, according to the memoir.",
+  "notes": "Murdered in the Holocaust with his wife, according to the memoir. Named as husband on Rivl’s Page of Testimony and as father on Salomon’s.",
   "facts": [],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvrivl",
+   "yvsal"
   ],
-  "status": "Supported by the family memoir only",
+  "status": "Supported by the memoir and Pages of Testimony",
   "deceasedNote": "Murdered in the Holocaust (family memoir)."
  },
  "bersz": {
@@ -4900,8 +4945,10 @@
   "name": "Salomon Szymson",
   "sex": "M",
   "family": "gilinsky",
-  "aka": [],
-  "dates": "d. 1943",
+  "aka": [
+   "Sioma Szymson"
+  ],
+  "dates": "1908–1943",
   "parents": [
    "chszy",
    "rievel"
@@ -4911,21 +4958,34 @@
   ],
   "related": [],
   "story": "Graduated as a doctor from Lyon and later became an engineer, taking his PhD at Lyon in 1934. He and his wife were confined in the Warsaw ghetto, where both died in 1943.",
-  "notes": "",
+  "notes": "A Page of Testimony by a descendant of his daughter says he was active in the Bund during the ghetto uprising and was probably held in the Pawiak prison before he was shot.",
   "facts": [
+   [
+    "Birth",
+    "1908 (1909 on one page) · Wilno"
+   ],
    [
     "Education",
     "Medicine and PhD, Lyon, 1934"
    ],
    [
+    "Residence",
+    "Strasbourg, France, before the war"
+   ],
+   [
+    "Wartime",
+    "Łódź, then the Warsaw ghetto, Świętojerska 34"
+   ],
+   [
     "Death",
-    "1943 · Warsaw ghetto (memoir)"
+    "1943 · Warsaw ghetto; shot (Page of Testimony)"
    ]
   ],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvsal"
   ],
-  "status": "Supported by the family memoir only"
+  "status": "Supported by the memoir and Yad Vashem records"
  },
  "asia": {
   "name": "Asia Rudzka",
@@ -4934,7 +4994,7 @@
   "aka": [
    "Asia Szymson"
   ],
-  "dates": "d. 1943",
+  "dates": "1910–1943",
   "parents": [
    "",
    ""
@@ -4953,12 +5013,17 @@
    [
     "Death",
     "1943 · Warsaw ghetto (memoir)"
+   ],
+   [
+    "Birth",
+    "1910 · Łódź (birth certificate copy held by Yad Vashem)"
    ]
   ],
   "sources": [
-   "memo2"
+   "memo2",
+   "yvasia"
   ],
-  "status": "Supported by the family memoir only"
+  "status": "Supported by the memoir and Yad Vashem records"
  },
  "lolsz": {
   "name": "Jacques Szymson",
@@ -13314,5 +13379,96 @@
    "mossreg"
   ],
   "status": "Deceased"
+ },
+ "shmark": {
+  "name": "Shmuel Arkuski",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [
+   "Shmuel Arkoski"
+  ],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "minar"
+  ],
+  "related": [],
+  "story": "A merchant in Wilno, married to Mina Rabinowitz. He was murdered in the Holocaust.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "Wilno (Yad Vashem page)"
+   ],
+   [
+    "Occupation",
+    "Merchant"
+   ],
+   [
+    "Death",
+    "Murdered in the Holocaust, Wilno; age given as 70"
+   ]
+  ],
+  "sources": [
+   "yvmina"
+  ],
+  "status": "Supported by a Page of Testimony",
+  "deceasedNote": "Murdered in the Holocaust (Page of Testimony)."
+ },
+ "basark": {
+  "name": "Basia Arkuski",
+  "sex": "F",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "1926–c. 1941",
+  "parents": [
+   "shmark",
+   "minar"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "Born in Wilno in 1926, the daughter of Shmuel and Mina Arkuski. She was murdered in the Holocaust as a girl.",
+  "notes": "",
+  "facts": [
+   [
+    "Birth",
+    "1926 · Wilno"
+   ],
+   [
+    "Death",
+    "Murdered in the Holocaust, Wilno"
+   ]
+  ],
+  "sources": [
+   "yvmina"
+  ],
+  "status": "Supported by a Page of Testimony",
+  "deceasedNote": "Murdered in the Holocaust (Page of Testimony)."
+ },
+ "davmil": {
+  "name": "David Milchikier",
+  "sex": "M",
+  "family": "gilinsky",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "",
+   ""
+  ],
+  "partners": [
+   "goldar"
+  ],
+  "related": [],
+  "story": "Husband of Golda Rabinowitz, in Wilno. His first name comes from his wife’s Page of Testimony.",
+  "notes": "",
+  "facts": [],
+  "sources": [
+   "yvgolda"
+  ],
+  "status": "Name from a Page of Testimony only",
+  "deceasedNote": "Husband of Golda Rabinowitz, who was murdered in 1941–43; born more than a century ago."
  }
 }
