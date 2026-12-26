@@ -3809,16 +3809,16 @@
    "sara"
   ],
   "related": [],
-  "story": "Yedidya Zini, second of the three sons of Avraham and Simcha Zini, was born in Sefrou, Morocco. As a youth he left home alone and came to the Land of Israel in 1947 or 1948 to fight for the Jewish state, years before his parents and siblings followed in 1956. In 1951 he married Sara Swissa. He died on 4 April 1991.",
-  "notes": "Everything here comes from his family; no record has yet been checked. The family remembers the ship as “Yardena” or possibly “Yehuda Halevi”, and holds a scanned document about it. The Yehuda Halevi sailed from Ténès, Algeria, on 11 May 1947 with 399 North African immigrants and was sent by the British to Cyprus; that is only a possible match.",
+  "story": "Yedidya Zini, second of the three sons of Avraham and Simcha Zini, was born in Morocco in 1929, in Sefrou according to his family. At nineteen he left home alone to fight for the new Jewish state, landing at Haifa from the ship Yardena on 9 November 1948, eight years before his parents and most of his brothers and sisters followed. In 1951 he married Sara Swissa. His letters from home in the 1950s show the family in Morocco weighing whether to follow him. He died on 4 April 1991.",
+  "notes": "His surname, parents, birth year and death date are now confirmed by the Population Register, and his arrival by the Jewish Agency’s aliyah certificate. The ship the family remembered as “Yardena” is confirmed; the alternative “Yehuda Halevi” (1947) is rejected.",
   "facts": [
    [
     "Birth",
-    "1929 · Sefrou, Morocco (year from the family chart; town from family testimony)"
+    "1929 · Morocco (Population Register; aliyah certificate); Sefrou according to the family"
    ],
    [
     "Aliyah",
-    "1947 or 1948, alone, as a youth (family testimony)"
+    "9 Nov 1948 · Haifa, on the ship Yardena, alone (Jewish Agency certificate)"
    ],
    [
     "Marriage",
@@ -3826,10 +3826,13 @@
    ],
    [
     "Death",
-    "4 Apr 1991 (family chart)"
+    "4 Apr 1991 (Population Register)"
    ]
   ],
   "sources": [
+   "zinipop",
+   "zinialiyah",
+   "zinilet",
    "zinioral",
    "zinichart"
   ],
@@ -13966,7 +13969,7 @@
   ],
   "related": [],
   "story": "Avraham Zini was born in Sefrou, Morocco, a town near Fez, and raised a large family there: three sons, Zion, Yedidya and Shmuel, and seven daughters, Zohara, Remo, Rachel, Devora, Naomi, Tzipi and Dina, according to his grandson. In 1956 he and his wife came to Israel with most of their children, who settled mainly in Jerusalem; two daughters followed in 1968. Their son Yedidya had gone ahead alone as a youth in 1947–48.",
-  "notes": "Reported by family testimony only; no record yet. Birth year not known.",
+  "notes": "Named as Yedidya’s parents in the Population Register (supported); other details are family testimony. Birth year not known.",
   "facts": [
    [
     "Birth",
@@ -13979,13 +13982,19 @@
    [
     "Children",
     "Zion (eldest), Yedidya, Shmuel (youngest); Zohara, Remo, Rachel, Devora, Naomi, Tzipi, Dina (family testimony; the daughters’ birth order is not known)"
+   ],
+   [
+    "1954",
+    "Still in Morocco; in summer 1954 he asked, through a son in Rabat, whether Yedidya advised the family to come to Israel, “because the situation in Morocco is already hard” (family letter, 3 Aug 1954)"
    ]
   ],
   "sources": [
    "zinioral",
-   "zinichart"
+   "zinichart",
+   "zinipop",
+   "zinilet"
   ],
-  "status": "Presumed deceased (reported)",
+  "status": "Presumed deceased",
   "deceasedNote": "Father of ten children, the eldest born before about 1932."
  },
  "simzini": {
@@ -14005,7 +14014,7 @@
   ],
   "related": [],
   "story": "",
-  "notes": "Wife of Avraham Zini. Her maiden name is not known. Reported by family testimony only.",
+  "notes": "Wife of Avraham Zini. Her maiden name is not known. Named as Yedidya’s mother in the Population Register (supported); her maiden name is not known.",
   "facts": [
    [
     "Birth",
@@ -14018,9 +14027,11 @@
   ],
   "sources": [
    "zinioral",
-   "zinichart"
+   "zinichart",
+   "zinipop",
+   "zinilet"
   ],
-  "status": "Presumed deceased (reported)",
+  "status": "Presumed deceased",
   "deceasedNote": "Mother of ten children, the eldest born before about 1932."
  },
  "levsw": {
@@ -14324,11 +14335,15 @@
   ],
   "related": [],
   "story": "Yehoshua Maman was born in Sefrou in 1917, son of Rabbi Refael Amram Maman, head of the town’s Tachkemoni yeshiva. Ordained a rabbinical judge in Rabat in 1946, he became head of the rabbinical court and rabbi of Marrakesh, and came to Israel in 1967–68. He served as rabbi in Nahariya, headed the Beersheba rabbinical court, and sat on the Supreme Rabbinical Court until 2009, known in old age as “the elder of Moroccan Jewry’s rabbis”. He died in Jerusalem at 100.",
-  "notes": "Husband of Remo, a daughter of Avraham and Simcha Zini, according to the family. The published biographies do not name his wife; the identification is probable, resting on the name, his career, his aliyah date and his birth in Sefrou, the Zinis’ town.",
+  "notes": "Husband of Remo, a daughter of Avraham and Simcha Zini, according to the family. The published biographies do not name his wife, but the family holds a 1950 letter from him in Safi addressed to Yedidya Zini, and a 1954 family letter passes on his thanks to Yedidya and Sara. With his birth in Sefrou, the Zinis’ town, the identification is probable, close to supported.",
   "facts": [
    [
     "Birth",
     "11 Tevet 5678 (26 Dec 1917) · Sefrou, Morocco"
+   ],
+   [
+    "Safi",
+    "Grand Rabbin Délégué (delegated chief rabbi) of Safi, 1950, on his own letterhead"
    ],
    [
     "Rabbinical judge",
@@ -14353,7 +14368,8 @@
   ],
   "sources": [
    "mamanobit",
-   "zinioral"
+   "zinioral",
+   "zinilet"
   ],
   "status": "Deceased"
  }

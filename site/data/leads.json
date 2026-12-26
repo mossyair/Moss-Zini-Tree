@@ -248,12 +248,15 @@
  },
  {
   "question": "Where do the Zinis of Sefrou and the Swissas come from?",
-  "status": "Open (family testimony only)",
-  "summary": "The family says Avraham and Simcha Zini were born in Sefrou, near Fez, and came to Israel in 1956, and that Rabbi Levi Swissa, of Moroccan origin, taught at a yeshiva in Alexandria and lived in the Old City of Jerusalem with his wife Simcha of Meknes. A family tradition tells of three Zini brothers who parted in Morocco. A written history of the Zini family from the Spanish expulsion, by the late Shaul Ziv, is held by his family. Published accounts of the rabbinic Zini family trace it to Rabbi Yosef Yoshto of Jaén, but nothing yet links it to this family. Web searches found no mention of Rabbi Levi Swissa, of Shaul Ziv’s book, or of a ship called “Yardena”.",
+  "status": "Partly answered",
+  "summary": "The family says Avraham and Simcha Zini were born in Sefrou, near Fez, and came to Israel in 1956, and that Rabbi Levi Swissa, of Moroccan origin, taught at a yeshiva in Alexandria and lived in the Old City of Jerusalem with his wife Simcha of Meknes. A family tradition tells of three Zini brothers who parted in Morocco. A written history of the Zini family from the Spanish expulsion, by the late Shaul Ziv, is held by his family. Published accounts of the rabbinic Zini family trace it to Rabbi Yosef Yoshto of Jaén, but nothing yet links it to this family. Web searches found no mention of Rabbi Levi Swissa, of Shaul Ziv’s book, or of a ship called “Yardena”. Answered in part: Yedidya’s aliyah certificate shows he landed at Haifa on 9 November 1948 from the ship Yardena, and the Population Register confirms his parents as Avraham and Simcha.",
   "next": "Borrow Shaul Ziv’s Zini history from his family; the family’s own scanned document of the ship; Jewish Agency immigration files for 1956 (Israel State Archives, Central Zionist Archives); Jerusalem burial records (Har HaMenuchot, Mount of Olives) for Rabbi Levi Swissa.",
   "refs": [
    "zinioral",
-   "mamanobit"
+   "mamanobit",
+   "zinialiyah",
+   "zinipop",
+   "zinilet"
   ],
   "url": ""
  }

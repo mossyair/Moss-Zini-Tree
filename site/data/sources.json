@@ -1211,5 +1211,35 @@
   "images": [],
   "desc": "Gives Jedidiah (Yedidya) Zini, born 1929 in Morocco, died 4 April 1991, married 1951; Sara Zini (Swisa), born 25 December 1931 in Israel, died 19 March 2020, married 1951; his parents Avraham and Simcha Zini, both born in Morocco; her parents Levi and Simcha Swisa, both born in Morocco. Dates for the great-grandparents are left blank.",
   "reading": "“Name: Jedidiah Zini / Date of birth: 1929 / Place of birth: Morocco / Date of death: 04.04.1991 / Date of marriage: 1951” · “Name: Sara Zini (Swisa) / Date of birth: 25.12.1931 / Place of birth: Israel / Date of death: 19.03.2020 / Date of marriage: 1951”"
+ },
+ "zinialiyah": {
+  "title": "Aliyah certificate of Yedidya Zini",
+  "kind": "Jewish Agency for the Land of Israel, Absorption Department, Haifa – Northern District: “Ishur Aliyah” (certificate of immigration)",
+  "when": "Issued 11 September 1957",
+  "evidence": "Original certificate in family possession; a scan of the image was inspected. An official record made from the Agency’s statistical files, nine years after the event.",
+  "credit": "Family papers.",
+  "images": [],
+  "desc": "Certifies, from the statistical material in the office, that the immigrant Zini Yedidya, born 1929, came to the Land through Haifa on 9 November 1948 on the ship Yardena. No wife or children are entered. Certificate number 87754.",
+  "reading": "“אשור עליה. הננו מאשרים, על סמך החומר הסטטיסטי שנמצא במשרדנו, שהעולה זיני ידידיה יליד 1929 … עלו לארץ דרך חיפה ביום 9/11/48 באניה ירדנה” – “Certificate of immigration. We confirm, on the basis of the statistical material in our office, that the immigrant Zini Yedidya, born 1929 … came to the Land through Haifa on 9/11/48 on the ship Yardena.”"
+ },
+ "zinipop": {
+  "title": "Population Registry extract for Yedidya Zini (deceased)",
+  "kind": "State of Israel, Ministry of the Interior, Population and Immigration Authority: extract from the Population Register",
+  "when": "Issued 15 June 2020 (23 Sivan 5780), Mevaseret Zion office",
+  "evidence": "Official computerised extract; an image was inspected. His identity number and the recipient’s address are on the document and are deliberately left off this site.",
+  "credit": "Family papers.",
+  "images": [],
+  "desc": "Deceased 4 April 1991. Surname Zini, given name Yedidya; father’s name Avraham; mother’s name Simcha; male; Jewish; married; country of birth Morocco; Gregorian year of birth 1929.",
+  "reading": "“נפטר 4 באפריל 1991 · שם המשפחה ז׳יני · השם הפרטי ידידיה · השם הפרטי של האב אברהם · השם הפרטי של האם שמחה · … ארץ הלידה מרוקו · תאריך הלידה הגריגוריאני 1929”"
+ },
+ "zinilet": {
+  "title": "Family letters from Morocco, 1950–1954",
+  "kind": "Private correspondence (three letters)",
+  "when": "1950; 23 November 1953 (16 Kislev 5714); 3 August 1954",
+  "evidence": "Original letters in family possession; scans inspected and read. Two are from Yedidya’s younger brother, then a student at the Institut Hébraïque in Rabat, to Yedidya and Sara; one is from Rabbi Yehoshua Maman, on his letterhead as Grand Rabbin Délégué of Safi, to Yedidya. The rabbi’s letter is in rabbinic cursive and only partly read. Writers’ addresses and the letters’ images are not published here.",
+  "credit": "Family papers.",
+  "images": [],
+  "desc": "The 1953 letter thanks Yedidya and Sara for an Even-Shoshan dictionary and describes studies in Rabat (Talmud, law, Hebrew and Arabic) for rabbis and rabbinical-court clerks. The 1954 letter says their father had just written asking whether the family should come to Israel, because the situation in Morocco was getting worse, and sends greetings from both parents; it also passes on thanks from Rabbi Yehoshua Maman, who asks the price of the Talmudic Encyclopedia. The 1950 letter from Rabbi Maman in Safi is addressed by name to Yedidya Zini.",
+  "reading": "3 Aug 1954: “לפני כמה ימים שלח לי אבא מכתב בו הוא אומר לי לכתוב לכם, ולייעץ אותם אם יעלו ארצה כי המצב במארוק כבר קשה. מה אתם אומרים על זה?” – “A few days ago Father sent me a letter telling me to write to you and ask your advice whether they should come to Israel, because the situation in Morocco is already hard. What do you say about it?”"
  }
 }
