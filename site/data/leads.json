@@ -11,7 +11,7 @@
   "question": "What does David Mendel Spiro’s naturalisation file say?",
   "status": "Top lookup",
   "summary": "The Leeds database transcribes the file as naming his parents Shabsy and Minna. The file may also name brothers, referees or a birthplace.",
-  "next": "Order a copy of HO 144/651/B38313 from The National Archives. Compare the 1901 and 1911 Dublin census returns.",
+  "next": "Order a copy of HO 144/651/B38313 from The National Archives. (The 1901 Dublin return has been read; the family is not in the 1911 Irish census.)",
   "refs": "TNA HO 144/651/B38313; HO 334/34/12940.",
   "url": "https://discovery.nationalarchives.gov.uk/details/r/C4145653"
  },
@@ -249,7 +249,7 @@
  {
   "question": "Where do the Zinis of Sefrou and the Swissas come from?",
   "status": "Partly answered",
-  "summary": "The family says Avraham and Simcha Zini were born in Sefrou, near Fez, and came to Israel in 1956, and that Rabbi Levi Swissa, of Moroccan origin, taught at a yeshiva in Alexandria and lived in the Old City of Jerusalem with his wife Simcha of Meknes. A family tradition tells of three Zini brothers who parted in Morocco. A written history of the Zini family from the Spanish expulsion, by the late Shaul Ziv, is held by his family. Published accounts of the rabbinic Zini family trace it to Rabbi Yosef Yoshto of Jaén, but nothing yet links it to this family. Web searches found no mention of Rabbi Levi Swissa, of Shaul Ziv’s book, or of a ship called “Yardena”. Answered in part: Yedidya’s aliyah certificate shows he landed at Haifa on 9 November 1948 from the ship Yardena, and the Population Register confirms his parents as Avraham and Simcha.",
+  "summary": "The family says Avraham and Simcha Zini were born in Sefrou, near Fez, and came to Israel in 1956, and that Rabbi Levi Swissa, of Moroccan origin, taught at a yeshiva in Alexandria and lived in the Old City of Jerusalem with his wife Simcha of Meknes. A family tradition tells of three Zini brothers who parted in Morocco. A written history of the Zini family from the Spanish expulsion, by the late Shaul Ziv, is held by his family. Published accounts of the rabbinic Zini family trace it to Rabbi Yosef Yoshto of Jaén, but nothing yet links it to this family. Web searches found no mention of Rabbi Levi Swissa, of Shaul Ziv’s book, or of a ship called “Yardena”. Answered in part: Yedidya’s aliyah certificate shows he landed at Haifa on 9 November 1948 from the ship Yardena, and the Population Register confirms his parents as Avraham and Simcha. Searched without result (December 2026): the web for the ship Yardena, Avraham Zini of Sefrou, Rabbi Levi Swissa and a published Zini family history. The online Zini rabbinic family found is Algerian (Rabbi Meir Zini of Tiaret), with no link shown. The National Library of Israel’s newspaper archive blocked automated access with a human check.",
   "next": "Borrow Shaul Ziv’s Zini history from his family; the family’s own scanned document of the ship; Jewish Agency immigration files for 1956 (Israel State Archives, Central Zionist Archives); Jerusalem burial records (Har HaMenuchot, Mount of Olives) for Rabbi Levi Swissa.",
   "refs": [
    "zinioral",
@@ -259,5 +259,13 @@
    "zinilet"
   ],
   "url": ""
+ },
+ {
+  "question": "Who were Asia Rudzka’s parents, Szaja Rudzki and Debora Leder?",
+  "status": "Open (one Page of Testimony)",
+  "summary": "Asia’s Page of Testimony names her parents as Szaja Rudzki and Debora née Leder, of Łódź; the memoir says the family ran a chemical factory and that her brother Chaim (Henryk) Rudzki survived outside the ghetto. No Yad Vashem record was found for Szaja or Debora, so they may have died before the war. Łódź Jewish registers are not in the free Geneteka index.",
+  "next": "Search JRI-Poland (free account needed) for Asia’s birth in Łódź in 1910 and her parents’ marriage; the scans of the Łódź Jewish civil registers are on the Polish State Archives’ site szukajwarchiwach.gov.pl. Also the Łódź ghetto and pre-war Łódź Jewish cemetery records.",
+  "refs": "yvasia, memo2",
+  "url": "https://www.jri-poland.org/search/"
  }
 ]
