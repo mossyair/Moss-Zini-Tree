@@ -6586,11 +6586,16 @@
    [
     "Tel Aviv",
     "Worked at the Elite factory after arriving in 1941; during David’s detention in 1946 was told, wrongly, that David had been hanged (son’s account)"
+   ],
+   [
+    "Ataki",
+    "Lived on Synagogue Street (Shul gass) with his wife Clara and two sons (Zonis’s list, Ataki memorial book); Zonis dates their emigration to 1938, probably in error"
    ]
   ],
   "sources": [
    "rothtree",
-   "argvideo"
+   "argvideo",
+   "atakibook"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Father of sons born 1923 and 1925."
@@ -6613,7 +6618,7 @@
   ],
   "related": [],
   "story": "Haia (Clara) Shnirman, wife of Meir Roitman and mother of George and David Argamany.",
-  "notes": "Her parents are given as Abraham and Esther Shnirman on the probable ground that her son David called Shmiel Shnirman, son of Abraham and Esther, his uncle. Not yet confirmed by a record naming her parents.",
+  "notes": "Her parents were Abraham and Esther Shnirman. Avraham Zonis’s list of Ataki residents names Meir Roitman’s wife as Clara and as the daughter of Abraham Shnirman, and her son David called Shmiel Shnirman, son of Abraham and Esther, his uncle: two independent informants (supported for her father; her mother’s name comes from Shmiel’s page).",
   "facts": [
    [
     "Residence",
@@ -6622,7 +6627,8 @@
   ],
   "sources": [
    "rothtree",
-   "yvshnir"
+   "yvshnir",
+   "atakibook"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Mother of sons born 1923 and 1925."
@@ -13835,14 +13841,32 @@
    "estsh"
   ],
   "related": [],
-  "story": "",
-  "notes": "Named only as Shmiel Shnirman’s father. If Shmiel was Haia’s brother, as David’s word “uncle” and the shared surname suggest, Abraham was David’s grandfather (probable).",
-  "facts": [],
-  "sources": [
-   "yvshnir"
+  "story": "Abraham Shnirman of Ataki was a rich man and a leader of the town’s Zionists. He bought land in the Land of Israel, rented the building for the Hebrew Tarbut school and was its chief donor, and supported the synagogue; one of the old town’s synagogues was known as Shnirman’s. According to one account he was murdered, with one of his sons, in his house at Maidan one Friday evening, and the whole town followed the funeral.",
+  "notes": "Named as Shmiel Shnirman’s father on David Argamany’s Page of Testimony, and as the father of Meir Roitman’s wife in Avraham Zonis’s list of Ataki residents (Ataki memorial book, 1993). Zonis gives him a wife, a son Shmuel, three more sons and a daughter. The account of his murder (by Malia Dolier, in the same book) is undated, and its cause is unknown: a money dispute or the communists.",
+  "facts": [
+   [
+    "Residence",
+    "Ataki, old town"
+   ],
+   [
+    "Community",
+    "Leading Zionist; donor to the Tarbut school, whose building he rented; a synagogue bore his name (Ataki memorial book)"
+   ],
+   [
+    "Children",
+    "Shmuel, three more sons (one named Lazar) and a daughter, Haia (Clara), wife of Meir Roitman (Zonis’s list)"
+   ],
+   [
+    "Death",
+    "Murdered with a son at Maidan, one Friday evening; date not known (one account in the memorial book)"
+   ]
   ],
-  "status": "Presumed deceased",
-  "deceasedNote": "Father of a man who was married with children by the 1930s."
+  "sources": [
+   "yvshnir",
+   "atakibook"
+  ],
+  "status": "Supported: named by two independent informants",
+  "deceasedNote": "Father of a woman whose sons were born in 1923 and 1925."
  },
  "estsh": {
   "name": "Esther Shnirman",
@@ -13899,7 +13923,8 @@
   ],
   "sources": [
    "yvshnir",
-   "ataky"
+   "ataky",
+   "atakibook"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -14478,5 +14503,31 @@
   ],
   "status": "Named on one Page of Testimony (supported for the name only)",
   "deceasedNote": "Mother of a woman born in 1910."
+ },
+ "lazsh": {
+  "name": "Lazar Shnirman",
+  "sex": "M",
+  "family": "argamani",
+  "aka": [],
+  "dates": "",
+  "parents": [
+   "abrsh",
+   "estsh"
+  ],
+  "partners": [],
+  "related": [],
+  "story": "A son of Abraham Shnirman of Ataki. He went to the Land of Israel, shared a tent with a friend from Ataki, found the conditions too hard and went back to Ataki.",
+  "notes": "Named only in the “Small stories” of the Ataki memorial book (1993), which say his friend had been in the country since 1926. His mother is assumed to be Esther, the wife named on his brother Shmiel’s page.",
+  "facts": [
+   [
+    "Palestine",
+    "Went to the Land of Israel and returned to Ataki, probably in the late 1920s"
+   ]
+  ],
+  "sources": [
+   "atakibook"
+  ],
+  "status": "Reported in the Ataki memorial book",
+  "deceasedNote": "An adult in the 1920s; born more than a century ago."
  }
 }

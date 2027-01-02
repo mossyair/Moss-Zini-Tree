@@ -215,7 +215,7 @@
  {
   "question": "When did the Roitmans reach Palestine: March or May 1941?",
   "status": "Open",
-  "summary": "The compiled genealogy says 11 March 1941. In his video testimony David says they reached Rosh HaNikra on 6 May 1941, after Constanța, Istanbul, Damascus and Beirut. Both come from David himself.",
+  "summary": "The compiled genealogy says 11 March 1941. In his video testimony David says they reached Rosh HaNikra on 6 May 1941, after Constanța, Istanbul, Damascus and Beirut. Both come from David himself. A third version: Avraham Zonis, writing from memory in the Ataki memorial book, says Meir Roitman’s family went in 1938. That conflicts with David’s account of being in Bucharest in summer 1940, so 1938 is rejected.",
   "next": "British Mandate immigration records: Israel State Archives immigration files and the Central Zionist Archives, for Meir, Haia, Tzwi and David Roitman, 1941.",
   "refs": [
    "argvideo",
@@ -267,5 +267,13 @@
   "next": "Search JRI-Poland (free account needed) for Asia’s birth in Łódź in 1910 and her parents’ marriage; the scans of the Łódź Jewish civil registers are on the Polish State Archives’ site szukajwarchiwach.gov.pl. Also the Łódź ghetto and pre-war Łódź Jewish cemetery records.",
   "refs": "yvasia, memo2",
   "url": "https://www.jri-poland.org/search/"
+ },
+ {
+  "question": "When and why was Abraham Shnirman murdered?",
+  "status": "Open (one hearsay account)",
+  "summary": "The Ataki memorial book (1993) reports, from Malia Dolier, that Abraham Shnirman and one of his sons were murdered in his house at Maidan one Friday evening, and that the whole town attended the funeral. It gives no date and no certain cause (a money dispute, or the communists). Avraham Zonis’s list in the same book says the family went to Israel in 1938, which does not fit.",
+  "next": "Look for a report in the Romanian-Jewish or Yiddish press of Bessarabia (a murder of a rich Zionist with his son would have been news); the untranslated chapters of the memorial book; a grave in the Ataki cemetery. Identify “Maidan” (perhaps a village or quarter near Ataki).",
+  "refs": "atakibook, yvshnir",
+  "url": "https://archive.org/details/nybc313677"
  }
 ]
