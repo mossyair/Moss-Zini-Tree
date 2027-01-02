@@ -13841,24 +13841,28 @@
    "estsh"
   ],
   "related": [],
-  "story": "Abraham Shnirman of Ataki was a rich man and a leader of the town’s Zionists. He bought land in the Land of Israel, rented the building for the Hebrew Tarbut school and was its chief donor, and supported the synagogue; one of the old town’s synagogues was known as Shnirman’s. According to one account he was murdered, with one of his sons, in the big house he had moved to on the Maidan, Ataki’s main street one Friday evening, and the whole town followed the funeral.",
-  "notes": "Named as Shmiel Shnirman’s father on David Argamany’s Page of Testimony, and as the father of Meir Roitman’s wife in Avraham Zonis’s list of Ataki residents (Ataki memorial book, 1993). Zonis gives him a wife, a son Shmuel, three more sons and a daughter. The account of his murder (by Malia Dolier, in the same book) is undated, and its cause is unknown: a money dispute or the communists.",
+  "story": "Abraham Shnirman of Ataki was one of the town’s two richest men. He owned an oil mill that pressed sunflower seeds from the surrounding villages and employed a few dozen people; the Halfin brothers’ mill was its rival. He was a leader of the town’s Zionists, bought land in the Land of Israel, rented the building for the Hebrew Tarbut school and was its chief donor, and supported the synagogue; one of the old town’s synagogues was known as Shnirman’s. One Friday evening a killer broke into his house and murdered him together with his son Eliezer. The whole town followed the funeral.",
+  "notes": "Named as Shmiel Shnirman’s father on David Argamany’s Page of Testimony, and as the father of Meir Roitman’s wife in Avraham Zonis’s list of Ataki residents (Ataki memorial book, 1993). Zonis gives him a wife, a son Shmuel, three more sons and a daughter. Four passages of the same book describe his murder, none with a date: a hired killer (Eliezer Shnirman’s friend); a landowner who owed him money (one memoir); robbers or rioters (Israel Reif’s brother); a money dispute or the communists (Malia Dolier). Since Eliezer had already gone to Palestine and come back, it happened after 1926 and probably before 1940.",
   "facts": [
    [
     "Residence",
-    "Ataki, old town"
+    "Ataki, old town; later a big house on the Maidan, the main street"
+   ],
+   [
+    "Occupation",
+    "Owner of an oil mill (sunflower oil) employing a few dozen people"
    ],
    [
     "Community",
-    "Leading Zionist; donor to the Tarbut school, whose building he rented; a synagogue bore his name (Ataki memorial book)"
+    "Leading Zionist; donor to the Tarbut school, whose building he rented; a synagogue bore his name"
    ],
    [
     "Children",
-    "Shmuel, three more sons (one named Lazar) and a daughter, Haia (Clara), wife of Meir Roitman (Zonis’s list)"
+    "Shmuel, three more sons (one named Eliezer or Lazar) and a daughter, Haia (Clara), wife of Meir Roitman (Zonis’s list)"
    ],
    [
     "Death",
-    "Murdered with a son in his house on the Maidan, Ataki’s main street, one Friday evening; date not known (one account in the memorial book)"
+    "Murdered with his son Eliezer at home, one Friday evening, after 1926; killer and motive uncertain"
    ]
   ],
   "sources": [
@@ -14508,7 +14512,9 @@
   "name": "Lazar Shnirman",
   "sex": "M",
   "family": "argamani",
-  "aka": [],
+  "aka": [
+   "Eliezer Shnirman"
+  ],
   "dates": "",
   "parents": [
    "abrsh",
@@ -14516,18 +14522,22 @@
   ],
   "partners": [],
   "related": [],
-  "story": "A son of Abraham Shnirman of Ataki. He went to the Land of Israel, shared a tent with a friend from Ataki, found the conditions too hard and went back to Ataki.",
-  "notes": "Named only in the “Small stories” of the Ataki memorial book (1993), which say his friend had been in the country since 1926. His mother is assumed to be Esther, the wife named on his brother Shmiel’s page.",
+  "story": "A son of Abraham Shnirman of Ataki, remembered as an idealist who left a rich home to live out socialist Zionism in the Land of Israel. There he dried swamps at Binyamina with a friend from Ataki, but unemployment, hunger and malaria drove him home. Back in Ataki, one Friday evening a hired killer broke into the house and killed him together with his father.",
+  "notes": "Called Lazar in one chapter of the Ataki memorial book (1993) and Eliezer in another (Lazar is a short form of Eliezer); a third calls him simply Shnirman’s son. All three say he went to Palestine and came back, and two say he was murdered with his father. His mother is assumed to be Esther, the wife named on his brother Shmiel’s page.",
   "facts": [
    [
     "Palestine",
-    "Went to the Land of Israel and returned to Ataki, probably in the late 1920s"
+    "Went to the Land of Israel and returned to Ataki, after 1926"
+   ],
+   [
+    "Death",
+    "Murdered with his father at home in Ataki, one Friday evening; year not known"
    ]
   ],
   "sources": [
    "atakibook"
   ],
-  "status": "Reported in the Ataki memorial book",
+  "status": "Reported in three chapters of the Ataki memorial book",
   "deceasedNote": "An adult in the 1920s; born more than a century ago."
  }
 }
