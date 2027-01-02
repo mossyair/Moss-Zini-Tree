@@ -13902,7 +13902,8 @@
   "sex": "M",
   "family": "argamani",
   "aka": [
-   "Shmuel Shnirman"
+   "Shmuel Shnirman",
+   "Smuel Snirman"
   ],
   "dates": "–1944",
   "parents": [
@@ -13922,13 +13923,14 @@
    ],
    [
     "Death",
-    "Aug 1944 · Black Sea, on the refugee ship Mefküre (David Argamany’s testimony; his page says 24 Jul 1944)"
+    "5 Aug 1944 · Black Sea, drowned when the refugee ship Mefküre was sunk (Yad Vashem’s Mefküre victims’ list, and David Argamany’s testimony)"
    ]
   ],
   "sources": [
    "yvshnir",
    "ataky",
-   "atakibook"
+   "atakibook",
+   "yvmefk"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -13936,7 +13938,9 @@
   "name": "Luba Shnirman",
   "sex": "F",
   "family": "argamani",
-  "aka": [],
+  "aka": [
+   "Liuba Schnirman"
+  ],
   "dates": "–1944",
   "parents": [
    "",
@@ -13955,12 +13959,13 @@
    ],
    [
     "Death",
-    "Aug 1944 · Black Sea, on the refugee ship Mefküre (David Argamany’s testimony; his page says 24 Jul 1944)"
+    "5 Aug 1944 · Black Sea, drowned when the refugee ship Mefküre was sunk (Yad Vashem’s Mefküre victims’ list, and David Argamany’s testimony)"
    ]
   ],
   "sources": [
    "yvshnir",
-   "ataky"
+   "ataky",
+   "yvmefk"
   ],
   "status": "Murdered 1944 (supported)"
  },
@@ -13979,7 +13984,7 @@
   "partners": [],
   "related": [],
   "story": "",
-  "notes": "Also listed, as Frunia Shnirman, among the names on the Ataki Holocaust monument (Yizkor book necrology, p. 367), an independent source; the Yad Vashem Yizkor-list entry spells it Fronia.",
+  "notes": "Also listed, as Frunia Shnirman, among the names on the Ataki Holocaust monument (Yizkor book necrology, p. 367), an independent source; the Yad Vashem Yizkor-list entry spells it Fronia. Not on Yad Vashem’s incomplete list of 246 Mefküre victims, which names her parents.",
   "facts": [
    [
     "Birth",
@@ -14009,7 +14014,7 @@
   "partners": [],
   "related": [],
   "story": "",
-  "notes": "Not on the Ataki monument list; known only from David’s Page of Testimony.",
+  "notes": "Not on the Ataki monument list; known only from David’s Page of Testimony. Not on Yad Vashem’s incomplete list of 246 Mefküre victims, which names her parents.",
   "facts": [
    [
     "Birth",
