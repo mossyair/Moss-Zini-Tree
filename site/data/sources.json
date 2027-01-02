@@ -1296,5 +1296,16 @@
   "images": [],
   "desc": "A typed, numbered list of surnames and first names only, with no ages or towns. It includes “Snirman Smuel” (Yad Vashem 6494861), “Schnirman Liuba” (6496680) and “Snirman Mendel” (6494807), each with place of death “Mefkure, Death Ship”, 05/08/1944, cause of death drowning. No other Shnirman, no Frunia or Bella, and no Roitman is on it.",
   "reading": "This is independent of David Argamany’s Page of Testimony and confirms that Shmiel and Luba Shnirman died on the Mefküre. The children are missing, but the list is incomplete: it has 246 names for a ship that carried over 300. Mendel Snirman could be a relative (Abraham Shnirman had three sons besides Shmuel), but nothing links him."
+ },
+ "bnfasia": {
+  "title": "Bibliothèque nationale de France catalogue: the 1934 theses of Asia and Salomon Szymson",
+  "kind": "Library catalogue records",
+  "when": "1934 (theses); catalogue records",
+  "evidence": "Catalogue records read through the BnF’s public search interface (SRU). The theses themselves were not seen.",
+  "credit": "Bibliothèque nationale de France, Catalogue général, notices cb32654181s and cb31426432s.",
+  "url": "https://catalogue.bnf.fr/ark:/12148/cb32654181s",
+  "images": [],
+  "desc": "Asia: “Szymson, Asia (née Rudzka). Recherches sur les diéto-toxiques… Lyon, Impr. réunies, 1934. In-8, 62 p. Thèse de médecine. Strasbourg, Doctorat d’Université. 1934. N° 55.” Salomon: “S. Szymson. Sur les produits d’oxydation des révélateurs photographiques par le bromure d’argent: l’influence de la nature et de la proportion de l’alcali sur le pouvoir réducteur des révélateurs photographiques; sous la direction de A. Seyewetz. Lyon, Impr. réunies, 1934. 84 p.” (catalogue record cb31426432s).",
+  "reading": "Asia’s name with “née Rudzka” makes her identification certain. Her thesis was a Strasbourg medical doctorate, printed in Lyon by the same press as Salomon’s Lyon chemistry thesis in the same year. So her Page of Testimony (Strasbourg) is right about the degree, and the memoir’s Lyon is explained by the printing and by Salomon’s studies. Salomon’s record gives only his initial, but the same printer, the same year and the couple’s shared surname make it probable that he is the author."
  }
 }

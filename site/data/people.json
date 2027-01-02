@@ -5089,7 +5089,7 @@
   ],
   "related": [],
   "story": "Graduated as a doctor from Lyon and later became an engineer, taking his PhD at Lyon in 1934. He and his wife were confined in the Warsaw ghetto, where both died in 1943.",
-  "notes": "A Page of Testimony by a descendant of his daughter says he was active in the Bund during the ghetto uprising and was probably held in the Pawiak prison before he was shot.",
+  "notes": "A Page of Testimony by a descendant of his daughter says he was active in the Bund during the ghetto uprising and was probably held in the Pawiak prison before he was shot. The memoir says he took a medical degree in Lyon; the catalogues show a chemistry thesis instead, and the medical thesis was his wife’s.",
   "facts": [
    [
     "Birth",
@@ -5109,11 +5109,7 @@
    ],
    [
     "Education",
-    "Doctorate, University of Lyon, 1934: thesis on the oxidation of photographic developers by silver bromide (Library of Congress catalogue; probable)"
-   ],
-   [
-    "Education",
-    "Medical degree, Lyon (memoir)"
+    "Doctorate, Lyon, 1934: thesis on the oxidation of photographic developers by silver bromide, supervised by A. Seyewetz, 84 pages (Library of Congress and BnF catalogues; probable)"
    ],
    [
     "Bund",
@@ -5123,7 +5119,8 @@
   "sources": [
    "memo2",
    "yvsal",
-   "nucsal"
+   "nucsal",
+   "bnfasia"
   ],
   "status": "Supported by the memoir and Yad Vashem records"
  },
@@ -5160,7 +5157,7 @@
    ],
    [
     "Education",
-    "Medical doctorate, 1934: Strasbourg according to her Page of Testimony, Lyon according to the memoir"
+    "Doctorate in medicine (Doctorat d’Université), Strasbourg, 1934, thesis no. 55: “Recherches sur les diéto-toxiques”, 62 pages, printed in Lyon (BnF catalogue)"
    ],
    [
     "Medical boards",
@@ -5177,7 +5174,8 @@
   ],
   "sources": [
    "memo2",
-   "yvasia"
+   "yvasia",
+   "bnfasia"
   ],
   "status": "Supported by the memoir and Yad Vashem records"
  },

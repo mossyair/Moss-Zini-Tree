@@ -198,11 +198,11 @@
  },
  {
   "question": "Where did Asia and Salomon Szymson take their degrees?",
-  "status": "Partly answered",
-  "summary": "Salomon: the Library of Congress catalogue lists a 1934 University of Lyon thesis in photographic chemistry by “S. Szymson”, which fits him (probable). Asia: her granddaughter’s Page of Testimony, now opened as an image, says “phd. 1934 University of Strasbourg”; the memoir says Lyon. A thesis printed in Lyon for Strasbourg would explain both.",
-  "next": "Confirm Asia’s thesis in the French union catalogue SUDOC or the BnF catalogue (both unreachable from here).",
-  "refs": "nucsal, yvasia, yvsal, memo2",
-  "url": "https://www.sudoc.abes.fr/"
+  "status": "Answered",
+  "summary": "The BnF catalogue lists Asia’s thesis as “Thèse de médecine. Strasbourg, Doctorat d’Université. 1934. N° 55”, under the name “Szymson, Asia (née Rudzka)”, printed in Lyon by Imprimeries réunies. Salomon’s 1934 thesis in photographic chemistry, supervised by A. Seyewetz, was printed in Lyon by the same press (probable, as it gives only “S. Szymson”). So the Page of Testimony is right about Strasbourg, and the memoir’s Lyon reflects the printing and Salomon’s own degree.",
+  "next": "A copy of Asia’s thesis may carry a dedication or a title page naming her birthplace and parents; French university libraries (Strasbourg, Lyon) hold copies.",
+  "refs": "bnfasia, nucsal, yvasia, yvsal, memo2",
+  "url": "https://catalogue.bnf.fr/ark:/12148/cb32654181s"
  },
  {
   "question": "What happened to Solomon’s sisters Lisa and Rachel Gilinsky?",
@@ -237,7 +237,7 @@
  {
   "question": "What happened to Golda and Tsila Roitman, and how were the Shnirmans lost at sea?",
   "status": "Partly answered",
-  "summary": "Froim Roitman is now documented (murdered 1941). David Argamany’s Pages of Testimony also record his uncle Shmiel Shnirman’s family of Ataki, lost in the Black Sea on 24 July 1944. No page was found for Golda or Tsila Roitman, for Tsila’s husband Motel, or for Froim’s wife Khantza. The Ataki monument list in the Yizkor book independently names Shmil, Liuba and Frunia Shnirman. Further Yad Vashem searches for Golda and Tsila as Rutman, Rotman and Roitman, and for Motel Roitman, found no one from Soroca or Ataki. The Mefküre victims’ list (sunk 5 August 1944) is held at Yad Vashem (document 5265997) and indexed by JewishGen, but neither could be searched by name without signing in. David’s own Page of Testimony for Shmiel, opened as an image, says the family drowned on board the Mefküre. The Cosăuți memorial near Soroca (2022) lists eleven Roitmans, including Froim twice, a Tova and a Rivka, but no Golda or Tsila; an Ester Shnirman is also engraved there. The Mefküre victims’ list at Yad Vashem (document 5265997) names Smuel Snirman and Liuba Schnirman, drowned 5 August 1944: independent confirmation (supported). The children are not on that incomplete list. A Mendel Snirman on the same list is not linked.",
+  "summary": "Froim Roitman is now documented (murdered 1941). David Argamany’s Pages of Testimony also record his uncle Shmiel Shnirman’s family of Ataki, lost in the Black Sea on 24 July 1944. No page was found for Golda or Tsila Roitman, for Tsila’s husband Motel, or for Froim’s wife Khantza. The Ataki monument list in the Yizkor book independently names Shmil, Liuba and Frunia Shnirman. Further Yad Vashem searches for Golda and Tsila as Rutman, Rotman and Roitman, and for Motel Roitman, found no one from Soroca or Ataki. The Mefküre victims’ list (sunk 5 August 1944) is held at Yad Vashem (document 5265997) and indexed by JewishGen, but neither could be searched by name without signing in. David’s own Page of Testimony for Shmiel, opened as an image, says the family drowned on board the Mefküre. The Cosăuți memorial near Soroca (2022) lists eleven Roitmans, including Froim twice, a Tova and a Rivka, but no Golda or Tsila; an Ester Shnirman is also engraved there. The Mefküre victims’ list at Yad Vashem (document 5265997) names Smuel Snirman and Liuba Schnirman, drowned 5 August 1944: independent confirmation (supported). The children are not on that incomplete list. A Mendel Snirman on the same list is not linked. Checked and not ours: two Pages of Testimony for a Tzili Roitman (children in Telenești, with parents Lipa and Mindla née German) and a Ţilea Roitman on a 1943 forced-labour list for the Obodovka district (no details).",
   "next": "Golda and Tsila remain open: look for Pages of Testimony under their married names (Tsila’s husband was Motel) and in the Transnistria deportation lists. Chapters of the Ataki memorial book that name Roitman women could be read closely.",
   "refs": [
    "yvfroim",
