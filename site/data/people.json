@@ -6289,12 +6289,17 @@
    [
     "Children",
     "Three (David’s Page of Testimony), matching Liza, Tova and Isia"
+   ],
+   [
+    "Memorial",
+    "Named twice, as Roitman Froim and Rotman Froim, on the Cosăuți Holocaust memorial (2022), slab 14"
    ]
   ],
   "sources": [
    "rothtree",
    "yvfroim",
-   "ataky"
+   "ataky",
+   "cosauti"
   ],
   "status": "Murdered 1941 (supported)"
  },
@@ -6317,7 +6322,7 @@
   ],
   "related": [],
   "story": "Wife of Froim Roitman.",
-  "notes": "Her husband’s Pages of Testimony give her maiden name as Sorotzkaya. No page for her was found.",
+  "notes": "Her husband’s Pages of Testimony give her maiden name as Sorotzkaya. No page for her was found. A Betzalel Sorotzki is engraved on the Cosăuți memorial near Soroca; no link to her is shown.",
   "facts": [],
   "sources": [
    "rothtree",
@@ -13854,10 +13859,11 @@
   ],
   "related": [],
   "story": "",
-  "notes": "Named only as Shmiel Shnirman’s mother; her maiden name is not known.",
+  "notes": "Named only as Shmiel Shnirman’s mother; her maiden name is not known. An “Ester Shnirman” is engraved on the Cosăuți memorial near Soroca (slab 16), among Jews murdered there in 1941. Ataki lies about 20 km up the Dniester from Soroca, so this could be her, but nothing on the stone identifies her (possible only).",
   "facts": [],
   "sources": [
-   "yvshnir"
+   "yvshnir",
+   "cosauti"
   ],
   "status": "Presumed deceased",
   "deceasedNote": "Mother of a man who was married with children by the 1930s."
